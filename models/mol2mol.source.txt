@@ -1,0 +1,5 @@
+checkpoint: pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+record: https://zenodo.org/records/20701824
+download: https://zenodo.org/api/records/20701824/files/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior/content
+size_bytes: 81205029
+md5: 97a16081c3b5897b9e900d2f448e0bf6

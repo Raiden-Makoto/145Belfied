@@ -2,3 +2,6 @@
 BigMacCeliac.session.sql
 celiac.duckdb.wal
 .lintr
+tools/REINVENT4/
+models/*.prior
+models/*.part

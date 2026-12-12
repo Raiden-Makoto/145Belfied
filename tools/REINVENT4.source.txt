@@ -1,0 +1,8 @@
+repository: https://github.com/MolecularAI/REINVENT4
+release: v4.9
+commit: 0f075b349ed22015e0406350c6f426701bb0815d
+archive: https://codeload.github.com/MolecularAI/REINVENT4/tar.gz/0f075b349ed22015e0406350c6f426701bb0815d
+archive_sha256: dde880983759aae27cec1d6607b64a995f7af80c8a29ef62609610e244bface6
+local_source: tools/REINVENT4
+omitted_directory: contrib (large optional examples and datasets)
+launch: bash scripts/reinvent.sh

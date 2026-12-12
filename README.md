@@ -79,9 +79,59 @@ from assay `CHEMBL6115455`, all reported as Ki in nM.
 To browse the table or run queries in a browser, start the local UI with
 `duckdb -ui celiac.duckdb`. [DuckDB UI documentation](https://duckdb.org/docs/stable/core_extensions/ui)
 
+## Generator libraries
+
+The supporting Python libraries use a separate Conda environment:
+
+```sh
+conda env create -f environment.yml
+conda activate celiac-reinvent
+```
+
+`environment.yml` targets the libraries listed by REINVENT4 v4.9. Conda installs
+the Apple Silicon builds of PyTorch, RDKit, and the other available dependencies;
+pip inside that environment installs `apted` and `mmpdb`, whose required versions
+are unavailable on conda-forge for this platform. Conda's PyTorch package requires
+`setuptools <82`, which differs from upstream REINVENT4's `setuptools >=83`
+requirement. The launcher below runs the source directly with Conda's libraries,
+so pip does not replace those packages. SciPy is included because REINVENT4
+imports it at startup even though it is absent from the upstream dependency list.
+
+REINVENT4 v4.9 source is downloaded to `tools/REINVENT4/`, pinned to commit
+`0f075b349ed22015e0406350c6f426701bb0815d`. Large optional examples in `contrib/`
+are omitted. The Mol2Mol checkpoint is in `models/`. Source revision, download
+URLs, and checksums are recorded in `tools/REINVENT4.source.txt` and
+`models/mol2mol.source.txt`; the downloaded source and weights are ignored by Git.
+
+Check the CLI from the project root with:
+
+```sh
+bash scripts/reinvent.sh --help
+```
+
+The launcher selects `celiac-reinvent` automatically. Pass a sampling configuration
+as its argument to run generation; no sampling has been run yet.
+
 ## Current status
 
-The DuckDB import is working. The earlier project notes report that six seed
-structures were sourced and a Mol2Mol sampling configuration was prepared.
-Seed selection in SQL, R integration, the checkpoint download, model sampling,
-and target-based screening are pending.
+The DuckDB import and R seed selection are working. From the project root, run:
+
+```sh
+Rscript scripts/prepare_inputs.r
+```
+
+This selects six compounds and saves them under `runs/<UTC timestamp>/`.
+In an existing R session, `source("scripts/prepare_inputs.r")` reuses
+`selected_seeds` and `selection_seed` if both are present; otherwise it runs
+the selector first. Source `scripts/select_seed.r` again to choose a fresh set.
+
+Each run contains:
+
+- `seeds.csv`: compound identifiers, SMILES, measurements, assay, and source fields.
+- `seeds.rds`: every selected database column, including nested fields and R types.
+- `seeds.smi`: one SMILES per line, ordered like the CSV, without a header or IDs.
+- `selection.txt`: random seed, UTC save time, database/table, ordering, and R/RNG version details.
+
+Existing run folders are preserved. REINVENT4 source and the checkpoint are
+downloaded. Mol2Mol sampling configuration and R integration, model sampling,
+and target-based screening remain pending.

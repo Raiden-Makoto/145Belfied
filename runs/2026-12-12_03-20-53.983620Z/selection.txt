@@ -1,0 +1,8 @@
+selection_seed: 1928407858
+saved_at_utc: 2026-12-12T03:20:53.983620Z
+source_database: celiac.duckdb
+source_table: tg2_measurements
+candidate_order: activity_id
+selected_count: 6
+rng_kind: Mersenne-Twister, Inversion, Rejection
+r_version: 4.5.0
