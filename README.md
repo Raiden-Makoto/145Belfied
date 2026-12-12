@@ -63,9 +63,25 @@ be needed to measure whether a candidate blocks gluten deamidation. Lasting
 gluten tolerance after treatment ends is a separate outcome. The first project
 only addresses candidate design for TG2 inhibition.
 
+## Load the study data
+
+From the VS Code terminal in the project root, run:
+
+```sh
+duckdb -bail celiac.duckdb < sql/fetch.sql
+```
+
+The script reads the study's ChEMBL activity export over HTTPS and refreshes
+`tg2_measurements`. The verified import contains 17 human TG2 measurements
+from assay `CHEMBL6115455`, all reported as Ki in nM.
+[ChEMBL activity export](https://www.ebi.ac.uk/chembl/api/data/activity.json?document_chembl_id=CHEMBL6114950&target_chembl_id=CHEMBL2730&standard_type=Ki&limit=100)
+
+To browse the table or run queries in a browser, start the local UI with
+`duckdb -ui celiac.duckdb`. [DuckDB UI documentation](https://duckdb.org/docs/stable/core_extensions/ui)
+
 ## Current status
 
-Six seed structures and their assay mappings were sourced and a Mol2Mol
-sampling configuration was prepared. The checkpoint download, model run,
-R/SQL integration, and target-based screening are pending. This README is the
-project brief. Implement the workflow when explicitly asked.
+The DuckDB import is working. The earlier project notes report that six seed
+structures were sourced and a Mol2Mol sampling configuration was prepared.
+Seed selection in SQL, R integration, the checkpoint download, model sampling,
+and target-based screening are pending.

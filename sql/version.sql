@@ -1,3 +1,1 @@
--- @conn BigMacCeliac
-
-SELECT sqlite_version() AS sqlite_version;
+SELECT version() AS duckdb_version;
