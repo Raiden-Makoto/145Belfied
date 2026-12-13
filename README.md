@@ -168,4 +168,6 @@ parent ChEMBL/activity/assay IDs from the saved seed CSV, Tanimoto similarity,
 generation NLL, and import provenance. The script requires exact parent SMILES
 matches and rejects repeat imports of the same run without changing existing rows.
 It keeps all exported structures, including seed-identical outputs, for traceability.
-Next, deduplicate/exclude seed structures and perform target-based screening.
+The first run's 55 candidates are now imported, with all six parent compounds'
+activity and assay links verified against `tg2_measurements`. Next,
+deduplicate/exclude seed structures and perform target-based screening.
