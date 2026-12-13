@@ -5,3 +5,5 @@ celiac.duckdb.wal
 tools/REINVENT4/
 models/*.prior
 models/*.part
+__pycache__/
+.pytest_cache/

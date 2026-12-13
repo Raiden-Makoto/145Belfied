@@ -168,6 +168,45 @@ parent ChEMBL/activity/assay IDs from the saved seed CSV, Tanimoto similarity,
 generation NLL, and import provenance. The script requires exact parent SMILES
 matches and rejects repeat imports of the same run without changing existing rows.
 It keeps all exported structures, including seed-identical outputs, for traceability.
-The first run's 55 candidates are now imported, with all six parent compounds'
-activity and assay links verified against `tg2_measurements`. Next,
-deduplicate/exclude seed structures and perform target-based screening.
+The first run's 55 candidates are imported, with all six parent compounds'
+activity and assay links verified against `tg2_measurements`.
+
+## Prepare candidates for screening
+
+Run the separate filter script from the project root:
+
+```sh
+Rscript scripts/filter_candidates.r runs/2026-12-12_03-20-53.983620Z
+```
+
+R reads the imported run, calls `candidate_properties.py` using RDKit in the
+existing Conda environment, and saves per-candidate results in `candidate_filters`.
+`generated_candidates` remains unchanged. Re-running refreshes only the selected
+run's checks. The `screening_candidates` SQL view joins eligible structures to
+their generation scores and parent links across all filtered runs.
+
+Only invalid/empty structures, seed-identical structures, and duplicate generated
+structures are excluded. Identity uses canonical isomeric SMILES against every
+structure in that run's saved `seeds.csv`; it preserves stereochemistry, charge,
+fragments, and tautomers. Duplicate selection retains the earliest CSV candidate
+index within each run. This is structural novelty relative to the six seeds,
+not a check against all known compounds.
+
+Calculated properties are molecular weight, calculated logP, TPSA, hydrogen bond
+donors/acceptors, rotatable bonds, formal charge, fragment count, and unassigned
+tetrahedral stereocenters. PAINS and Brenk pattern matches, multiple fragments,
+nonzero formal charge, and unassigned stereocenters are review flags. They do not
+automatically exclude candidates or establish activity/toxicity; electrophilic
+groups may be intentional in this covalent-inhibitor project. Property thresholds
+are not used as rejection rules. See [RDKit descriptors](https://www.rdkit.org/docs/GettingStartedInPython.html#descriptor-calculation)
+and [filter catalog documentation](https://www.rdkit.org/docs/source/rdkit.Chem.rdfiltercatalog.html).
+
+The run folder receives:
+
+- `candidate_checks.csv`: all imported candidates, properties, flags, and exclusion reasons.
+- `screening_candidates.csv`: eligible candidates with their parent links and scores.
+- `screening_candidates.smi`: eligible canonical SMILES in the same order as the CSV.
+
+The first run retains 54 of 55 structures, excluding one seed match; 47 retained
+structures have review flags. Next, review these flags and prepare the TG2 `3S3P`
+structure and ligands for a validated, covalent-compatible docking workflow.
