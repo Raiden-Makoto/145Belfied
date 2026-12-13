@@ -4,7 +4,7 @@
 # Re-running this configuration overwrites generated.csv.
 
 run_type = "sampling"
-device = "cpu"
+device = "mps"
 seed = 42  # Generation randomness; separate from the seed-selection random seed.
 
 [parameters]
