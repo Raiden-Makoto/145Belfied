@@ -124,8 +124,14 @@ Then run generation with:
 bash scripts/reinvent.sh runs/sampling.toml
 ```
 
-No sampling has been run yet. Re-running generation for the same folder overwrites
-that folder's `generated.csv`.
+The first MPS batch completed: 60 attempts produced 55 valid, distinct structures;
+five invalid outputs were removed. All output parent structures resolve to the
+six selected seeds, and all NLL values are finite. One generated structure is
+identical to a seed, so it should be excluded when selecting new candidates.
+Results and the log are in `runs/2026-12-12_03-20-53.983620Z/generated.csv` and
+`sampling.log` in the same folder. REINVENT4 automatically disabled input SMILES
+randomization for this transformer model. Re-running generation for the same
+folder overwrites that folder's `generated.csv`.
 
 ## Current status
 
@@ -149,4 +155,17 @@ Each run contains:
 
 Existing run folders are preserved. REINVENT4 source and the checkpoint are
 downloaded, and seed preparation updates the shared Mol2Mol sampling configuration.
-Model sampling, output import into SQL, and target-based screening remain pending.
+The first 60-attempt MPS batch is complete. Import its outputs with the separate
+R script:
+
+```sh
+Rscript scripts/import_generated.r runs/2026-12-12_03-20-53.983620Z
+```
+
+This creates `generated_candidates` in `celiac.duckdb`, retaining CSV row order
+as `candidate_index` within each `run_id`. Rows include generated and input SMILES,
+parent ChEMBL/activity/assay IDs from the saved seed CSV, Tanimoto similarity,
+generation NLL, and import provenance. The script requires exact parent SMILES
+matches and rejects repeat imports of the same run without changing existing rows.
+It keeps all exported structures, including seed-identical outputs, for traceability.
+Next, deduplicate/exclude seed structures and perform target-based screening.
