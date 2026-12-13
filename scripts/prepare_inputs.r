@@ -58,3 +58,6 @@ writeLines(
 )
 
 message("Saved seed inputs to: ", run_dir)
+
+source("scripts/prepare_sampling.r", local = TRUE)
+prepare_sampling(run_dir)

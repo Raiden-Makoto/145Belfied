@@ -1,0 +1,21 @@
+# Run from the project root:
+# bash scripts/reinvent.sh runs/sampling.toml
+# prepare_sampling.r updates only smiles_file and output_file for a selected run.
+# Re-running this configuration overwrites generated.csv.
+
+run_type = "sampling"
+device = "cpu"
+seed = 42  # Generation randomness; separate from the seed-selection random seed.
+
+[parameters]
+model_file = "models/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior"
+smiles_file = "runs/2026-12-12_03-20-53.983620Z/seeds.smi"
+output_file = "runs/2026-12-12_03-20-53.983620Z/generated.csv"
+
+# Ten attempts per input seed: 60 total before invalid/duplicate removal.
+num_smiles = 10
+sample_strategy = "multinomial"
+temperature = 1.0
+unique_molecules = true
+randomize_smiles = true
+isomeric_smiles = true

@@ -109,8 +109,23 @@ Check the CLI from the project root with:
 bash scripts/reinvent.sh --help
 ```
 
-The launcher selects `celiac-reinvent` automatically. Pass a sampling configuration
-as its argument to run generation; no sampling has been run yet.
+The launcher selects `celiac-reinvent` automatically. Sampling settings live in
+one shared file, `runs/sampling.toml`. `prepare_inputs.r` updates its `smiles_file`
+and `output_file` paths automatically using the new run folder's timestamp.
+To point it at an existing run instead:
+
+```sh
+Rscript scripts/prepare_sampling.r runs/2026-12-12_03-20-53.983620Z
+```
+
+Then run generation with:
+
+```sh
+bash scripts/reinvent.sh runs/sampling.toml
+```
+
+No sampling has been run yet. Re-running generation for the same folder overwrites
+that folder's `generated.csv`.
 
 ## Current status
 
@@ -133,5 +148,5 @@ Each run contains:
 - `selection.txt`: random seed, UTC save time, database/table, ordering, and R/RNG version details.
 
 Existing run folders are preserved. REINVENT4 source and the checkpoint are
-downloaded. Mol2Mol sampling configuration and R integration, model sampling,
-and target-based screening remain pending.
+downloaded, and seed preparation updates the shared Mol2Mol sampling configuration.
+Model sampling, output import into SQL, and target-based screening remain pending.
