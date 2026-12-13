@@ -210,3 +210,8 @@ The run folder receives:
 The first run retains 54 of 55 structures, excluding one seed match; 47 retained
 structures have review flags. Next, review these flags and prepare the TG2 `3S3P`
 structure and ligands for a validated, covalent-compatible docking workflow.
+
+The original `3S3P` coordinates are downloaded in `tools/3S3P/` as PDB and
+mmCIF files; `source.txt` records their URLs and SHA-256 checksums. Chain A is
+TG2 and chain B is the peptide inhibitor. The PDB records a covalent link from
+TG2 Cys277 to the inhibitor. These files have not been prepared for docking.

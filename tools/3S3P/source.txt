@@ -1,0 +1,11 @@
+entry: 3S3P
+title: Transglutaminase 2 in complex with a novel inhibitor
+record: https://www.rcsb.org/structure/3S3P
+downloaded_at_utc: 2026-12-13T20:13:12.081220+00:00
+status: Original deposited coordinates; not prepared for docking.
+pdb_url: https://files.rcsb.org/download/3S3P.pdb
+pdb_size_bytes: 448983
+pdb_sha256: d53f1cfff4c206ee884b9e338774c0b3029c14e724e35e135d909bfe95b07468
+cif_url: https://files.rcsb.org/download/3S3P.cif
+cif_size_bytes: 543071
+cif_sha256: 276ed7c2b9af684fbab057f615cb7bd9bd6f51c0646b4d02d65e5eb3da6aae3e
