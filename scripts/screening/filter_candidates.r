@@ -1,5 +1,5 @@
 # Run from the project root:
-# Rscript scripts/filter_candidates.r runs/<timestamp>
+# Rscript scripts/screening/filter_candidates.r runs/<timestamp>
 filter_candidates <- function(run_dir, db_path = "celiac.duckdb") {
   run_dir <- normalizePath(run_dir, mustWork = TRUE)
   run_id <- basename(run_dir)
@@ -26,7 +26,7 @@ filter_candidates <- function(run_dir, db_path = "celiac.duckdb") {
   write.csv(candidates[, c("candidate_index", "generated_smiles")], input_file, row.names = FALSE)
   status <- system2("conda", c(
     "run", "--no-capture-output", "-n", "celiac-reinvent", "python",
-    shQuote("scripts/candidate_properties.py"), shQuote(input_file),
+    shQuote("scripts/screening/candidate_properties.py"), shQuote(input_file),
     shQuote(seed_file), shQuote(result_file)
   ))
   if (status != 0L || !file.exists(result_file)) {
@@ -100,7 +100,7 @@ filter_candidates <- function(run_dir, db_path = "celiac.duckdb") {
 if (sys.nframe() == 0L) {
   args <- commandArgs(trailingOnly = TRUE)
   if (length(args) != 1L) {
-    stop("Usage: Rscript scripts/filter_candidates.r runs/<timestamp>")
+    stop("Usage: Rscript scripts/screening/filter_candidates.r runs/<timestamp>")
   }
   filter_candidates(args[[1]])
 }

@@ -1,7 +1,7 @@
 # Run from the project root. Reuse a selection made in this R session;
 # otherwise, select six compounds first.
 if (!exists("selected_seeds") || !exists("selection_seed")) {
-  source("scripts/select_seed.r")
+  source("scripts/seeds/select_seed.r")
 }
 
 if (nrow(selected_seeds) != 6L) {
@@ -59,5 +59,5 @@ writeLines(
 
 message("Saved seed inputs to: ", run_dir)
 
-source("scripts/prepare_sampling.r", local = TRUE)
+source("scripts/generation/prepare_sampling.r", local = TRUE)
 prepare_sampling(run_dir)

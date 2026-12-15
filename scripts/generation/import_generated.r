@@ -1,5 +1,5 @@
 # Run from the project root:
-# Rscript scripts/import_generated.r runs/<timestamp>
+# Rscript scripts/generation/import_generated.r runs/<timestamp>
 import_generated <- function(run_dir, db_path = "celiac.duckdb") {
   run_dir <- normalizePath(run_dir, mustWork = TRUE)
   run_id <- basename(run_dir)
@@ -102,7 +102,7 @@ import_generated <- function(run_dir, db_path = "celiac.duckdb") {
 if (sys.nframe() == 0L) {
   args <- commandArgs(trailingOnly = TRUE)
   if (length(args) != 1L) {
-    stop("Usage: Rscript scripts/import_generated.r runs/<timestamp>")
+    stop("Usage: Rscript scripts/generation/import_generated.r runs/<timestamp>")
   }
   import_generated(args[[1]])
 }

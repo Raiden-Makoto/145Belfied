@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
 reinvent_source="$project_root/tools/REINVENT4"
 
 if [[ ! -f "$reinvent_source/reinvent/Reinvent.py" ]]; then

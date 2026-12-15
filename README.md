@@ -63,6 +63,31 @@ be needed to measure whether a candidate blocks gluten deamidation. Lasting
 gluten tolerance after treatment ends is a separate outcome. The first project
 only addresses candidate design for TG2 inhibition.
 
+## Script organization
+
+Run commands from the project root. Scripts are grouped by workflow phase:
+
+```text
+scripts/
+  data/
+    preview.r                # Inspect imported study measurements
+    clean_data.r             # Check duplicate identifiers and structures
+  seeds/
+    select_seed.r            # Select six reference compounds
+    prepare_inputs.r         # Save the selection and update sampling paths
+  generation/
+    prepare_sampling.r       # Point the shared TOML at a saved run
+    reinvent.sh              # Launch Mol2Mol with Conda
+    import_generated.r       # Import outputs into DuckDB
+    view_candidates.r        # Browse imported candidates
+  screening/
+    filter_candidates.r      # Filter and export screening candidates
+    candidate_properties.py  # RDKit helper used by the R filter
+```
+
+SQL import scripts remain in `sql/`, and saved run inputs and outputs remain in
+`runs/`. Target-preparation scripts will get a separate phase folder when added.
+
 ## Load the study data
 
 From the VS Code terminal in the project root, run:
@@ -106,7 +131,7 @@ URLs, and checksums are recorded in `tools/REINVENT4.source.txt` and
 Check the CLI from the project root with:
 
 ```sh
-bash scripts/reinvent.sh --help
+bash scripts/generation/reinvent.sh --help
 ```
 
 The launcher selects `celiac-reinvent` automatically. Sampling settings live in
@@ -115,13 +140,13 @@ and `output_file` paths automatically using the new run folder's timestamp.
 To point it at an existing run instead:
 
 ```sh
-Rscript scripts/prepare_sampling.r runs/2026-12-12_03-20-53.983620Z
+Rscript scripts/generation/prepare_sampling.r runs/2026-12-12_03-20-53.983620Z
 ```
 
 Then run generation with:
 
 ```sh
-bash scripts/reinvent.sh runs/sampling.toml
+bash scripts/generation/reinvent.sh runs/sampling.toml
 ```
 
 The first MPS batch completed: 60 attempts produced 55 valid, distinct structures;
@@ -138,13 +163,13 @@ folder overwrites that folder's `generated.csv`.
 The DuckDB import and R seed selection are working. From the project root, run:
 
 ```sh
-Rscript scripts/prepare_inputs.r
+Rscript scripts/seeds/prepare_inputs.r
 ```
 
 This selects six compounds and saves them under `runs/<UTC timestamp>/`.
-In an existing R session, `source("scripts/prepare_inputs.r")` reuses
+In an existing R session, `source("scripts/seeds/prepare_inputs.r")` reuses
 `selected_seeds` and `selection_seed` if both are present; otherwise it runs
-the selector first. Source `scripts/select_seed.r` again to choose a fresh set.
+the selector first. Source `scripts/seeds/select_seed.r` again to choose a fresh set.
 
 Each run contains:
 
@@ -159,7 +184,7 @@ The first 60-attempt MPS batch is complete. Import its outputs with the separate
 R script:
 
 ```sh
-Rscript scripts/import_generated.r runs/2026-12-12_03-20-53.983620Z
+Rscript scripts/generation/import_generated.r runs/2026-12-12_03-20-53.983620Z
 ```
 
 This creates `generated_candidates` in `celiac.duckdb`, retaining CSV row order
@@ -176,7 +201,7 @@ activity and assay links verified against `tg2_measurements`.
 Run the separate filter script from the project root:
 
 ```sh
-Rscript scripts/filter_candidates.r runs/2026-12-12_03-20-53.983620Z
+Rscript scripts/screening/filter_candidates.r runs/2026-12-12_03-20-53.983620Z
 ```
 
 R reads the imported run, calls `candidate_properties.py` using RDKit in the

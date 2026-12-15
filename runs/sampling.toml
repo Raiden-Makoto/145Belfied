@@ -1,5 +1,5 @@
 # Run from the project root:
-# bash scripts/reinvent.sh runs/sampling.toml
+# bash scripts/generation/reinvent.sh runs/sampling.toml
 # prepare_sampling.r updates only smiles_file and output_file for a selected run.
 # Re-running this configuration overwrites generated.csv.
 

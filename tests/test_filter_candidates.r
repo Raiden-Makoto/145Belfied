@@ -1,6 +1,6 @@
 # Integration check against a temporary database and run directory.
 # Rscript tests/test_filter_candidates.r
-source("scripts/filter_candidates.r")
+source("scripts/screening/filter_candidates.r")
 
 scratch <- tempfile("filter-integration-")
 dir.create(scratch)
