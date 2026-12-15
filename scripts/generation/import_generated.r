@@ -1,6 +1,8 @@
 # Run from the project root:
 # Rscript scripts/generation/import_generated.r runs/<timestamp>
+source("scripts/common/paths.r")
 import_generated <- function(run_dir, db_path = "celiac.duckdb") {
+  if (!dir.exists(run_dir)) stop("Run directory is missing: ", public_path(run_dir))
   run_dir <- normalizePath(run_dir, mustWork = TRUE)
   run_id <- basename(run_dir)
   generated_file <- file.path(run_dir, "generated.csv")
@@ -60,11 +62,11 @@ import_generated <- function(run_dir, db_path = "celiac.duckdb") {
     parent_assay_chembl_id = seeds$assay_chembl_id[parent_index],
     tanimoto = generated$Tanimoto,
     generation_nll = generated$NLL,
-    source_file = generated_file,
+    source_file = public_path(generated_file),
     stringsAsFactors = FALSE
   )
 
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_path)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = db_path)
   on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
 
   DBI::dbWithTransaction(con, {
@@ -95,7 +97,7 @@ import_generated <- function(run_dir, db_path = "celiac.duckdb") {
     DBI::dbAppendTable(con, "generated_candidates", candidates)
   })
 
-  message("Imported ", nrow(candidates), " candidates from ", run_id, " into ", db_path)
+  message("Imported ", nrow(candidates), " candidates from ", run_id, " into ", public_path(db_path))
   invisible(nrow(candidates))
 }
 

@@ -11,13 +11,13 @@ file.copy(file.path("runs", run_id, "seeds.csv"), file.path(run_dir, "seeds.csv"
 db_path <- file.path(scratch, "test.duckdb")
 
 tryCatch({
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = "celiac.duckdb", read_only = TRUE)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE)
   original <- DBI::dbGetQuery(
     con, "SELECT * FROM generated_candidates WHERE run_id = ? ORDER BY candidate_index",
     params = list(run_id)
   )
   DBI::dbDisconnect(con, shutdown = TRUE)
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_path)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = db_path)
   DBI::dbWriteTable(con, "generated_candidates", original)
   DBI::dbDisconnect(con, shutdown = TRUE)
 
@@ -28,7 +28,7 @@ tryCatch({
     length(readLines(file.path(run_dir, "screening_candidates.smi"))) == 54L,
     nrow(read.csv(file.path(run_dir, "candidate_checks.csv"))) == 55L)
 
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_path)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = db_path)
   after <- DBI::dbGetQuery(con, "SELECT * FROM generated_candidates ORDER BY candidate_index")
   eligible <- DBI::dbGetQuery(con, "SELECT * FROM screening_candidates")
   saved <- DBI::dbGetQuery(con, "SELECT * FROM candidate_filters")
@@ -41,7 +41,7 @@ tryCatch({
   DBI::dbAppendTable(con, "candidate_filters", other)
   DBI::dbDisconnect(con, shutdown = TRUE)
   filter_candidates(run_dir, db_path)
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_path)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = db_path)
   stopifnot(DBI::dbGetQuery(con, "SELECT COUNT(*) AS n FROM candidate_filters")$n == 56)
   DBI::dbDisconnect(con, shutdown = TRUE)
   cat("Verified 55 preserved originals, 54 eligible structures, exports, repeat runs, and run isolation.\n")

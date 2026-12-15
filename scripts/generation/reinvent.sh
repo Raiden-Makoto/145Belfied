@@ -11,6 +11,7 @@ fi
 
 # Run the pinned source with Conda's installed libraries. This avoids pip
 # replacing Conda's PyTorch/setuptools packages to satisfy upstream metadata.
-exec conda run --no-capture-output -n celiac-reinvent \
+conda run --no-capture-output -n celiac-reinvent \
   env PYTHONPATH="$reinvent_source${PYTHONPATH:+:$PYTHONPATH}" \
-  python -m reinvent.Reinvent "$@"
+  python "$project_root/scripts/generation/run_reinvent.py" "$@" 2>&1 \
+  | python3 "$project_root/scripts/common/path_privacy.py"

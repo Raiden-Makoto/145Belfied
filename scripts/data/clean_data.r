@@ -1,4 +1,4 @@
-con <- DBI::dbConnect(duckdb::duckdb(), dbdir = "celiac.duckdb", read_only = TRUE)
+con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE)
 # Need to make sure there's no duplicates in chembl_id or canonical_smiles
 
 identifiers <- DBI::dbGetQuery(con, "

@@ -1,4 +1,4 @@
-con <- DBI::dbConnect(duckdb::duckdb(), dbdir = "celiac.duckdb", read_only = TRUE)
+con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE)
 
 DBI::dbListTables(con)                            # List the tables
 DBI::dbListFields(con, "tg2_measurements")        # List the columns

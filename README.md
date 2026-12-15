@@ -69,6 +69,9 @@ Run commands from the project root. Scripts are grouped by workflow phase:
 
 ```text
 scripts/
+  common/
+    paths.r                  # Portable paths for reports and database provenance
+    path_privacy.py          # Redact local user directories from tool output
   data/
     preview.r                # Inspect imported study measurements
     clean_data.r             # Check duplicate identifiers and structures
@@ -78,15 +81,21 @@ scripts/
   generation/
     prepare_sampling.r       # Point the shared TOML at a saved run
     reinvent.sh              # Launch Mol2Mol with Conda
+    run_reinvent.py           # Redact REINVENT console and log output
     import_generated.r       # Import outputs into DuckDB
     view_candidates.r        # Browse imported candidates
   screening/
     filter_candidates.r      # Filter and export screening candidates
     candidate_properties.py  # RDKit helper used by the R filter
+  target/
+    prepare_target.r         # Inspect TG2 and extract bound-state coordinates
 ```
 
 SQL import scripts remain in `sql/`, and saved run inputs and outputs remain in
-`runs/`. Target-preparation scripts will get a separate phase folder when added.
+`runs/`. Structure inspection and preparation scripts live in `scripts/target/`.
+Saved reports, CSV provenance, and database source paths use project-relative
+paths. External local paths are hidden; the REINVENT launcher also redacts user
+directories in console messages, log files, and tracebacks.
 
 ## Load the study data
 
@@ -240,3 +249,35 @@ The original `3S3P` coordinates are downloaded in `tools/3S3P/` as PDB and
 mmCIF files; `source.txt` records their URLs and SHA-256 checksums. Chain A is
 TG2 and chain B is the peptide inhibitor. The PDB records a covalent link from
 TG2 Cys277 to the inhibitor. These files have not been prepared for docking.
+
+Inspect and extract working coordinate files using base R (no new packages):
+
+```sh
+Rscript scripts/target/prepare_target.r
+```
+
+Outputs are grouped under `tools/3S3P/inspection/`:
+
+- `tg2_chain_A.pdb`: protein ATOM records without waters or sulfates.
+- `reference_inhibitor_chain_B.pdb`: all five inhibitor residues, including the
+  nonstandard PHQ and XW1 residues, in their observed bound geometry.
+- `inspection.txt`: summary and outstanding preparation issues.
+- `atom_inventory.csv`, `missing_residues.csv`, `missing_atoms.csv`, and `links.csv`:
+  coordinate inventory, depositor-reported gaps, and covalent-link details.
+- `binding_site_residues.csv`: protein residues with observed heavy atoms within
+  6 Å of the inhibitor, including flags for reported missing atoms.
+
+Atom serials, coordinates, and alternate locations are preserved. Internal LINK
+and CONECT records are retained only when their atoms belong to the same extract;
+the protein–inhibitor bond remains documented in the original structure and report.
+The original PDB and mmCIF files are unchanged. No missing atoms are modeled,
+hydrogens added, protonation assigned, or covalent chemistry restored by this step.
+
+Inspection found 83 missing residues, 37 residues with missing atoms, and 10
+alternate-location atom records. Two residues with observed atoms within 6 Å of
+the inhibitor (Lys176 and Arg317) have incomplete side chains. Residues 267–276
+immediately precede Cys277 in sequence but lack coordinates; their spatial
+positions cannot be inferred from this file alone. The separated inhibitor is
+a bound-adduct coordinate fragment, not a chemically restored free ligand.
+Next, assess these gaps and choose a repair or alternative reference strategy
+before protonation and covalent redocking validation.

@@ -1,14 +1,16 @@
 # Run from the project root:
 # Rscript scripts/screening/filter_candidates.r runs/<timestamp>
+source("scripts/common/paths.r")
 filter_candidates <- function(run_dir, db_path = "celiac.duckdb") {
+  if (!dir.exists(run_dir)) stop("Run directory is missing: ", public_path(run_dir))
   run_dir <- normalizePath(run_dir, mustWork = TRUE)
   run_id <- basename(run_dir)
   seed_file <- file.path(run_dir, "seeds.csv")
   if (!file.exists(seed_file)) {
-    stop("Saved seed snapshot is missing: ", seed_file)
+    stop("Saved seed snapshot is missing: ", public_path(seed_file))
   }
 
-  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_path)
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = db_path)
   on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
   candidates <- DBI::dbGetQuery(
     con, "SELECT * FROM generated_candidates WHERE run_id = ? ORDER BY candidate_index",
@@ -17,6 +19,7 @@ filter_candidates <- function(run_dir, db_path = "celiac.duckdb") {
   if (nrow(candidates) == 0L) {
     stop("No imported candidates found for run: ", run_id)
   }
+  candidates$source_file <- vapply(candidates$source_file, public_path, character(1))
 
   scratch <- tempfile("candidate-properties-")
   dir.create(scratch)

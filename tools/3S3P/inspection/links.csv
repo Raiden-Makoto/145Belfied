@@ -1,0 +1,4 @@
+"atom1","altloc1","resname1","chain1","resno1","insert1","atom2","altloc2","resname2","chain2","resno2","insert2","symmetry1","symmetry2","deposited_distance_angstrom","coordinate_distance_angstrom","cross_chain"
+"SG","","CYS","A",277,"","C15","","XW1","B",2,"","1555","1555",1.78,1.78043168922596,TRUE
+"C1","","PHQ","B",1,"","N","","XW1","B",2,"","1555","1555",1.49,1.49113547338932,FALSE
+"C","","XW1","B",2,"","N","","GLN","B",3,"","1555","1555",1.54,1.54123002825665,FALSE

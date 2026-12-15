@@ -1,5 +1,5 @@
 con <- DBI::dbConnect(
-  duckdb::duckdb(), dbdir = "celiac.duckdb", read_only = TRUE
+  duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE
 )
 
 candidates <- tryCatch(

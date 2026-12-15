@@ -1,6 +1,6 @@
 # Run from the project root. The data stays available as generated_candidates.
 con <- DBI::dbConnect(
-  duckdb::duckdb(), dbdir = "celiac.duckdb", read_only = TRUE
+  duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE
 )
 
 generated_candidates <- tryCatch(

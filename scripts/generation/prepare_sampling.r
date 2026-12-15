@@ -1,11 +1,12 @@
 # Update the two run-specific paths in the shared sampling configuration.
 # Run from the project root, passing the folder created by prepare_inputs.r:
 # Rscript scripts/generation/prepare_sampling.r runs/<timestamp>
+source("scripts/common/paths.r")
 prepare_sampling <- function(run_dir) {
   run_dir <- sub("/+$", "", run_dir)
   smiles_file <- file.path(run_dir, "seeds.smi")
   if (!file.exists(smiles_file)) {
-    stop("Seed input does not exist: ", smiles_file)
+    stop("Seed input does not exist: ", public_path(smiles_file))
   }
 
   config_file <- file.path("runs", "sampling.toml")
@@ -22,7 +23,7 @@ prepare_sampling <- function(run_dir) {
     config[index] <- paste(key, "=", encodeString(paths[[key]], quote = '"'))
   }
   writeLines(config, config_file)
-  message("Updated ", config_file, " for: ", run_dir)
+  message("Updated ", config_file, " for: ", public_path(run_dir))
 }
 
 if (sys.nframe() == 0L) {
