@@ -46,5 +46,35 @@ tryCatch({
   writeLines(source_lines[!grepl("^LINK.*SG  CYS A 277", source_lines)], broken)
   error <- tryCatch(prepare_target(broken, file.path(scratch, "bad")), error = conditionMessage)
   stopifnot(grepl("covalent link", error), !dir.exists(file.path(scratch, "bad")))
-  cat("Verified original coordinates, complete inhibitor, missing-structure reports, covalent link, and isolated connectivity.\n")
+
+  # The default target is now 2Q3Z, whose inhibitor uses author chain X.
+  source_2q3z <- "tools/2Q3Z/2Q3Z.pdb"
+  checksum_2q3z <- tools::md5sum(source_2q3z)
+  active <- prepare_target(output_dir = file.path(scratch, "active"))
+  source_atoms <- coordinates(readLines(source_2q3z))
+  active_protein <- coordinates(readLines(file.path(scratch, "active", "tg2_chain_A.pdb")))
+  active_inhibitor <- readLines(file.path(scratch, "active", "reference_inhibitor_chain_X.pdb"))
+  inhibitor_atoms <- coordinates(active_inhibitor)
+  stopifnot(identical(active_protein, source_atoms[substr(source_atoms, 22, 22) == "A" &
+      substr(source_atoms, 1, 6) == "ATOM  "]),
+    identical(inhibitor_atoms, source_atoms[substr(source_atoms, 22, 22) == "X"]),
+    length(active_protein) == 5186L, length(inhibitor_atoms) == 46L,
+    nrow(active$missing_residues) == 32L, nrow(active$missing_atoms) == 0L,
+    !any(267:276 %in% active$missing_residues$resno),
+    sum(active$links$cross_chain) == 1L,
+    active$links$atom2[active$links$cross_chain] == "CE",
+    active$links$resname2[active$links$cross_chain] == "ONL",
+    abs(active$links$coordinate_distance_angstrom[active$links$cross_chain] - 1.63) < 0.01,
+    sum(startsWith(active_inhibitor, "LINK")) == 4L,
+    !any(active$binding_site_residues$has_deposited_missing_atoms),
+    identical(tools::md5sum(source_2q3z), checksum_2q3z))
+  serials <- as.integer(substr(inhibitor_atoms, 7, 11))
+  for (line in active_inhibitor[startsWith(active_inhibitor, "CONECT")]) {
+    ids <- as.integer(strsplit(trimws(substring(line, 7)), " +")[[1]])
+    stopifnot(all(ids %in% serials))
+  }
+  report <- readLines(file.path(scratch, "active", "inspection.txt"))
+  stopifnot(!any(grepl(normalizePath("."), report, fixed = TRUE)),
+    any(grepl("Inhibitor chain: X", report, fixed = TRUE)))
+  cat("Verified active 2Q3Z and historical 3S3P extraction, covalent links, missing-structure reports, and path privacy.\n")
 }, finally = unlink(scratch, recursive = TRUE))

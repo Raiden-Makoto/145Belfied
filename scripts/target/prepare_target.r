@@ -1,20 +1,28 @@
-# Inspect and extract 3S3P using base R; run from the project root:
+# Inspect and extract the active 2Q3Z reference using base R; run from the project root:
 # Rscript scripts/target/prepare_target.r
 # These are bound-state coordinate extracts, not docking-ready molecules.
 source("scripts/common/paths.r")
 prepare_target <- function(
-  pdb_file = "tools/3S3P/3S3P.pdb",
-  output_dir = "tools/3S3P/inspection"
+  pdb_file = "tools/2Q3Z/2Q3Z.pdb",
+  output_dir = NULL
 ) {
   if (!file.exists(pdb_file)) stop("Source PDB is missing: ", public_path(pdb_file))
   pdb_file <- normalizePath(pdb_file, mustWork = TRUE)
   lines <- readLines(pdb_file)
   record <- trimws(substr(lines, 1, 6))
-  if (sum(record == "HEADER") != 1L ||
-      trimws(substr(lines[record == "HEADER"], 63, 66)) != "3S3P" ||
-      sum(record == "MODEL") > 1L) {
-    stop("Expected the single-model 3S3P PDB structure.")
+  if (sum(record == "HEADER") != 1L || sum(record == "MODEL") > 1L) {
+    stop("Expected a supported single-model TG2 PDB structure.")
   }
+  target_id <- trimws(substr(lines[record == "HEADER"], 63, 66))
+  profiles <- list(
+    `2Q3Z` = list(chain = "X", residues = c("ACE", "PRO", "ONL", "LEU", "PRO", "PHE", "NH2"),
+      linked_residue = "ONL", linked_resno = 3L, linked_atom = "CE"),
+    `3S3P` = list(chain = "B", residues = c("PHQ", "XW1", "GLN", "PRO", "LEU"),
+      linked_residue = "XW1", linked_resno = 2L, linked_atom = "C15")
+  )
+  profile <- profiles[[target_id]]
+  if (is.null(profile)) stop("Supported structures are 2Q3Z and the historical 3S3P reference.")
+  if (is.null(output_dir)) output_dir <- file.path(dirname(pdb_file), "inspection")
 
   atom_lines <- lines[record %in% c("ATOM", "HETATM")]
   atoms <- data.frame(
@@ -38,10 +46,13 @@ prepare_target <- function(
     stop("Invalid or ambiguous coordinate records.")
   }
   protein <- atoms$chain == "A" & atoms$record == "ATOM"
-  inhibitor <- atoms$chain == "B"
-  if (!any(protein) || !any(inhibitor) ||
-      !all(c("PHQ", "XW1", "GLN", "PRO", "LEU") %in% atoms$resname[inhibitor])) {
-    stop("Expected TG2 chain A and the complete five-residue inhibitor in chain B.")
+  inhibitor <- atoms$chain == profile$chain
+  inhibitor_residues <- unique(atoms[inhibitor, c("resno", "insert", "resname")])
+  inhibitor_residues <- inhibitor_residues[order(inhibitor_residues$resno), ]
+  if (!any(protein) || !identical(inhibitor_residues$resname, profile$residues) ||
+      !identical(inhibitor_residues$resno, seq_along(profile$residues)) ||
+      any(nzchar(inhibitor_residues$insert))) {
+    stop("Expected TG2 chain A and the complete reference inhibitor for ", target_id, ".")
   }
 
   # Parse wwPDB REMARK 465/470 tables; headers are excluded by residue numbering.
@@ -85,9 +96,11 @@ prepare_target <- function(
     stringsAsFactors = FALSE
   )
   expected <- with(links, chain1 == "A" & resno1 == 277L & atom1 == "SG" &
-    resname1 == "CYS" & chain2 == "B" & resname2 == "XW1" & atom2 == "C15")
+    resname1 == "CYS" & chain2 == profile$chain & resname2 == profile$linked_residue &
+    resno2 == profile$linked_resno & atom2 == profile$linked_atom)
   if (sum(expected) != 1L) {
-    stop("Expected the deposited Cys277 SG--XW1 C15 covalent link.")
+    stop("Expected the deposited Cys277 SG--", profile$linked_residue, " ",
+      profile$linked_atom, " covalent link.")
   }
   endpoint <- function(link, side) {
     index <- which(atoms$chain == link[[paste0("chain", side)]] &
@@ -167,7 +180,8 @@ prepare_target <- function(
     ), file.path(output_dir, filename))
   }
   write_extract(protein, "tg2_chain_A.pdb", "TG2 CHAIN A; WATERS AND SULFATES EXCLUDED FROM THIS EXTRACT.")
-  write_extract(inhibitor, "reference_inhibitor_chain_B.pdb", "COMPLETE CHAIN B INCLUDING PHQ AND XW1; BOUND ADDUCT GEOMETRY.")
+  write_extract(inhibitor, paste0("reference_inhibitor_chain_", profile$chain, ".pdb"),
+    paste0("COMPLETE INHIBITOR CHAIN ", profile$chain, "; BOUND ADDUCT GEOMETRY."))
   tables <- list(atom_inventory = inventory, missing_residues = missing_residues,
     missing_atoms = missing_atoms, links = links, binding_site_residues = contacts)
   for (name in names(tables)) {
@@ -177,28 +191,30 @@ prepare_target <- function(
   nearby_sequence_gaps <- missing_residues[missing_residues$chain == "A" &
     abs(missing_residues$resno - 277L) <= 15L, ]
   report <- c(
-    "3S3P inspection and coordinate extraction",
+    paste(target_id, "inspection and coordinate extraction"),
     paste("Source:", public_path(pdb_file)), paste("Source MD5:", unname(tools::md5sum(pdb_file))),
     "Status: structure review required; extracts are not docking-ready.",
     paste("TG2 coordinate records:", sum(protein)),
     paste("Inhibitor coordinate records:", sum(inhibitor)),
+    paste("Inhibitor chain:", profile$chain),
     paste("Unselected water/sulfate/other coordinate records:", sum(!protein & !inhibitor)),
     paste("Missing residues reported by depositor:", nrow(missing_residues)),
     paste("Residues with missing atoms reported by depositor:", nrow(missing_atoms)),
     paste("Alternate-location atom records retained:", sum(nzchar(atoms$altloc))),
     paste("Protein residues with observed heavy atoms within 6 A of inhibitor:", nrow(contacts)),
     paste("Of those residues, entries with deposited missing atoms:", sum(contacts$has_deposited_missing_atoms)),
-    paste("Cys277 SG--XW1 C15 coordinate distance (A):",
+    paste("Cys277 SG--", profile$linked_residue, profile$linked_atom, "coordinate distance (A):",
       round(links$coordinate_distance_angstrom[expected], 3)),
     paste("Missing residue numbers within 15 sequence positions of Cys277:",
-      paste(nearby_sequence_gaps$resno, collapse = ", ")),
+      if (nrow(nearby_sequence_gaps)) paste(nearby_sequence_gaps$resno, collapse = ", ") else "none"),
     "Sequence proximity does not establish the spatial position of a missing residue.",
     "Alternate locations are preserved for inspection, not selected for docking.",
     "Waters and sulfates remain available in the original file for later review.",
     "The separated inhibitor retains bound-adduct chemistry; it is not a free-ligand model.",
-    "Removing chain B does not restore the protein's protonation or Cys277 chemistry.",
-    "Next: assess missing binding-site structure and choose a repair/reference strategy",
-    "before protonation, covalent ligand preparation, and redocking validation."
+    paste("Removing chain", profile$chain, "does not restore the protein's protonation or Cys277 chemistry."),
+    paste("Deposited sequence conflict records:", sum(startsWith(lines, "SEQADV") & grepl("CONFLICT", lines))),
+    "Next: review remaining gaps, alternate conformers, and sequence conflicts,",
+    "then prepare protonation and covalent chemistry for native-inhibitor redocking."
   )
   writeLines(report, file.path(output_dir, "inspection.txt"))
   message("Extracted TG2 and reference inhibitor into: ", public_path(output_dir))

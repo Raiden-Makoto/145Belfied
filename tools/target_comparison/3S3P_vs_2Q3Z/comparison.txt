@@ -1,0 +1,33 @@
+TG2 reference comparison: 3S3P versus 2Q3Z
+Reference: tools/3S3P/3S3P.pdb
+Comparison: tools/2Q3Z/2Q3Z.pdb
+Source MD5: df231ebe3060c61e6a2ebf1cf82416af, b4c039fd793f38b1a11a9a0cf5479dbd
+Resolution (A), 3S3P / 2Q3Z: 2.5 / 2
+Correspondence: native chain A, UniProt P21980, direct DBREF residue numbering.
+Alternate C-alpha selection: highest occupancy, then blank/A/B label order.
+Matched identical C-alpha positions: 606
+Global C-alpha RMSD (A): 0.667
+Pocket-fit C-alpha positions (reference observed-atom 8-A shell): 44
+Pocket-fit C-alpha RMSD (A): 0.827
+Native positions 1-687 with coordinates, 3S3P / 2Q3Z: 611 / 655
+Common observed positions with different residue identities: 5
+Reference pocket residues (observed atoms within 6 A): 24
+Of those, complete standard heavy-atom sets in 3S3P / 2Q3Z: 22 / 24
+Sequence mismatches among those reference-pocket residues: 0
+Residues 267-276 observed in 2Q3Z: 10 of 10
+Residues 267-276 with complete heavy-atom sets in 2Q3Z: 10
+Missing parts of 3S3P are not filled by this script. Aligned 2Q3Z positions
+are evidence from a different experimental complex, not measured positions in 3S3P.
+Completeness counts use atom names, not electron-density quality; alternate atoms
+are counted as present across conformers. Side-chain rotamers still need review.
+2Q3Z has a different covalent inhibitor (author chain X); its own native bound
+pose would be the redocking reference if this receptor is selected.
+No automatic reference switch is made. Compare pocket coverage and geometry,
+review sequence conflicts and validation evidence, then choose a receptor
+before protonation, covalent ligand preparation, and redocking.
+2Q3Z SEQADV conflict records:
+SEQADV 2Q3Z GLN A   51  UNP  P21980    GLU    51 CONFLICT                       
+SEQADV 2Q3Z GLN A  186  UNP  P21980    GLU   186 CONFLICT                       
+SEQADV 2Q3Z GLY A  224  UNP  P21980    VAL   224 CONFLICT                       
+SEQADV 2Q3Z THR A  533  UNP  P21980    ASN   533 CONFLICT                       
+SEQADV 2Q3Z VAL A  655  UNP  P21980    LEU   655 CONFLICT                       

@@ -1,0 +1,10 @@
+entry: 2Q3Z
+record: https://www.rcsb.org/structure/2Q3Z
+downloaded_at_utc: 2026-12-16T01:21:02.694954+00:00
+status: Original experimental coordinates; comparison reference only.
+pdb_url: https://files.rcsb.org/download/2Q3Z.pdb
+pdb_size_bytes: 510300
+pdb_sha256: bfa2cfddd9cc5fa0864d1e8e046d94e61f2384e219fca3ecf4fd9ccbb21b3a20
+cif_url: https://files.rcsb.org/download/2Q3Z.cif
+cif_size_bytes: 614798
+cif_sha256: 1f8c72193e6d59be30f65cae6ad322c5dee550ecfd78bd403e300d77c1aaaf55

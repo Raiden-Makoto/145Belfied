@@ -28,7 +28,7 @@ chooses the chemical changes.
 | Component | Use | Source |
 | --- | --- | --- |
 | Reference compounds | Start with six of the 17 assay hits in one BindingDB study. Retain each compound's SMILES, measured inhibition constant, assay, and source. For expansion, query human TG2 by UniProt ID `P21980`. | [Study data](https://bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?entryid=50023280&tag=entry) · [BindingDB API](https://www.bindingdb.org/rwd/bind/BindingDBRESTfulAPI.jsp) |
-| Target structure | Use the experimentally determined human TG2–inhibitor complex, PDB `3S3P`, as the reference for screening candidate poses. | [RCSB PDB 3S3P](https://www.rcsb.org/structure/3S3P) |
+| Target structure | Use the experimentally determined human TG2–inhibitor complex, PDB `2Q3Z`, as the active reference. Retain `3S3P` for structural comparison. | [RCSB PDB 2Q3Z](https://www.rcsb.org/structure/2Q3Z) · [Comparison reference 3S3P](https://www.rcsb.org/structure/3S3P) |
 | Generator | Use **REINVENT4 Mol2Mol**, with the pretrained PubChem checkpoint `pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior`. **The first version requires no training or fine-tuning.** | [REINVENT4](https://github.com/MolecularAI/REINVENT4) · [Weights](https://zenodo.org/records/20701824) · [Sampling docs](https://github.com/MolecularAI/REINVENT4/blob/main/contrib/reinvent-doc/tutorials/sampling.md) |
 
 ## How the parts fit together
@@ -89,6 +89,7 @@ scripts/
     candidate_properties.py  # RDKit helper used by the R filter
   target/
     prepare_target.r         # Inspect TG2 and extract bound-state coordinates
+    compare_targets.r        # Compare TG2 pocket coverage and align references
 ```
 
 SQL import scripts remain in `sql/`, and saved run inputs and outputs remain in
@@ -242,13 +243,14 @@ The run folder receives:
 - `screening_candidates.smi`: eligible canonical SMILES in the same order as the CSV.
 
 The first run retains 54 of 55 structures, excluding one seed match; 47 retained
-structures have review flags. Next, review these flags and prepare the TG2 `3S3P`
+structures have review flags. Next, review these flags and prepare the TG2 `2Q3Z`
 structure and ligands for a validated, covalent-compatible docking workflow.
 
-The original `3S3P` coordinates are downloaded in `tools/3S3P/` as PDB and
-mmCIF files; `source.txt` records their URLs and SHA-256 checksums. Chain A is
-TG2 and chain B is the peptide inhibitor. The PDB records a covalent link from
-TG2 Cys277 to the inhibitor. These files have not been prepared for docking.
+The active target is **2Q3Z**. Original coordinates are in `tools/2Q3Z/` as PDB
+and mmCIF files; `source.txt` records URLs and SHA-256 checksums. Author chain A
+is TG2 and author chain X is its seven-residue inhibitor. The deposited covalent
+link joins Cys277 SG to atom CE of ONL residue X3. The native inhibitor in this
+structure is the reference for redocking validation.
 
 Inspect and extract working coordinate files using base R (no new packages):
 
@@ -256,11 +258,11 @@ Inspect and extract working coordinate files using base R (no new packages):
 Rscript scripts/target/prepare_target.r
 ```
 
-Outputs are grouped under `tools/3S3P/inspection/`:
+`prepare_target.r` defaults to 2Q3Z. Outputs are grouped under `tools/2Q3Z/inspection/`:
 
 - `tg2_chain_A.pdb`: protein ATOM records without waters or sulfates.
-- `reference_inhibitor_chain_B.pdb`: all five inhibitor residues, including the
-  nonstandard PHQ and XW1 residues, in their observed bound geometry.
+- `reference_inhibitor_chain_X.pdb`: the complete inhibitor, including ONL and
+  terminal ACE/NH2 groups, in its observed bound geometry.
 - `inspection.txt`: summary and outstanding preparation issues.
 - `atom_inventory.csv`, `missing_residues.csv`, `missing_atoms.csv`, and `links.csv`:
   coordinate inventory, depositor-reported gaps, and covalent-link details.
@@ -273,11 +275,52 @@ the protein–inhibitor bond remains documented in the original structure and re
 The original PDB and mmCIF files are unchanged. No missing atoms are modeled,
 hydrogens added, protonation assigned, or covalent chemistry restored by this step.
 
-Inspection found 83 missing residues, 37 residues with missing atoms, and 10
-alternate-location atom records. Two residues with observed atoms within 6 Å of
-the inhibitor (Lys176 and Arg317) have incomplete side chains. Residues 267–276
-immediately precede Cys277 in sequence but lack coordinates; their spatial
-positions cannot be inferred from this file alone. The separated inhibitor is
-a bound-adduct coordinate fragment, not a chemically restored free ligand.
-Next, assess these gaps and choose a repair or alternative reference strategy
-before protonation and covalent redocking validation.
+The active 2Q3Z inspection reports 32 missing residues, no deposited missing-atom
+entries, and no alternate-location atom records. Residues 267–276 are observed.
+Five deposited sequence conflicts remain recorded for review. The separated
+inhibitor is a bound-adduct coordinate fragment, not a chemically restored free
+ligand. Next, review the remaining structural gaps and sequence conflicts, then
+prepare protonation and covalent chemistry before native-inhibitor redocking.
+
+The earlier 3S3P source and its inspection outputs remain in `tools/3S3P/` for
+comparison. Its inspection found 83 missing residues and 37 residues with missing
+atoms, including incomplete Lys176/Arg317 side chains near its inhibitor. To inspect
+that historical structure explicitly in R:
+
+```r
+source("scripts/target/prepare_target.r")
+prepare_target("tools/3S3P/3S3P.pdb")
+```
+
+Compare the downloaded 2Q3Z reference with 3S3P:
+
+```sh
+Rscript scripts/target/compare_targets.r
+```
+
+`tools/2Q3Z/` contains the original PDB/mmCIF files and their download provenance.
+The base-R comparison checks direct UniProt P21980 residue numbering and aligns
+identical observed chain-A C-alpha positions. It fits globally and separately on
+an 8 Å observed-residue shell around the 3S3P inhibitor. A 6 Å shell defines the
+reference pocket used for completeness comparisons. Alternative C-alpha positions
+are selected by occupancy, then label; other alternate atoms count as present
+across conformers and still require review before receptor preparation.
+
+Outputs live together in `tools/target_comparison/3S3P_vs_2Q3Z/`:
+
+- `comparison.txt`: methods, counts, sequence conflicts, and remaining decisions.
+- `residue_comparison.csv`: coverage and missing standard heavy atoms for positions 1–687.
+- `pocket_comparison.csv`: pocket residues, the 267–276 gap, and catalytic residues.
+- `ca_alignment.csv`: aligned residue pairs and positional differences.
+- `2Q3Z_pocket_aligned.pdb`: visualization copy in the reference coordinate frame.
+
+The comparison found 606 identical paired C-alpha positions with global RMSD
+0.667 Å; the local 44-position fit has RMSD 0.827 Å. All 24 observed reference-pocket
+residues have complete standard heavy-atom sets in 2Q3Z, compared with 22 in 3S3P.
+2Q3Z also resolves all ten residues 267–276. Five observed residue identities
+differ between the structures; none are in the defined reference pocket.
+These results supported the switch to 2Q3Z as the active reference. They do not
+verify electron-density quality, assign protonation, or validate docking. The
+comparison script only compares structures; it does not transplant atoms or
+change original coordinates. Preparation uses the original 2Q3Z coordinate frame
+and its own bound inhibitor (author chain X), rather than the aligned visualization copy.

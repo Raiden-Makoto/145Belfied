@@ -1,0 +1,23 @@
+2Q3Z inspection and coordinate extraction
+Source: tools/2Q3Z/2Q3Z.pdb
+Source MD5: b4c039fd793f38b1a11a9a0cf5479dbd
+Status: structure review required; extracts are not docking-ready.
+TG2 coordinate records: 5186
+Inhibitor coordinate records: 46
+Inhibitor chain: X
+Unselected water/sulfate/other coordinate records: 287
+Missing residues reported by depositor: 32
+Residues with missing atoms reported by depositor: 0
+Alternate-location atom records retained: 0
+Protein residues with observed heavy atoms within 6 A of inhibitor: 30
+Of those residues, entries with deposited missing atoms: 0
+Cys277 SG-- ONL CE coordinate distance (A): 1.629
+Missing residue numbers within 15 sequence positions of Cys277: none
+Sequence proximity does not establish the spatial position of a missing residue.
+Alternate locations are preserved for inspection, not selected for docking.
+Waters and sulfates remain available in the original file for later review.
+The separated inhibitor retains bound-adduct chemistry; it is not a free-ligand model.
+Removing chain X does not restore the protein's protonation or Cys277 chemistry.
+Deposited sequence conflict records: 5
+Next: review remaining gaps, alternate conformers, and sequence conflicts,
+then prepare protonation and covalent chemistry for native-inhibitor redocking.
