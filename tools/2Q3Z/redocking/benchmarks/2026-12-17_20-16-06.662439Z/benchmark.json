@@ -1,0 +1,162 @@
+{
+  "started_at_utc": "2026-12-17T20:16:06.662995+00:00",
+  "status": "complete",
+  "configuration": {
+    "preparation_dir": "tools/2Q3Z/redocking",
+    "output_base": "tools/2Q3Z/redocking/benchmarks",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "search": {
+      "runs_per_seed": 50,
+      "max_evaluations": 2500000,
+      "max_generations": 42000,
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "heuristics": false,
+      "autostop": false
+    },
+    "evaluation": {
+      "ligand_heavy_atoms": 46,
+      "rmsd_threshold_angstrom": 2.0,
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "top_poses": 5,
+      "minimum_successful_seeds": 4
+    }
+  },
+  "input_sha256": {
+    "tools/2Q3Z/redocking/preparation.json": "332f28531649a1cf8e64a83ddae150084154e76ca38df0891fdbfc498a9cd601",
+    "tools/2Q3Z/redocking/native_adduct_bound.sdf": "5e88ea2eda352953291b3a1e8c4eabb756757ff6961ee68b36350d75fb9c2525",
+    "tools/2Q3Z/redocking/native_adduct_start.sdf": "0ae95ba8957943d1eabcd79bec8ec42fab24226b9cb5b720d76ecf2df2e74ae9",
+    "tools/2Q3Z/redocking/adduct_flex.pdbqt": "60e364ce1dcab20e6e211ccf67557c4886c9880211d0d51bd62cce344b186982",
+    "tools/2Q3Z/redocking/receptor_rigid.pdbqt": "0aa613ba2405c9cbd4e1de9c3e41f3041921543a65205a9e9c9b85ed50d00638",
+    "tools/2Q3Z/redocking/native_atom_mapping.csv": "08d82a1968b6d1482f0d78e251e9ae80c35bba8dbc5cfcac3d287339efb9124c",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.A.map": "bf3ade0618a715abc4e8c5dc4f2efb2a54c7e30227d22b2f36dda8cb5ba99b3e",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.B.map": "d102b300073e9ebe2610eaebce1dd7579826091e9a15c33fb23e474ec01d7c5e",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.Br.map": "f1b0d221938dfc4c79db9ff44eb915550973ad71b82232b32014995b915948c2",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.C.map": "dea1889d46723b78ddc41484708a05b3d6a6feb0c4e993cc8675aa9cd230ab75",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.Cl.map": "a91e81efe70a513f9089f4b70f19209bfc4351a9fb96d7a02d9e5b8f859197fe",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.F.map": "9b3aba40f65bbc8b63f2298e5696cddb8338f5cd6d44ab9d192349d82bb1b22b",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.HD.map": "5b1cc15e3ea389597d65db445bb7faa286f48b6b564629336be0b8692732f9e8",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.I.map": "e10f1b569f6e148be57f7b8fa3befd534154e8160f2f4afac088a1ddeb30e534",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.N.map": "e74a584c5e6d6cb868c351675b26d3785c6248650e9de05ed09ee84f52c91c03",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.NA.map": "c4de73de59fbfe24957202dc70bb5eb17468db4d40a198fae47b09d4ef50c6da",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.OA.map": "933c88b076b5a1dee3427d6ae16dfd0f4ee459d4617bc6103b1b372374ddafce",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.P.map": "d842734734f01b55338dbf0f494d1adf0631dd50b42fc39cbfb1f5dc19702664",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.S.map": "26c49071c18fa77d91e9b6992f7e5f8321d4cd53c0e438539123d812832b9f62",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.SA.map": "f14b2d688918ec7c5242d3d812edbeffe1a2f27e71fd480b5e26ef1f8cde275e",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.Si.map": "84f42aba44d99041270c5e94fc4e7b96dc58efc44891fa1456fd43d898ad02fd",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.e.map": "07f272218bf43aea5d2701c97f0a605300f5765ecca4ffc62c1d2905b16a71a4",
+    "tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld": "eb15246d22571ca8ddd4012313c94f7c3b55bb8d417181d7325758dd2ff42f6e",
+    "tools/AutoDock-GPU/bin/autodock_gpu": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519"
+  },
+  "executions": [
+    {
+      "seed": 11,
+      "rng": "11,1011,2011",
+      "exit_code": 0,
+      "elapsed_seconds": 52.693,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/adduct_flex.pdbqt --ffile tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/raw/seed_11"
+    },
+    {
+      "seed": 23,
+      "rng": "23,1023,2023",
+      "exit_code": 0,
+      "elapsed_seconds": 48.971,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/adduct_flex.pdbqt --ffile tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/raw/seed_23"
+    },
+    {
+      "seed": 37,
+      "rng": "37,1037,2037",
+      "exit_code": 0,
+      "elapsed_seconds": 48.553,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/adduct_flex.pdbqt --ffile tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/raw/seed_37"
+    },
+    {
+      "seed": 53,
+      "rng": "53,1053,2053",
+      "exit_code": 0,
+      "elapsed_seconds": 49.591,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/adduct_flex.pdbqt --ffile tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/raw/seed_53"
+    },
+    {
+      "seed": 71,
+      "rng": "71,1071,2071",
+      "exit_code": 0,
+      "elapsed_seconds": 49.608,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/adduct_flex.pdbqt --ffile tools/2Q3Z/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/raw/seed_71"
+    }
+  ],
+  "successful_seeds": 1,
+  "passed": false,
+  "seed_results": [
+    {
+      "seed": 11,
+      "poses": 50,
+      "distinct_poses": 12,
+      "top_ranked_rmsd_angstrom": 4.524265114089534,
+      "best_top5_rmsd_angstrom": 2.144558847936906,
+      "best_any_pose_rmsd_angstrom": 1.7335613251154056,
+      "passed": false,
+      "error": ""
+    },
+    {
+      "seed": 23,
+      "poses": 50,
+      "distinct_poses": 11,
+      "top_ranked_rmsd_angstrom": 4.55454614074701,
+      "best_top5_rmsd_angstrom": 2.1951089230180143,
+      "best_any_pose_rmsd_angstrom": 2.1951089230180143,
+      "passed": false,
+      "error": ""
+    },
+    {
+      "seed": 37,
+      "poses": 50,
+      "distinct_poses": 15,
+      "top_ranked_rmsd_angstrom": 4.278291480240812,
+      "best_top5_rmsd_angstrom": 1.5215955688815537,
+      "best_any_pose_rmsd_angstrom": 1.5215955688815537,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "seed": 53,
+      "poses": 50,
+      "distinct_poses": 12,
+      "top_ranked_rmsd_angstrom": 4.4515460190323966,
+      "best_top5_rmsd_angstrom": 2.71005724723849,
+      "best_any_pose_rmsd_angstrom": 2.294502377824744,
+      "passed": false,
+      "error": ""
+    },
+    {
+      "seed": 71,
+      "poses": 50,
+      "distinct_poses": 14,
+      "top_ranked_rmsd_angstrom": 4.282036005192713,
+      "best_top5_rmsd_angstrom": 2.2272313906670793,
+      "best_any_pose_rmsd_angstrom": 2.05277763067352,
+      "passed": false,
+      "error": ""
+    }
+  ],
+  "symmetry_mappings": 4,
+  "metric": "Symmetry-corrected 46-inhibitor-heavy-atom RMSD in the fixed receptor frame; no pose superposition",
+  "ranking": "Ascending AutoDock-GPU reported estimated docking energy, greedy ligand-only 2-A distinct-pose clustering",
+  "limitations": "Native tethered pose recovery only; not reaction kinetics, candidate potency, or a warhead-transfer validation",
+  "execution_script_sha256": "81da979f5d0d30582e16474c8fc0afdb6a32dfdb71c7e01edc944d465d5dfd24",
+  "model_assumptions": {
+    "approach": "Reduce2 hydrogen addition/local H-bond optimization followed by Meeko Gasteiger template charges",
+    "pH_prediction": "No residue pKa/titration calculation; template choices are initial model assumptions",
+    "His335": "HIP selected from Reduce2 hydrogens; retain for the initial benchmark and review in protonation sensitivity analysis",
+    "missing_loops": "32 deposited residues remain unresolved; internal-residue template padding at gaps avoids extra ionic termini",
+    "waters_and_sulfates": "Excluded in the initial dry-receptor model; original structure retained for sensitivity review"
+  },
+  "analysis_script_sha256": "c77ae07a49f9fe48ea01687c093c833e3efda371f65f84930c6118ca5811f46c"
+}

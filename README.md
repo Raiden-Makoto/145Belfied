@@ -331,8 +331,9 @@ and its own bound inhibitor (author chain X), rather than the aligned visualizat
 
 The selected starting method is **Meeko preparation + AutoDock-GPU tethered
 covalent docking**, following the [Meeko tethered-docking workflow](https://meeko.readthedocs.io/en/develop/tutorial3.html).
-Installation and local compatibility checks are complete. Native TG2 redocking
-validation is still pending.
+Installation and local compatibility checks are complete. The initial native TG2
+redocking benchmark completed but failed the declared pose-recovery criterion (1/5
+seeds passed; at least 4/5 required).
 
 - Use the original 2Q3Z coordinate frame: TG2 author chain A and its native
   inhibitor author chain X. Prepare the chemically correct inhibitor–Cys277
@@ -344,7 +345,7 @@ validation is still pending.
   `scripts/docking/`. Record versions, checksums, settings, and random seeds;
   keep local user paths redacted.
 
-The first benchmark will redock only the native 2Q3Z inhibitor. Use five fixed
+The first benchmark redocks only the native 2Q3Z inhibitor. Use five fixed
 random seeds (11, 23, 37, 53, 71), randomizing ligand torsions while retaining
 only the attachment constraints required by the tethered method. Do not use the
 observed ligand pose as the sole starting conformation.
@@ -366,9 +367,11 @@ reactive groups and define supported Cys277 adduct chemistry. Route candidates
 without a supported covalent reaction to a separate assessment rather than
 forcing an attachment. Keep docking scores separate from generation NLL.
 
-**Current status:** the native receptor, tethered adduct, and grids are prepared.
-The next step is the five-seed pose-recovery benchmark. The 54 generated candidates
-remain outside that benchmark batch.
+**Current status:** all 250 native redocking searches completed. Pose recovery
+passed for only one of five seeds, so this setup is not validated for screening.
+The 54 generated candidates remain unscreened. The next step is to diagnose
+sampling and score ranking, including a native-pose scoring control and review
+of the initial protonation model, before changing the protocol.
 
 ## Installed docking toolchain
 
@@ -457,11 +460,65 @@ This is an initial protonation model, not a pKa calculation. Reduce2 selected HI
 for His335, recorded explicitly for later protonation sensitivity review. Waters
 and sulfates are omitted in this initial dry-receptor setup. These assumptions
 must be considered before interpreting docking scores or screening candidates.
-The manifest marks inputs ready for the initial native benchmark; redocking has
-not yet been performed.
+The manifest distinguishes prepared inputs from benchmark validation: inputs are
+ready, redocking has been performed, and native pose recovery has not passed.
 
 Checks can be repeated after preparation with:
 
 ```sh
 bash scripts/docking/run.sh python tests/test_redocking_preparation.py
 ```
+
+
+## Native redocking benchmark results
+
+Run the five-seed benchmark through its R entry point:
+
+```sh
+Rscript scripts/docking/run_redocking.r
+```
+
+The shared settings live in `runs/redocking.toml`. Each seed runs 50 independent
+Lamarckian genetic-algorithm searches, with a population of 150, caps of 2,500,000
+evaluations and 42,000 generations, and 300 local-search iterations. Heuristics
+and autostop are disabled. All three engine RNG integers are recorded per seed.
+The independent starting conformer is approximately 9.85 Å from the bound pose.
+
+The initial run completed all 250 searches on Apple M3 Pro OpenCL. Results are in
+`tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/`:
+
+| Seed | Top-ranked RMSD (Å) | Best top-five distinct RMSD (Å) | Pass (≤2 Å) |
+| --- | ---: | ---: | --- |
+| 11 | 4.52 | 2.14 | No |
+| 23 | 4.55 | 2.20 | No |
+| 37 | 4.28 | 1.52 | Yes |
+| 53 | 4.45 | 2.71 | No |
+| 71 | 4.28 | 2.23 | No |
+
+**Result: failed (1/5 successful seeds; 4/5 required).** Seed 11 sampled a
+1.73 Å pose below the top five distinct ranks; seeds 23, 53, and 71 sampled no
+pose within 2 Å. These observations warrant checking both sampling and ranking;
+they do not identify a single cause. His335 HIP and the dry receptor remain
+explicit initial model assumptions.
+
+`benchmark.json` records settings, engine commands, input hashes, model assumptions,
+and script hashes. `pose_metrics.csv` contains all 250 poses; `seed_metrics.csv`
+contains per-seed outcomes. `poses/` contains the five highest-ranked distinct
+poses per seed. Raw engine outputs and logs stay local and are excluded from Git.
+Scores are the engine's reported estimated docking energies, not measured affinity.
+
+Analysis reconstructs each adduct, checks stereochemistry, fixed CA/CB anchors,
+and the SG–CE bond, then computes symmetry-corrected RMSD over the 46 inhibitor
+heavy atoms in the fixed receptor frame, without superposition. Poses are ranked
+by ascending reported energy and greedily clustered at 2 Å ligand RMSD before
+selecting five distinct representatives. Added cysteine atoms are excluded.
+
+Reanalyze saved raw outputs without rerunning docking with:
+
+```sh
+bash scripts/docking/run.sh python scripts/docking/run_redocking.py --analyze-only tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z
+bash scripts/docking/run.sh python tests/test_redocking_rmsd.py
+```
+
+Candidate screening remains blocked on a validated protocol. No generated
+candidate was docked in this benchmark.

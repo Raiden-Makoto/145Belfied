@@ -1,0 +1,20 @@
+# Native 2Q3Z pose-recovery benchmark; run through scripts/docking/run_redocking.r.
+preparation_dir = "tools/2Q3Z/redocking"
+output_base = "tools/2Q3Z/redocking/benchmarks"
+seeds = [11, 23, 37, 53, 71]
+
+[search]
+runs_per_seed = 50
+max_evaluations = 2500000
+max_generations = 42000
+population_size = 150
+local_search_iterations = 300
+heuristics = false
+autostop = false
+
+[evaluation]
+ligand_heavy_atoms = 46
+rmsd_threshold_angstrom = 2.0
+distinct_pose_rmsd_angstrom = 2.0
+top_poses = 5
+minimum_successful_seeds = 4

@@ -7,7 +7,7 @@
   "attachment": "CYS A277 SG--ONL X3 CE (single thioether bond)",
   "method": "Meeko/AutoDock-GPU tethered flexible-sidechain docking",
   "candidate_screening_performed": false,
-  "redocking_performed": false,
+  "redocking_performed": true,
   "steps": [
     "reduce2",
     "receptor",
@@ -156,5 +156,7 @@
     ],
     "padding_angstrom": 8.0,
     "dielectric_parameter": -42.0
-  }
+  },
+  "latest_benchmark": "tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z/benchmark.json",
+  "native_pose_recovery_passed": false
 }
