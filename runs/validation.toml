@@ -1,0 +1,26 @@
+# Frozen external-ligand test of the receptor-map-only score proposed on 2Q3Z.
+# No score weights or thresholds are tuned against this structure.
+entry = "3S3J"
+protein_chain = "A"
+ligand_chain = "B"
+expected_ligand_heavy_atoms = 42
+ligand_formal_charge = -1
+repair_reference = "tools/2Q3Z/2Q3Z.pdb"
+output_base = "tools/3S3J/validation"
+embedding_seed = 11
+seeds = [11, 23, 37, 53, 71]
+
+[search]
+runs_per_seed = 50
+max_evaluations = 2500000
+max_generations = 42000
+population_size = 150
+local_search_iterations = 300
+heuristics = false
+autostop = false
+
+[evaluation]
+rmsd_threshold_angstrom = 2.0
+distinct_pose_rmsd_angstrom = 2.0
+top_poses = 5
+minimum_successful_seeds = 4

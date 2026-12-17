@@ -1,0 +1,90 @@
+{
+  "method": "Supplementary resonance-equivalent terminal carboxylate oxygen exchange, in both RMSD and distinct-pose clustering; primary frozen results retained",
+  "source_manifest_sha256": "d5e153ba9372eb3a974ceeb8e7f8c08419c4965625bf49d1d9ae4898e4046394",
+  "results": [
+    {
+      "seed": 11,
+      "method": "original_total",
+      "top1_rmsd_angstrom": 3.3800471307738347,
+      "best_top5_rmsd_angstrom": 2.940225773595279,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.7520154856179477
+    },
+    {
+      "seed": 11,
+      "method": "receptor_map_only",
+      "top1_rmsd_angstrom": 2.969366420880042,
+      "best_top5_rmsd_angstrom": 2.969366420880042,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.7520154856179477
+    },
+    {
+      "seed": 23,
+      "method": "original_total",
+      "top1_rmsd_angstrom": 3.3774510571503464,
+      "best_top5_rmsd_angstrom": 2.140012358892354,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.140012358892354
+    },
+    {
+      "seed": 23,
+      "method": "receptor_map_only",
+      "top1_rmsd_angstrom": 2.9538399965278948,
+      "best_top5_rmsd_angstrom": 2.140012358892354,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.140012358892354
+    },
+    {
+      "seed": 37,
+      "method": "original_total",
+      "top1_rmsd_angstrom": 3.375303517305373,
+      "best_top5_rmsd_angstrom": 2.9539922261743294,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.7587856675762485
+    },
+    {
+      "seed": 37,
+      "method": "receptor_map_only",
+      "top1_rmsd_angstrom": 2.9539922261743294,
+      "best_top5_rmsd_angstrom": 2.9539922261743294,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.7587856675762485
+    },
+    {
+      "seed": 53,
+      "method": "original_total",
+      "top1_rmsd_angstrom": 3.376919124259025,
+      "best_top5_rmsd_angstrom": 2.9736083448102595,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.661818901177958
+    },
+    {
+      "seed": 53,
+      "method": "receptor_map_only",
+      "top1_rmsd_angstrom": 2.9736083448102595,
+      "best_top5_rmsd_angstrom": 2.9736083448102595,
+      "top5_passed": false,
+      "best_sampled_rmsd_angstrom": 2.661818901177958
+    },
+    {
+      "seed": 71,
+      "method": "original_total",
+      "top1_rmsd_angstrom": 3.381062153308903,
+      "best_top5_rmsd_angstrom": 1.045159566540048,
+      "top5_passed": true,
+      "best_sampled_rmsd_angstrom": 1.045159566540048
+    },
+    {
+      "seed": 71,
+      "method": "receptor_map_only",
+      "top1_rmsd_angstrom": 1.045159566540048,
+      "best_top5_rmsd_angstrom": 1.045159566540048,
+      "top5_passed": true,
+      "best_sampled_rmsd_angstrom": 1.045159566540048
+    }
+  ],
+  "top5_successful_seeds": {
+    "original_total": 1,
+    "receptor_map_only": 1
+  }
+}

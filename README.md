@@ -710,3 +710,48 @@ Repeat the focused scoring/restart/geometry checks with:
 ```sh
 bash scripts/docking/run.sh python tests/test_ranking_analysis.py
 ```
+
+
+## External ranking validation: completed, failed
+
+The proposed receptor-map-only score was tested on **3S3J**, a different
+DON-derived covalent TG2 inhibitor, with the frozen settings in
+`runs/validation.toml`. All 250 new searches completed. The original 2 Å,
+top-five, 4/5 criterion was retained.
+
+| Score | Top-one recovery | Top-five recovery | Required top-five result |
+| --- | ---: | ---: | --- |
+| Original total | 0/5 | 1/5 | Fail |
+| Receptor maps only | 1/5 | 1/5 | Fail |
+
+Only seed 71 sampled any pose within 2 Å (one pose at approximately 1.05 Å).
+The other four seeds sampled none, so rescoring their existing poses cannot meet
+the recovery requirement. A terminal-carboxylate symmetry robustness check also
+leaves the 1/5 outcome unchanged. The replacement score is not adopted for
+screening; its improvement on 2Q3Z did not transfer to this external test.
+
+The receptor required 120 missing sidechain atoms across 29 residues, including
+Arg317 near the pocket. Repairs use the retained N/CA/CB frames from 2Q3Z and
+rotamer sampling against protein atoms only. Existing heavy coordinates were
+preserved during repair and observed backbone coordinates after preparation.
+This is an external-inhibitor test with a template-repaired receptor, not fully
+independent receptor validation. Unresolved loops, dry-receptor treatment, fixed
+fragment geometry, and the initial His335 HIP assignment remain model assumptions.
+
+[Full validation report and per-seed results](tools/3S3J/validation/2026-12-17_22-08-29.276006Z/report.md)
+include source checksums, product-chemistry checks, repairs, metrics, and selected
+poses. Preparation failures are retained separately; no score weights or
+acceptance thresholds were tuned to the docking results. Raw engine logs and
+large working files are excluded from Git, and local user paths are redacted.
+
+```sh
+Rscript scripts/docking/validate_ranking.r
+Rscript scripts/docking/validate_ranking.r --analyze-only tools/3S3J/validation/2026-12-17_22-08-29.276006Z
+Rscript scripts/docking/validate_ranking.r --carboxylate-symmetry-check tools/3S3J/validation/2026-12-17_22-08-29.276006Z
+bash scripts/docking/run.sh python tests/test_external_validation.py
+```
+
+The next experimental question is whether the fixed geometry, repaired receptor,
+and original search objective prevent sampling the native-like basin. A change
+in score ranking alone has not solved the external pose-recovery problem. The
+54 generated candidates remain unscreened.

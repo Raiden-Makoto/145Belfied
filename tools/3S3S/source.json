@@ -1,0 +1,17 @@
+{
+  "entry": "3S3S",
+  "retrieved_at_utc": "2026-12-17T22:00:41.837782+00:00",
+  "source": "RCSB PDB",
+  "files": {
+    "pdb": {
+      "url": "https://files.rcsb.org/download/3S3S.pdb",
+      "bytes": 462429,
+      "sha256": "7a8b9dd5d6b6344fc5c8428751cf001d51eb512b3abcdecb74eb8aa7449f7f75"
+    },
+    "cif": {
+      "url": "https://files.rcsb.org/download/3S3S.cif",
+      "bytes": 561468,
+      "sha256": "df590979feaeff283473dfaa723f22acfc6d17ff18f2ae4fe028a4ac61494d15"
+    }
+  }
+}
