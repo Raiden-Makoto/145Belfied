@@ -12,3 +12,7 @@ tools/AutoDock-GPU/bin/
 tools/AutoDock-GPU/smoke-input/
 tools/geostd/
 tools/docking/compatibility/
+tools/2Q3Z/redocking/logs/
+tools/2Q3Z/redocking/work/
+tools/2Q3Z/redocking/grids/
+tools/2Q3Z/redocking/receptor.json
