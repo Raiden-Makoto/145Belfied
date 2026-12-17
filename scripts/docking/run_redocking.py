@@ -18,6 +18,8 @@ from meeko import PDBQTMolecule, RDKitMolCreate
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/common"))
 from path_privacy import redact_paths
+sys.path.insert(0, str(ROOT / "scripts/docking"))
+from peptide_geometry import rotatable_amides
 
 
 def save_json(path, value):
@@ -43,7 +45,13 @@ def analysis_context(preparation_dir, settings):
     matches = native.GetSubstructMatches(native, uniquify=False, useChirality=True, maxMatches=10001)
     if not matches or len(matches) == 10001: raise ValueError("Ambiguous/truncated symmetry mapping")
     indices = {(row["chain"],int(row["resno"]),row["atom_name"]):int(row["rdkit_index"]) for row in mapping}
-    return {"native":native, "reference":native.GetConformer().GetPositions(),
+    peptide_ids = [[indices[("X", r, "CH3" if r == 1 else "CA")], indices[("X", r, "C")],
+                    indices[("X", r+1, "N")], indices[("X", r+1, "CA")]] for r in range(1,6)]
+    from rdkit.Chem.rdMolTransforms import GetDihedralDeg
+    return {"peptide_ids":peptide_ids,
+        "fixed_amides":not rotatable_amides(preparation_dir / "adduct_flex.pdbqt"),
+        "start_omega":[GetDihedralDeg(start.GetConformer(), *ids) for ids in peptide_ids],
+        "native":native, "reference":native.GetConformer().GetPositions(),
         "ligand_indices":ligand_indices, "permutations":np.array(matches,dtype=int),
         "anchors":[indices[("A",277,"CA")],indices[("A",277,"CB")]],
         "sg":indices[("A",277,"SG")], "ce":indices[("X",3,"CE")],
@@ -102,6 +110,11 @@ def analyze_seed(seed, dlg_path, context, settings, pose_dir):
         if any(geometry.GetAtomWithIdx(match[index]).GetProp("_CIPCode") != "S"
                for index in context["chiral_centers"]):
             raise ValueError("Docking changed native inhibitor stereochemistry")
+        if context["fixed_amides"]:
+            from rdkit.Chem.rdMolTransforms import GetDihedralDeg
+            angles = [GetDihedralDeg(conformer, *[match[index] for index in ids]) for ids in context["peptide_ids"]]
+            if any(abs((angle-start+180)%360-180) > 1.0 for angle,start in zip(angles,context["start_omega"])):
+                raise ValueError("Docking changed a rigid peptide bond dihedral")
         rmsd = symmetry_rmsd(coords,context["reference"],context["permutations"],context["ligand_indices"])
         coordinates.append(coords)
         rows.append({"seed":seed,"pose_index":i+1,"docking_score_kcal_mol":float(energy),
@@ -177,14 +190,20 @@ def evaluate(directory, state):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--analyze-only",type=Path)
+    parser.add_argument("--preparation-dir", type=Path, help="Use an isolated preparation variant")
+    parser.add_argument("--output-base", type=Path, help="Save a diagnostic control separately")
     args=parser.parse_args()
     if args.analyze_only:
         directory=args.analyze_only.resolve()
         return evaluate(directory,json.loads((directory/"benchmark.json").read_text()))
     with (ROOT/"runs/redocking.toml").open("rb") as handle: config=tomllib.load(handle)
+    if args.preparation_dir: config["preparation_dir"] = str(args.preparation_dir)
+    if args.output_base: config["output_base"] = str(args.output_base)
     prep=ROOT/config["preparation_dir"]
     prepared=json.loads((prep/"preparation.json").read_text())
     if not prepared["ready"]: raise ValueError("Native preparation is not ready")
+    if rotatable_amides(prep/"adduct_flex.pdbqt"):
+        raise ValueError("Prepared adduct contains rotatable amides; regenerate inputs with explicit amide rigidification")
     directory=ROOT/config["output_base"]/datetime.now(timezone.utc).strftime("%Y-%m-%d_%H-%M-%S.%fZ")
     (directory/"raw").mkdir(parents=True)
     inputs=[prep/"preparation.json",prep/"native_adduct_bound.sdf",prep/"native_adduct_start.sdf",

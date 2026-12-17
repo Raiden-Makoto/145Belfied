@@ -1,0 +1,165 @@
+{
+  "prepared_at_utc": "2026-12-17T19:52:06.823020+00:00",
+  "ready": true,
+  "target": "2Q3Z",
+  "protein_chain": "A",
+  "inhibitor_chain": "X",
+  "attachment": "CYS A277 SG--ONL X3 CE (single thioether bond)",
+  "method": "Meeko/AutoDock-GPU tethered flexible-sidechain docking",
+  "candidate_screening_performed": false,
+  "redocking_performed": true,
+  "steps": [
+    "reduce2",
+    "receptor",
+    "adduct",
+    "autogrid"
+  ],
+  "initial_ligand_rmsd_angstrom": 9.847708856594622,
+  "adduct": {
+    "heavy_atoms": 49,
+    "ligand_heavy_atoms": 46,
+    "formal_charge": 0,
+    "stereocenters": [
+      {
+        "resno": 2,
+        "CIP": "S"
+      },
+      {
+        "resno": 3,
+        "CIP": "S"
+      },
+      {
+        "resno": 4,
+        "CIP": "S"
+      },
+      {
+        "resno": 5,
+        "CIP": "S"
+      },
+      {
+        "resno": 6,
+        "CIP": "S"
+      }
+    ],
+    "embedding_seed": 11,
+    "chemistry_source": "Local 2Q3Z mmCIF component bond orders plus peptide bonds and deposited thioether link",
+    "publication": "https://doi.org/10.1371/journal.pbio.0050327",
+    "anchor_model": "Cys277 CA/CB/SG fragment; CA is a capped anchor, not a protein-backbone replacement"
+  },
+  "source_sha256": "bfa2cfddd9cc5fa0864d1e8e046d94e61f2384e219fca3ecf4fd9ccbb21b3a20",
+  "versions": {
+    "meeko": "0.8.0",
+    "rdkit": "2026.9.3",
+    "cctbx-base": "2026.11",
+    "gemmi": "0.7.5"
+  },
+  "validation": {
+    "protein_heavy_atoms_preserved": 5186,
+    "protein_residues_matched": 655,
+    "adduct_chemical_graph_and_stereochemistry_preserved": true,
+    "peptide_bonds": [
+      {
+        "residues": [
+          1,
+          2
+        ],
+        "native_omega_degrees": 178.84877913017112,
+        "start_omega_degrees": -172.49552529408717,
+        "state": "trans"
+      },
+      {
+        "residues": [
+          2,
+          3
+        ],
+        "native_omega_degrees": 178.81563244056494,
+        "start_omega_degrees": -173.56777170722924,
+        "state": "trans"
+      },
+      {
+        "residues": [
+          3,
+          4
+        ],
+        "native_omega_degrees": -179.2358366906183,
+        "start_omega_degrees": 170.51075419777578,
+        "state": "trans"
+      },
+      {
+        "residues": [
+          4,
+          5
+        ],
+        "native_omega_degrees": 177.05592467334532,
+        "start_omega_degrees": -175.95674162292747,
+        "state": "trans"
+      },
+      {
+        "residues": [
+          5,
+          6
+        ],
+        "native_omega_degrees": -179.24745645236368,
+        "start_omega_degrees": 179.02311995704784,
+        "state": "trans"
+      }
+    ],
+    "tether_CA_CB_coordinates_verified": true,
+    "cys277_sidechain_removed_from_rigid_receptor": true,
+    "Cys370_Cys371_disulfide_templates": "CYX/CYX",
+    "His335_template": "HIP",
+    "internal_gap_boundaries": {
+      "306": "ASP",
+      "309": "SER",
+      "318": "ASN",
+      "328": "SER",
+      "406": "GLN",
+      "414": "LYS",
+      "461": "HID",
+      "472": "GLY",
+      "683": "ILE"
+    },
+    "binding_site_same_element_position_max_shift_angstrom": 0.0,
+    "backbone_coordinates_preserved": true,
+    "protein_heavy_atom_max_shift_angstrom": 2.412724186474699,
+    "protein_heavy_atoms_shifted_over_0_1_angstrom": 191,
+    "grid_maps": 17,
+    "adduct_atom_types": [
+      "A",
+      "C",
+      "HD",
+      "N",
+      "OA",
+      "SA"
+    ],
+    "flexible_torsions": 19
+  },
+  "protonation_model": {
+    "approach": "Reduce2 hydrogen addition/local H-bond optimization followed by Meeko Gasteiger template charges",
+    "pH_prediction": "No residue pKa/titration calculation; template choices are initial model assumptions",
+    "His335": "HIP selected from Reduce2 hydrogens; retain for the initial benchmark and review in protonation sensitivity analysis",
+    "missing_loops": "32 deposited residues remain unresolved; internal-residue template padding at gaps avoids extra ionic termini",
+    "waters_and_sulfates": "Excluded in the initial dry-receptor model; original structure retained for sensitivity review"
+  },
+  "readiness_scope": "Prepared inputs for initial native pose-recovery benchmark; not validated for candidate screening",
+  "chemistry_dictionary_sha256": "1f8c72193e6d59be30f65cae6ad322c5dee550ecfd78bd403e300d77c1aaaf55",
+  "grid": {
+    "npts": [
+      80,
+      58,
+      78
+    ],
+    "spacing_angstrom": 0.375,
+    "center_angstrom": [
+      -0.943,
+      -3.023,
+      17.899
+    ],
+    "padding_angstrom": 8.0,
+    "dielectric_parameter": -42.0
+  },
+  "preparation_variant": "All C(=O)-N bonds explicitly rigidified; all other baseline inputs unchanged",
+  "parent_preparation_sha256": "ecdb9c9e24c1e594e7948fa34c286bf22b0b24fd41bed2bc10ea20336473c8a7",
+  "latest_benchmark": "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/benchmark.json",
+  "native_pose_recovery_passed": true
+}

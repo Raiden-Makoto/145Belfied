@@ -332,8 +332,9 @@ and its own bound inhibitor (author chain X), rather than the aligned visualizat
 The selected starting method is **Meeko preparation + AutoDock-GPU tethered
 covalent docking**, following the [Meeko tethered-docking workflow](https://meeko.readthedocs.io/en/develop/tutorial3.html).
 Installation and local compatibility checks are complete. The initial native TG2
-redocking benchmark completed but failed the declared pose-recovery criterion (1/5
-seeds passed; at least 4/5 required).
+redocking benchmark failed (1/5). Diagnosing and explicitly rigidifying two
+proline amides produced a corrective control that passes the unchanged criterion
+(4/5); both runs are retained below.
 
 - Use the original 2Q3Z coordinate frame: TG2 author chain A and its native
   inhibitor author chain X. Prepare the chemically correct inhibitor–Cys277
@@ -367,11 +368,15 @@ reactive groups and define supported Cys277 adduct chemistry. Route candidates
 without a supported covalent reaction to a separate assessment rather than
 forcing an attachment. Keep docking scores separate from generation NLL.
 
-**Current status:** all 250 native redocking searches completed. Pose recovery
-passed for only one of five seeds, so this setup is not validated for screening.
-The 54 generated candidates remain unscreened. The next step is to diagnose
-sampling and score ranking, including a native-pose scoring control and review
-of the initial protonation model, before changing the protocol.
+**Current status:** a 250-search corrective control with explicitly rigidified
+amides passes native pose recovery (4/5), improving on the initial run (1/5).
+The corrected preparation is preserved separately under `diagnostics/amide_rigidified/`.
+The default preparation directory still holds the initial archived inputs; new
+runs reject their rotatable amides until inputs are regenerated with the fixed
+preparation script or the corrected variant is selected explicitly. The 54
+generated candidates remain unscreened. Candidate reaction/adduct classification
+and review of the initial protonation model remain necessary; the control
+validates this native-complex top-five criterion, not general score ranking.
 
 ## Installed docking toolchain
 
@@ -433,6 +438,10 @@ Inputs come from the original 2Q3Z PDB/mmCIF, including the deposited component
 bond dictionary. The native product is modeled as the peptide linked by a single
 thioether bond from Cys277 SG to ONL X3 CE; it is not the unreacted DON precursor.
 The five inhibitor stereocenters and five trans peptide bonds are checked.
+All C(=O)–N bonds are now explicitly rigidified with Meeko SMARTS; this includes
+the tertiary amides leading into proline. New benchmarks reject inputs with
+rotatable amides and check that rigid peptide dihedrals survive docking. The
+initial archived preparation predates this correction.
 
 Outputs are grouped under `tools/2Q3Z/redocking/`:
 
@@ -520,5 +529,88 @@ bash scripts/docking/run.sh python scripts/docking/run_redocking.py --analyze-on
 bash scripts/docking/run.sh python tests/test_redocking_rmsd.py
 ```
 
-Candidate screening remains blocked on a validated protocol. No generated
-candidate was docked in this benchmark.
+The initial preparation failed validation. The corrective experiment below
+passes the native top-five criterion. No generated candidate was docked in
+either benchmark; supported candidate adduct chemistry still needs assessment.
+
+
+## Diagnosing the initial redocking failure
+
+The peptide-geometry audit identified a preparation defect: Meeko's default
+torsion tree left the two tertiary peptide amides leading into proline rotatable.
+All five top-scoring poses twisted at least one of these bonds to approximately
+−82° to −84°, versus the observed trans geometry near 180°. Of 250 poses, 234
+had at least one peptide dihedral more than 30° from trans. This 30° audit flag
+is separate from the unchanged 2 Å pose-recovery criterion. The original checks
+covered starting peptide geometry and output stereochemistry but missed output
+amide geometry; the RMSD-only 1/5 outcome is not sufficient chemical validation.
+
+Run the audit, native-pose scoring control, and isolated corrective experiment:
+
+```sh
+Rscript scripts/docking/diagnose_redocking.r --run-amide-control
+```
+
+`diagnose_redocking.py` writes geometry and per-residue RMSD tables under
+`tools/2Q3Z/redocking/diagnostics/`. The control retains the same starting SDF,
+receptor, grids, seeds, 50 searches per seed, search limits, ranking, and acceptance
+criterion. Only the two amide torsions are removed (21 → 19 torsions). The isolated
+`amide_rigidified/` preparation uses relative links to unchanged baseline inputs;
+results are timestamped under `diagnostics/benchmarks/`. Baseline artifacts remain
+unchanged. Raw engine files and logs are excluded from Git.
+
+The native-pose scoring control gives −20.56 kcal/mol with unoptimized added
+hydrogens. Meeko's two-anchor alignment can rotate the complete molecule about
+the anchor axis, so the control explicitly restores the deposited frame and
+checks a rigid-transform residual below 0.002 Å before scoring. This transform is
+only for constructing the scoring control; benchmark RMSDs never fit the poses.
+The raw native score is not a relaxed-native energy and cannot establish that
+protonation or a particular interaction caused the failure.
+
+In flexres-only docking, the reported zero intermolecular energy does not mean
+receptor maps were ignored: map interactions of flexible atoms enter the internal
+energy total. This is confirmed in the
+[AutoDock-GPU v1.6 scoring implementation](https://github.com/forlilab/AutoDock-GPU/blob/v1.6/host/src/processresult.cpp#L406).
+
+Regression checks for amide rigidity and the native scoring frame:
+
+```sh
+bash scripts/docking/run.sh python tests/test_redocking_amides.py
+```
+
+
+The amide-rigidified control completed another 250 searches and **passed 4/5**:
+
+| Seed | Best top-five distinct RMSD (Å) | Pass (≤2 Å) |
+| --- | ---: | --- |
+| 11 | 1.82495 | Yes |
+| 23 | 2.00188 | No |
+| 37 | 1.88664 | Yes |
+| 53 | 1.92641 | Yes |
+| 71 | 1.90594 | Yes |
+
+Settings and search budgets were unchanged; only the two amide torsions were
+removed. All five seeds now sampled at least one pose below 2 Å, compared with
+two seeds initially. Seed 23 still fails the top-five representative criterion:
+its best sampled pose is 1.59 Å, but its best selected representative is 2.00188 Å.
+The threshold was not rounded or relaxed. All 250 corrected poses retain the
+fixed peptide dihedrals, with no trans-deviation audit flags above 30°.
+
+The score-ranked first pose is still approximately 8.22 Å from native for seeds
+23, 37, and 53. Thus the correction demonstrably improves recovery and meets the
+declared top-five gate, while first-pose ranking remains unreliable. This does
+not isolate the effects of His335 protonation, missing waters, or rigid fragment
+geometry; these assumptions remain candidates for later sensitivity controls.
+
+The complete corrective run is under
+`tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/`.
+`diagnostics/diagnosis.json` links both runs and the native score control;
+`baseline_peptide_geometry.csv` and `amide_control_peptide_geometry.csv` retain
+all pose dihedrals, with per-residue RMSDs in the corresponding residue tables.
+
+A repeat of the corrected benchmark can select the isolated preparation without
+copying the shared TOML:
+
+```sh
+bash scripts/docking/run.sh python scripts/docking/run_redocking.py --preparation-dir tools/2Q3Z/redocking/diagnostics/amide_rigidified --output-base tools/2Q3Z/redocking/diagnostics/benchmarks
+```

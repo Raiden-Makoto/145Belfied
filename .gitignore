@@ -17,3 +17,6 @@ tools/2Q3Z/redocking/work/
 tools/2Q3Z/redocking/grids/
 tools/2Q3Z/redocking/receptor.json
 tools/2Q3Z/redocking/benchmarks/*/raw/
+
+tools/2Q3Z/redocking/diagnostics/raw/
+tools/2Q3Z/redocking/diagnostics/benchmarks/*/raw/

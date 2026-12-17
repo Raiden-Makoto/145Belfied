@@ -131,6 +131,8 @@ def validate_preparation():
     assert max(shifts[key] for key in shifts if key[1] in ("N","CA","C","O")) < 0.002
     rigid = read_atoms(OUT / "receptor_rigid.pdbqt")
     assert (277,"SG") not in rigid and (277,"CA") not in rigid and (277,"CB") not in rigid
+    from peptide_geometry import rotatable_amides
+    assert not rotatable_amides(OUT / "adduct_flex.pdbqt"), "Peptide amides must not be docking torsions"
     flexible_text = (OUT / "adduct_flex.pdbqt").read_text()
     flexible_atoms = [line for line in flexible_text.splitlines() if line.startswith(("ATOM  ","HETATM"))]
     for name in ("CA","CB"):
@@ -265,6 +267,7 @@ def main():
     run("adduct", ["mk_prepare_ligand.py", "-i", str(OUT / "native_adduct_start.sdf"),
         "--receptor", "protein_H.pdb", "--rec_residue", "A:CYS:277",
         "--tether_smarts", "[#6]-[#6]-[#16]-[#6]-[#6](=[#8])", "--tether_smarts_indices", "1", "2",
+        "--rigidify_bonds_smarts", "[#6](=[#8])-[#7]", "--rigidify_bonds_indices", "1", "3",
         "-o", "adduct_flex.pdbqt"])
     for name in ("receptor_rigid.pdbqt", "receptor_rigid.gpf", "boron-silicon-atom_par.dat"):
         if (WORK / name).exists(): shutil.copy2(WORK / name, GRIDS / name)

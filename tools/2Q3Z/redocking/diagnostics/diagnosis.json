@@ -1,0 +1,127 @@
+{
+  "diagnostic_script_sha256": "c777f834cfbc9cb60be7646ff5b4e91928919440e774162ca24b837f5f83af50",
+  "diagnostic_dependency_sha256": {
+    "run_redocking.py": "92499e71cffc68d558e9ae1662eba8bc2ca764d927805bfd85a2529a19187994",
+    "peptide_geometry.py": "a8f4928591f5944d6c42bc21b9f53984799ad10703c625d5bb63b6eae7c6cbdf"
+  },
+  "baseline": "tools/2Q3Z/redocking/benchmarks/2026-12-17_20-16-06.662439Z",
+  "baseline_sha256": "2fc19b1a8b35f24731d476b7b25f39f8551770844727cf6ace035c0f94d1dee2",
+  "baseline_seeds": [
+    {
+      "seed": 11,
+      "near_native_poses": 1,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 49,
+      "top_score": -24.23,
+      "best_sampled_score": -23.3,
+      "best_sampled_rmsd": 1.7335613251154056,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 23,
+      "near_native_poses": 0,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 46,
+      "top_score": -24.2,
+      "best_sampled_score": -24.04,
+      "best_sampled_rmsd": 2.1951089230180143,
+      "best_sampled_distinct_rank": "2"
+    },
+    {
+      "seed": 37,
+      "near_native_poses": 1,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 46,
+      "top_score": -24.21,
+      "best_sampled_score": -23.73,
+      "best_sampled_rmsd": 1.5215955688815537,
+      "best_sampled_distinct_rank": "4"
+    },
+    {
+      "seed": 53,
+      "near_native_poses": 0,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 46,
+      "top_score": -24.2,
+      "best_sampled_score": -23.04,
+      "best_sampled_rmsd": 2.294502377824744,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 71,
+      "near_native_poses": 0,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 47,
+      "top_score": -24.21,
+      "best_sampled_score": -23.31,
+      "best_sampled_rmsd": 2.05277763067352,
+      "best_sampled_distinct_rank": "7"
+    }
+  ],
+  "native_pose_control": {
+    "score_kcal_mol": -20.56,
+    "frame_reconstruction_rmsd_angstrom": 0.00048453102070563264,
+    "scope": "Engine input-pose score via --rlige; tiny accompanying search discarded; added H positions unoptimized",
+    "warning": "Raw crystal pose score is not a relaxed-native energy or measured affinity"
+  },
+  "diagnosis": "Both proline tertiary peptide C-N bonds were rotatable; docking produces nonplanar amides. Baseline stereochemistry checks did not test peptide planarity.",
+  "acceptance_unchanged": "At least 4/5 seeds with <=2 A ligand RMSD among top five distinct poses",
+  "screening_validated": false,
+  "amide_control_preparation": "tools/2Q3Z/redocking/diagnostics/amide_rigidified",
+  "amide_control_torsions": 19,
+  "amide_control_benchmark": "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/benchmark.json",
+  "amide_control_seeds": [
+    {
+      "seed": 11,
+      "near_native_poses": 10,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 0,
+      "top_score": -23.39,
+      "best_sampled_score": -22.73,
+      "best_sampled_rmsd": 1.4455149926262914,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 23,
+      "near_native_poses": 5,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 0,
+      "top_score": -23.46,
+      "best_sampled_score": -22.28,
+      "best_sampled_rmsd": 1.5943957636306223,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 37,
+      "near_native_poses": 10,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 0,
+      "top_score": -23.41,
+      "best_sampled_score": -21.9,
+      "best_sampled_rmsd": 1.789852174760194,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 53,
+      "near_native_poses": 11,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 0,
+      "top_score": -23.45,
+      "best_sampled_score": -22.83,
+      "best_sampled_rmsd": 1.7993214923480823,
+      "best_sampled_distinct_rank": ""
+    },
+    {
+      "seed": 71,
+      "near_native_poses": 7,
+      "poses": 50,
+      "nonplanar_or_cis_peptide_poses": 0,
+      "top_score": -23.39,
+      "best_sampled_score": -22.12,
+      "best_sampled_rmsd": 1.6800007022448595,
+      "best_sampled_distinct_rank": ""
+    }
+  ],
+  "amide_control_passed": true,
+  "amide_control_benchmark_sha256": "c30c3ab0da1064e575f862aae6da21d760283d49393de324327f6973381f50ae"
+}
