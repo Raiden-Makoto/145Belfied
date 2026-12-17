@@ -1,0 +1,59 @@
+{
+  "ranking_dir": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z",
+  "protonation_dir": "tools/2Q3Z/redocking/diagnostics/protonation/2026-12-17_21-49-41.363944Z",
+  "ablation_dir": "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/receptor_map_ablation",
+  "paired_score_gaps": [
+    {
+      "seed": 11,
+      "top_rmsd_angstrom": 1.824945800144318,
+      "near_rmsd_angstrom": 1.4455149926262914,
+      "total_gap_kcal_mol": -0.6600000000000001,
+      "map_gap_kcal_mol": 0.495504990727774,
+      "internal_gap_kcal_mol": -1.1555049907277741
+    },
+    {
+      "seed": 23,
+      "top_rmsd_angstrom": 8.220269140526456,
+      "near_rmsd_angstrom": 1.5818074691519872,
+      "total_gap_kcal_mol": -1.0899999999999999,
+      "map_gap_kcal_mol": 3.400199211399684,
+      "internal_gap_kcal_mol": -4.490199211399684
+    },
+    {
+      "seed": 37,
+      "top_rmsd_angstrom": 8.238994602497616,
+      "near_rmsd_angstrom": 1.789852174760194,
+      "total_gap_kcal_mol": -1.5,
+      "map_gap_kcal_mol": 3.9939783202296173,
+      "internal_gap_kcal_mol": -5.493978320229617
+    },
+    {
+      "seed": 53,
+      "top_rmsd_angstrom": 8.22291849034657,
+      "near_rmsd_angstrom": 1.7993214923480823,
+      "total_gap_kcal_mol": -0.620000000000001,
+      "map_gap_kcal_mol": 3.270550376391304,
+      "internal_gap_kcal_mol": -3.890550376391305
+    },
+    {
+      "seed": 71,
+      "top_rmsd_angstrom": 2.057286724842348,
+      "near_rmsd_angstrom": 1.6800007022448595,
+      "total_gap_kcal_mol": -1.2800000000000011,
+      "map_gap_kcal_mol": 0.3787678474491081,
+      "internal_gap_kcal_mol": -1.6587678474491092
+    }
+  ],
+  "largest_His335_score_change_kcal_mol": 0.08999999999999986,
+  "map_only_top1_successes": 3,
+  "map_only_top5_successes": 5,
+  "writer_script_sha256": "75f2fe5ff9ddcba61e8ccd94d60a59fe12009a75a5d6b60cfe05ae0237a26028",
+  "source_sha256": {
+    "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/ranking.json": "7fed85a36a329a343971f0d9a4ac1635ee554ece41e65a540ab1e04afc22459f",
+    "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/pose_comparison.csv": "d7db1a9d68e59f0635e46c005dadb80ce9395dd150dca65e4fcc26003580dd30",
+    "tools/2Q3Z/redocking/diagnostics/protonation/2026-12-17_21-49-41.363944Z/protonation.json": "fffaba95ea5caff337ca51a4a745acd9e3da08e6971581eaa6aed40eef594d8f",
+    "tools/2Q3Z/redocking/diagnostics/protonation/2026-12-17_21-49-41.363944Z/score_sensitivity.csv": "b5c2d8b4ac28bfcbfc019e648fbb6631f0e17c6e8c78b5959a52c611940c155e",
+    "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/receptor_map_ablation/ablation.json": "6b42d8bbcf8d1d5ac1843441859149c949022a4efd21e6705a81568567cbd871"
+  },
+  "conclusion": "Internal-energy preference contributes to misranking; local refinement and tested His335 states do not resolve it. Map-only ablation improves recovery but is not a validated replacement score."
+}

@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "benchmark": "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/benchmark.json",
+  "benchmark_sha256": "c30c3ab0da1064e575f862aae6da21d760283d49393de324327f6973381f50ae",
+  "script_sha256": "73a831e928b118d13ad29e00acb8f7e0494be9b7473a843fd07f074fe9804d9a",
+  "method": "Rerank unchanged poses by receptor-map total; remove the entire internal-energy term; no fitted weights; fixed original clustering and acceptance threshold",
+  "scope": "Diagnostic ablation only; excludes internal strain/self interactions and is not adopted as a screening score",
+  "top1_successful_seeds": 3,
+  "top5_successful_seeds": 5,
+  "seed_results": [
+    {
+      "seed": 11,
+      "top_ranked_rmsd_angstrom": 1.4994100427426518,
+      "best_top5_rmsd_angstrom": 1.4994100427426518,
+      "top1_within_2A": true,
+      "top5_passed": true
+    },
+    {
+      "seed": 23,
+      "top_ranked_rmsd_angstrom": 1.7675425926180854,
+      "best_top5_rmsd_angstrom": 1.7675425926180854,
+      "top1_within_2A": true,
+      "top5_passed": true
+    },
+    {
+      "seed": 37,
+      "top_ranked_rmsd_angstrom": 2.0937171154798415,
+      "best_top5_rmsd_angstrom": 1.9231938475333752,
+      "top1_within_2A": false,
+      "top5_passed": true
+    },
+    {
+      "seed": 53,
+      "top_ranked_rmsd_angstrom": 2.0536706471484765,
+      "best_top5_rmsd_angstrom": 1.8449808604175677,
+      "top1_within_2A": false,
+      "top5_passed": true
+    },
+    {
+      "seed": 71,
+      "top_ranked_rmsd_angstrom": 1.6800007022448595,
+      "best_top5_rmsd_angstrom": 1.6800007022448595,
+      "top1_within_2A": true,
+      "top5_passed": true
+    }
+  ]
+}

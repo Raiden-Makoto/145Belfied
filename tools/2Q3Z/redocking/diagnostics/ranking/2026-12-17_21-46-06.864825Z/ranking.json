@@ -1,0 +1,325 @@
+{
+  "status": "complete",
+  "configuration": {
+    "benchmark_dir": "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z",
+    "output_base": "tools/2Q3Z/redocking/diagnostics/ranking",
+    "refinement": {
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "max_passes": 6,
+      "score_tolerance_kcal_mol": 0.01,
+      "movement_tolerance_angstrom": 0.02,
+      "seed": [
+        101,
+        1101,
+        2101
+      ]
+    },
+    "contacts": {
+      "heavy_contact_cutoff_angstrom": 4.0,
+      "severe_overlap_angstrom": 0.8,
+      "hbond_h_acceptor_cutoff_angstrom": 2.5,
+      "hbond_donor_acceptor_cutoff_angstrom": 3.5,
+      "hbond_min_angle_degrees": 120.0
+    }
+  },
+  "selections": [
+    {
+      "label": "native",
+      "seed": null,
+      "selection": "deposited_reference",
+      "source_pose_index": null,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/native_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -20.24,
+          "output_score": -21.63,
+          "ligand_movement_angstrom": 0.46118908724453733,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/native_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -21.63,
+          "output_score": -21.66,
+          "ligand_movement_angstrom": 0.06719183952157676,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/refined_1.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -21.66,
+          "output_score": -21.8,
+          "ligand_movement_angstrom": 0.14578966153449746,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/refined_2.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/pass_3"
+        },
+        {
+          "pass": 4,
+          "input_score": -21.8,
+          "output_score": -21.8,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/refined_3.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/native/pass_4"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/native_refined.pdbqt"
+    },
+    {
+      "label": "seed_11_top_ranked",
+      "seed": 11,
+      "selection": "top_ranked",
+      "source_pose_index": 26,
+      "source_docking_score_kcal_mol": -23.39,
+      "source_rmsd_angstrom": 1.824945800144318,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_top_ranked_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -23.39,
+          "output_score": -23.39,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_top_ranked_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_11_top_ranked/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_top_ranked_refined.pdbqt"
+    },
+    {
+      "label": "seed_11_best_sampled",
+      "seed": 11,
+      "selection": "best_sampled",
+      "source_pose_index": 45,
+      "source_docking_score_kcal_mol": -22.73,
+      "source_rmsd_angstrom": 1.4455149926262914,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_best_sampled_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -22.73,
+          "output_score": -22.73,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_best_sampled_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_11_best_sampled/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_11_best_sampled_refined.pdbqt"
+    },
+    {
+      "label": "seed_23_top_ranked",
+      "seed": 23,
+      "selection": "top_ranked",
+      "source_pose_index": 37,
+      "source_docking_score_kcal_mol": -23.46,
+      "source_rmsd_angstrom": 8.220269140526456,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_top_ranked_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -23.46,
+          "output_score": -23.46,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_top_ranked_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_top_ranked/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_top_ranked_refined.pdbqt"
+    },
+    {
+      "label": "seed_23_best_sampled",
+      "seed": 23,
+      "selection": "best_sampled",
+      "source_pose_index": 14,
+      "source_docking_score_kcal_mol": -22.28,
+      "source_rmsd_angstrom": 1.5943957636306223,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_best_sampled_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -22.29,
+          "output_score": -22.35,
+          "ligand_movement_angstrom": 0.061959443068922884,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_best_sampled_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_best_sampled/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -22.35,
+          "output_score": -22.37,
+          "ligand_movement_angstrom": 0.022613497734428924,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_best_sampled/refined_1.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_best_sampled/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -22.37,
+          "output_score": -22.37,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_best_sampled/refined_2.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_23_best_sampled/pass_3"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_23_best_sampled_refined.pdbqt"
+    },
+    {
+      "label": "seed_37_top_ranked",
+      "seed": 37,
+      "selection": "top_ranked",
+      "source_pose_index": 36,
+      "source_docking_score_kcal_mol": -23.41,
+      "source_rmsd_angstrom": 8.238994602497616,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_top_ranked_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -23.41,
+          "output_score": -23.41,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_top_ranked_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_37_top_ranked/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_top_ranked_refined.pdbqt"
+    },
+    {
+      "label": "seed_37_best_sampled",
+      "seed": 37,
+      "selection": "best_sampled",
+      "source_pose_index": 45,
+      "source_docking_score_kcal_mol": -21.9,
+      "source_rmsd_angstrom": 1.789852174760194,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_best_sampled_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -21.91,
+          "output_score": -21.91,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_best_sampled_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_37_best_sampled/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_37_best_sampled_refined.pdbqt"
+    },
+    {
+      "label": "seed_53_top_ranked",
+      "seed": 53,
+      "selection": "top_ranked",
+      "source_pose_index": 29,
+      "source_docking_score_kcal_mol": -23.45,
+      "source_rmsd_angstrom": 8.22291849034657,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_top_ranked_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -23.45,
+          "output_score": -23.45,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_top_ranked_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_53_top_ranked/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_top_ranked_refined.pdbqt"
+    },
+    {
+      "label": "seed_53_best_sampled",
+      "seed": 53,
+      "selection": "best_sampled",
+      "source_pose_index": 44,
+      "source_docking_score_kcal_mol": -22.83,
+      "source_rmsd_angstrom": 1.7993214923480823,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_best_sampled_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -22.83,
+          "output_score": -22.83,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_best_sampled_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_53_best_sampled/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_53_best_sampled_refined.pdbqt"
+    },
+    {
+      "label": "seed_71_top_ranked",
+      "seed": 71,
+      "selection": "top_ranked",
+      "source_pose_index": 32,
+      "source_docking_score_kcal_mol": -23.39,
+      "source_rmsd_angstrom": 2.057286724842348,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_top_ranked_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -23.41,
+          "output_score": -23.41,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_top_ranked_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_71_top_ranked/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_top_ranked_refined.pdbqt"
+    },
+    {
+      "label": "seed_71_best_sampled",
+      "seed": 71,
+      "selection": "best_sampled",
+      "source_pose_index": 10,
+      "source_docking_score_kcal_mol": -22.12,
+      "source_rmsd_angstrom": 1.6800007022448595,
+      "path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_best_sampled_input.pdbqt",
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -22.13,
+          "output_score": -22.13,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_best_sampled_input.pdbqt --ffile tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld --loadxml tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/zero_restart.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/raw/seed_71_best_sampled/pass_1"
+        }
+      ],
+      "converged": true,
+      "refined_path": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/poses/seed_71_best_sampled_refined.pdbqt"
+    }
+  ],
+  "benchmark_sha256": "c30c3ab0da1064e575f862aae6da21d760283d49393de324327f6973381f50ae",
+  "script_sha256": "29a56dfdd2eabbfc02c7a82c18389002ba1a0f1fe9a798578b03991999dabea4",
+  "input_sha256": {
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/preparation.json": "220b67b539acb867934df690c432b9844c692802e60bc0b01a46271c6763fe00",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/native_adduct_bound.sdf": "5e88ea2eda352953291b3a1e8c4eabb756757ff6961ee68b36350d75fb9c2525",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/native_adduct_start.sdf": "0ae95ba8957943d1eabcd79bec8ec42fab24226b9cb5b720d76ecf2df2e74ae9",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/adduct_flex.pdbqt": "f4a9162ddf8ec25f696771236eb41a1b7597e1623cf0ddb06202cb39e3974b30",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/receptor_rigid.pdbqt": "0aa613ba2405c9cbd4e1de9c3e41f3041921543a65205a9e9c9b85ed50d00638",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/native_atom_mapping.csv": "08d82a1968b6d1482f0d78e251e9ae80c35bba8dbc5cfcac3d287339efb9124c",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.A.map": "bf3ade0618a715abc4e8c5dc4f2efb2a54c7e30227d22b2f36dda8cb5ba99b3e",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.B.map": "d102b300073e9ebe2610eaebce1dd7579826091e9a15c33fb23e474ec01d7c5e",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.Br.map": "f1b0d221938dfc4c79db9ff44eb915550973ad71b82232b32014995b915948c2",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.C.map": "dea1889d46723b78ddc41484708a05b3d6a6feb0c4e993cc8675aa9cd230ab75",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.Cl.map": "a91e81efe70a513f9089f4b70f19209bfc4351a9fb96d7a02d9e5b8f859197fe",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.F.map": "9b3aba40f65bbc8b63f2298e5696cddb8338f5cd6d44ab9d192349d82bb1b22b",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.HD.map": "5b1cc15e3ea389597d65db445bb7faa286f48b6b564629336be0b8692732f9e8",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.I.map": "e10f1b569f6e148be57f7b8fa3befd534154e8160f2f4afac088a1ddeb30e534",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.N.map": "e74a584c5e6d6cb868c351675b26d3785c6248650e9de05ed09ee84f52c91c03",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.NA.map": "c4de73de59fbfe24957202dc70bb5eb17468db4d40a198fae47b09d4ef50c6da",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.OA.map": "933c88b076b5a1dee3427d6ae16dfd0f4ee459d4617bc6103b1b372374ddafce",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.P.map": "d842734734f01b55338dbf0f494d1adf0631dd50b42fc39cbfb1f5dc19702664",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.S.map": "26c49071c18fa77d91e9b6992f7e5f8321d4cd53c0e438539123d812832b9f62",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.SA.map": "f14b2d688918ec7c5242d3d812edbeffe1a2f27e71fd480b5e26ef1f8cde275e",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.Si.map": "84f42aba44d99041270c5e94fc4e7b96dc58efc44891fa1456fd43d898ad02fd",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.e.map": "07f272218bf43aea5d2701c97f0a605300f5765ecca4ffc62c1d2905b16a71a4",
+    "tools/2Q3Z/redocking/diagnostics/amide_rigidified/grids/receptor_rigid.maps.fld": "eb15246d22571ca8ddd4012313c94f7c3b55bb8d417181d7325758dd2ff42f6e",
+    "tools/AutoDock-GPU/bin/autodock_gpu": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519"
+  },
+  "method": "Identical supplied-pose populations; one ADADELTA local-search generation per pass; mutation/crossover off; rigid receptor, anchors and amides; no harmonic positional restraints",
+  "limitations": [
+    "Diagnostic selected-pose comparison; not reranking all 250 poses or candidate screening",
+    "Native and generated poses retain their own fixed bond lengths/angles and rigid-fragment geometry",
+    "MMFF94s H-only-optimized internal energies are separate from AD4 docking scores and are not strain free energies",
+    "Contacts exclude Cys277 covalent residue; overlap flags and hydrogen bonds are geometric diagnostics",
+    "A maximum-pass stop is not evidence of convergence; per-pose status is reported"
+  ],
+  "all_refinements_converged": true,
+  "analysis_script_sha256": "da6942f04c52614e086ca563179d5c7a4e2a96d90054e04b1535224542f097ff",
+  "score_decomposition": "Trilinear type map + q*electrostatic map + abs(q)*desolvation map; first two tether anchors excluded as in AD-GPU; internal term is total minus map sum (rounded total scores)",
+  "source_references": [
+    "https://github.com/forlilab/AutoDock-GPU/blob/v1.6/host/src/processligand.cpp",
+    "https://github.com/forlilab/AutoDock-GPU/blob/v1.6/host/src/getparameters.cpp"
+  ]
+}

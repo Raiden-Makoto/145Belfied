@@ -20,3 +20,6 @@ tools/2Q3Z/redocking/benchmarks/*/raw/
 
 tools/2Q3Z/redocking/diagnostics/raw/
 tools/2Q3Z/redocking/diagnostics/benchmarks/*/raw/
+
+tools/2Q3Z/redocking/diagnostics/ranking/*/raw/
+tools/2Q3Z/redocking/diagnostics/protonation/*/raw/

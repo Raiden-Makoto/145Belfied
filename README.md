@@ -614,3 +614,99 @@ copying the shared TOML:
 ```sh
 bash scripts/docking/run.sh python scripts/docking/run_redocking.py --preparation-dir tools/2Q3Z/redocking/diagnostics/amide_rigidified --output-base tools/2Q3Z/redocking/diagnostics/benchmarks
 ```
+
+
+## Agreed plan for diagnosing pose ranking
+
+Recorded 2026-12-17. The amide-rigidified native benchmark meets the existing
+4/5 top-five recovery criterion, but first-ranked poses remain unreliable.
+**Executed:** pose comparison and constrained torsion-space relaxation/rescoring
+of 11 structures, fixed-pose HIP/HID/HIE sensitivity, and an internal-score
+ablation across all 250 poses. Results and remaining work are recorded below.
+
+1. Compare the deposited native adduct with each seed's top-ranked pose and its
+   best sampled native-like pose from the corrected benchmark. Record source
+   pose IDs and scores, per-residue displacements, clashes, peptide geometry,
+   ligand strain, and receptor contacts, including hydrogen bonds. Native RMSD
+   labels diagnose this benchmark; they must not become a candidate-ranking rule.
+2. Relax and rescore the reference and selected poses using the same treatment.
+   Keep the receptor model, atom typing, charges, covalent attachment, fixed
+   CA/CB anchors, and rigid peptide geometry consistent. Record the optimizer,
+   restraints, convergence limits, and scoring settings before running the
+   comparison. Report both scores and coordinate changes before/after relaxation;
+   keep optimization energies distinct from docking scores. Do not compare the
+   earlier unrelaxed native score directly with differently treated poses.
+3. Test His335 protonation as a separate controlled change: compare the current
+   charged HIP model with chemically plausible neutral HID/HIE alternatives.
+   Rebuild the corresponding receptor charges and grids, retain the same ligand
+   treatment and search settings, and assess both contacts and pose ranking.
+   Treat these as sensitivity experiments, not a pKa determination.
+4. If ranking remains poor, evaluate an alternative scoring method compatible
+   with the covalent adduct and tether constraints. Check it on additional
+   suitable experimental complexes before using it to rank generated candidates.
+
+Use the corrected run at
+`tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/`
+as the reference. Preserve both completed benchmarks and change one factor at a
+time. Keep the original ≤2 Å, top-five, ≥4/5 acceptance criterion unchanged;
+report top-ranked recovery and score differences as additional outcomes.
+Save diagnostic scripts under `scripts/docking/`, results in separate named or
+timestamped folders under `tools/2Q3Z/redocking/diagnostics/`, and provenance,
+settings, input hashes, and source pose identities with each result. Keep local
+user paths redacted and raw engine logs excluded from Git.
+
+The 54 generated candidates remain unscreened while ranking diagnostics and
+supported candidate adduct chemistry are assessed.
+
+
+## Executed ranking diagnostics
+
+The complete report and score-decomposition figure are in
+[the ranking diagnostic report](tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z/report.md).
+The native reference plus each seed's first-ranked and closest sampled poses
+were refined identically from supplied zero-offset populations with mutation
+and crossover disabled. The receptor, CA/CB anchors, bond lengths, and peptide
+amides stay fixed; this is constrained torsion-space optimization without
+harmonic positional restraints. Geometry and score-reproduction checks passed.
+
+Local refinement did not correct the misranking. In seeds 23, 37, and 53, the
+wrong first poses have receptor-map terms 3.27–3.99 kcal/mol worse than the
+closest sampled poses, but internal terms 3.89–5.49 kcal/mol more favorable.
+The internal term outweighs the receptor preference. These are model score
+components, not measured binding energies. Native and generated conformers
+retain different fixed bond/angle and rigid-fragment geometry, which remains
+another model limitation.
+
+His335 HIP/HID/HIE sensitivity on the same refined poses changed scores by at
+most 0.09 kcal/mol and did not reverse those three preferences. All atoms outside
+His335 and the grid geometry were verified unchanged. This control does not
+predict pKa or replace a new docking benchmark for another protonation model.
+
+Removing the internal term as a diagnostic reranking of all 250 poses improved
+first-pose recovery from 1/5 to 3/5 and top-five recovery from 4/5 to 5/5. No
+weights were fitted and the original RMSD threshold/clustering were retained.
+This ablation omits intramolecular penalties and has **not** been adopted as a
+candidate-screening score. Independent validation of a covalent-compatible
+alternative scoring treatment remains outstanding; generated candidates remain
+unscreened.
+
+Reproduce the analyses through their R entry points:
+
+```sh
+Rscript scripts/docking/analyze_ranking.r
+Rscript scripts/docking/analyze_protonation.r tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z
+Rscript scripts/docking/ablate_internal_score.r
+```
+
+`runs/ranking.toml` records comparison inputs, refinement limits, and contact
+criteria. Ranking outputs are timestamped under `diagnostics/ranking/`, His335
+controls under `diagnostics/protonation/`, and the map-only ablation under the
+corrected benchmark's `receptor_map_ablation/`. Metrics, input identities,
+refined poses, provenance, and the comparison figure are retained; raw engine
+files and logs are Git-ignored and user paths are redacted.
+
+Repeat the focused scoring/restart/geometry checks with:
+
+```sh
+bash scripts/docking/run.sh python tests/test_ranking_analysis.py
+```

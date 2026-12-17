@@ -1,0 +1,20 @@
+# Pose-ranking diagnostic; selections use native RMSD only to label this control.
+benchmark_dir = "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z"
+output_base = "tools/2Q3Z/redocking/diagnostics/ranking"
+
+[refinement]
+# Identical zero-torsion-offset populations start from each supplied pose.
+# Mutation/crossover disabled; fixed receptor, anchors and rigid amides.
+population_size = 150
+local_search_iterations = 300
+max_passes = 6
+score_tolerance_kcal_mol = 0.01
+movement_tolerance_angstrom = 0.02
+seed = [101, 1101, 2101]
+
+[contacts]
+heavy_contact_cutoff_angstrom = 4.0
+severe_overlap_angstrom = 0.8
+hbond_h_acceptor_cutoff_angstrom = 2.5
+hbond_donor_acceptor_cutoff_angstrom = 3.5
+hbond_min_angle_degrees = 120.0

@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "ranking_dir": "tools/2Q3Z/redocking/diagnostics/ranking/2026-12-17_21-46-06.864825Z",
+  "ranking_manifest_sha256": "7fed85a36a329a343971f0d9a4ac1635ee554ece41e65a540ab1e04afc22459f",
+  "script_sha256": "811324cebd762ba4e6182f95cfd95821c75661d2c7fce214e82878276cf198fd",
+  "states": [
+    "HIP",
+    "HID",
+    "HIE"
+  ],
+  "method": "Fixed refined poses; same ligand charges and geometry; rebuild only His335 protonation and receptor maps; score-only comparisons",
+  "limitations": "Sensitivity of 11 selected poses, not a pKa determination or a new docking benchmark",
+  "settings": {
+    "score_mode": "--rlige 1 input-pose energy; accompanying tiny search discarded"
+  },
+  "models": {
+    "HIP": {
+      "template": "HIP",
+      "formal_charge": 1,
+      "receptor_sha256": "0aa613ba2405c9cbd4e1de9c3e41f3041921543a65205a9e9c9b85ed50d00638"
+    },
+    "HID": {
+      "template": "HID",
+      "formal_charge": 0,
+      "receptor_sha256": "4790e13746a30b6b1468a6e02bd5aa1ec433caf3eb0c3d6862e5c7c6cf8622ee",
+      "gpf_sha256": "5d5f5c2f5ba6176a2ca9b1aba6925410b778e935a67366b2ff53f0d3c3a39c40",
+      "map_sha256": {
+        "receptor_rigid.B.map": "d64b843ee42366f1351fa96e046cabe2e84d0492f541ce772c073adc5a6137ab",
+        "receptor_rigid.C.map": "4c5c10aa8bc931a60d1581c0204ff16e51ea0d58505a20cad4acae5db514f23f",
+        "receptor_rigid.A.map": "06dff694fb62c2fa8d027adf8ce5a52ac4bec30554bb45ad87391bdd5ee177d7",
+        "receptor_rigid.SA.map": "3c3ad74dc6843f69c3783d4e6484c8b1afd3e000507dbc8e0de34b5b97b62102",
+        "receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+        "receptor_rigid.S.map": "df732e947b3c9af63b249e52b4d24ef06df1a233f47c6282758a1063af0d8cd9",
+        "receptor_rigid.e.map": "8d6583ceacfbbd6399a9bbd632604234a94c51239d4b3338e9931711c7fc14bc",
+        "receptor_rigid.P.map": "c2ab3bc954f5be36247c1419e746d146e290227b8be00993284f97da382eb6d8",
+        "receptor_rigid.F.map": "0f2fbcddc8479c0c04fd7e378b01f51e86f78c06a8ba79956b06cee4475632c5",
+        "receptor_rigid.Cl.map": "f49fe7417e3aa8b8b5ea8e85fa380223b85743b27a6e26f4d00166f33f7a7cba",
+        "receptor_rigid.Br.map": "6f7e7a2f5cf4d04d93b8369d51fb113ef714f9cf22e2cd228f3f11e3e60d8e21",
+        "receptor_rigid.OA.map": "5759b640dd6ab303db18bd891dc5839329eeb02f3ffc3f469a65c3a3698ff7dd",
+        "receptor_rigid.NA.map": "4a847b2e033781879cd9e141adba331e03e02650d4824b9323cf78f677f6022b",
+        "receptor_rigid.HD.map": "c9c9f2ddb3b9ce21407aefb724933d4deefba00393694476c508435a3f51dd05",
+        "receptor_rigid.I.map": "f20fda0b0fb0ddb1e1083c24a85cca65aabf6fc86f570db77c7d7491f00da351",
+        "receptor_rigid.Si.map": "aa01b20d07d9007e575a5209b116acf9d8de766961c920170fa54e0efe27c959",
+        "receptor_rigid.N.map": "80e73d238b5f5ebd4601aadb4376a86080cc949a6dbeb8ab571466e0a15ae398"
+      },
+      "other_receptor_atoms_identical": true,
+      "grid_geometry_identical": true
+    },
+    "HIE": {
+      "template": "HIE",
+      "formal_charge": 0,
+      "receptor_sha256": "47c34db41094b4083f0e6ce00dbedaf8bcbd7e5497b49ac6d104bc5a8202eb96",
+      "gpf_sha256": "5d5f5c2f5ba6176a2ca9b1aba6925410b778e935a67366b2ff53f0d3c3a39c40",
+      "map_sha256": {
+        "receptor_rigid.B.map": "91a8cfabe3486eda60a91c4f485059ad6b06d80def9e917d5a82bc5336a9c69f",
+        "receptor_rigid.C.map": "82ee89844ebe58b71e0c84908d7c90a23be024bf7fedb186a732c30caa9329a4",
+        "receptor_rigid.A.map": "fea460609caa22e4eb8ba8e9e4a1e428cd0becbc202aa0180dd16632255b6a5d",
+        "receptor_rigid.SA.map": "3cc3a92ad4edd783dac9dabe391568f9b2b79429530204a1c3738e55d084ae49",
+        "receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+        "receptor_rigid.S.map": "e599f9c6f66426454863e1e513ccc67107dad3e696e4eaa3e9f6c5fdcdec504d",
+        "receptor_rigid.e.map": "25506cf7320f8975865db7208b716e40f861681123dc4b4a5bdc03fb8e7590e5",
+        "receptor_rigid.P.map": "6ebc4b4fccf6a493bf27c4441fde745ab80388380ba0265656fca6b3b07dbb5e",
+        "receptor_rigid.F.map": "b50d7f98efd856111fc187e449a03bea44d980747ff27f45f310a6896da2daa3",
+        "receptor_rigid.Cl.map": "02bf70a32ba8b6f4c048adf8b31d61a02f140e81dc28c88d1a6a2b78218c57dc",
+        "receptor_rigid.Br.map": "a52ccaf1f53aaedb467d9c6e20b6fc02929a2dd6fbe463cd6f7500268ee41601",
+        "receptor_rigid.OA.map": "e04a26797bc63d0bf796778122436d0c41234859c8ab10e33bc67a4e82ce840a",
+        "receptor_rigid.NA.map": "768923480773e5de105cd3e3c2e09f64d6f6514c3b0d99600481cbb82395f9e1",
+        "receptor_rigid.HD.map": "c44f51e7bbc8b9db7b39c9356521ad3299a0f696c1600262f436ad66451ec4ef",
+        "receptor_rigid.I.map": "079473e3517aaa892d8b6c6354d6295eea0ef33fd1e3776b0b3591cf548c7f5c",
+        "receptor_rigid.Si.map": "c891c459e591894d6ade23932624d0fc269eeb55d5c0ae5609751f740b32ad35",
+        "receptor_rigid.N.map": "b2655f9ac7fd3095db82dc5e4820e652e4af95501d33cde3845e1a67efd78faf"
+      },
+      "other_receptor_atoms_identical": true,
+      "grid_geometry_identical": true
+    }
+  }
+}
