@@ -1,0 +1,112 @@
+{
+  "autodock_gpu": {
+    "release": "v1.6",
+    "asset": "adgpu-v1.6_macos_aarch64_ocl_128wi",
+    "url": "https://github.com/forlilab/AutoDock-GPU/releases/download/v1.6/adgpu-v1.6_macos_aarch64_ocl_128wi",
+    "local_path": "tools/AutoDock-GPU/bin/autodock_gpu",
+    "sha256": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519",
+    "checksum_note": "Locally recorded SHA-256; release API does not publish an asset digest."
+  },
+  "geostd": {
+    "revision": "6df43e61c90697b72cff0389cc9003ac0613f8e3",
+    "url": "https://codeload.github.com/phenix-project/geostd/tar.gz/6df43e61c90697b72cff0389cc9003ac0613f8e3",
+    "local_path": "tools/geostd",
+    "archive_sha256": "2cefed52b0565745fbb460242187c7b3a0c5f0e80455a34966570abbfb071710"
+  },
+  "smoke_input": {
+    "repository": "https://github.com/forlilab/AutoDock-GPU",
+    "ref": "v1.6",
+    "files": [
+      {
+        "name": "1STP.pdb",
+        "git_blob_sha1": "66cd9466e1487621b1093717c8fe9efba517350f"
+      },
+      {
+        "name": "1stp.dpf",
+        "git_blob_sha1": "225bc2beb859443efc577d67c32a92bd7824f984"
+      },
+      {
+        "name": "1stp.glg",
+        "git_blob_sha1": "1f4472c652b2a60648dd7c53c65a403a7b1d4f20"
+      },
+      {
+        "name": "1stp.gpf",
+        "git_blob_sha1": "911ed9c75092134b9b6ea5e81128af8a27c2f6c0"
+      },
+      {
+        "name": "1stp_ligand.pdb",
+        "git_blob_sha1": "3543cdc40a64220a8f7c107733df073f8ea7eabe"
+      },
+      {
+        "name": "1stp_ligand.pdbqt",
+        "git_blob_sha1": "3c396ee3f48ae71d44749eadb51d189bcc531679"
+      },
+      {
+        "name": "1stp_ligand_NOTORSIONS.pdbqt",
+        "git_blob_sha1": "62f2abd63965f3a0ee06f6866cf8d4c819053118"
+      },
+      {
+        "name": "1stp_nrun10.dpf",
+        "git_blob_sha1": "225bc2beb859443efc577d67c32a92bd7824f984"
+      },
+      {
+        "name": "1stp_nrun100.dpf",
+        "git_blob_sha1": "b18761f4fe759aec18dc4c24896c54888d498402"
+      },
+      {
+        "name": "1stp_protein.A.map",
+        "git_blob_sha1": "070bccef11dce5bd2b7cd99345c1bd2b717a4254"
+      },
+      {
+        "name": "1stp_protein.C.map",
+        "git_blob_sha1": "a4073d968eabbd1ddbbbdea5a1e8ac3ab3629705"
+      },
+      {
+        "name": "1stp_protein.HD.map",
+        "git_blob_sha1": "bde1f6162a949ebd77306e975dfe6bb5625dba42"
+      },
+      {
+        "name": "1stp_protein.N.map",
+        "git_blob_sha1": "7e350cac7194317a83f6400ecb515146648b4ebc"
+      },
+      {
+        "name": "1stp_protein.OA.map",
+        "git_blob_sha1": "2dd71a81288aa3917269317386b35b5195aa378f"
+      },
+      {
+        "name": "1stp_protein.SA.map",
+        "git_blob_sha1": "309757ff6c482f7d50c2da63a07550805d47dbb4"
+      },
+      {
+        "name": "1stp_protein.d.map",
+        "git_blob_sha1": "4e9f4e5b6ecd6db536e26ed11c984c86b8c5ba0a"
+      },
+      {
+        "name": "1stp_protein.e.map",
+        "git_blob_sha1": "4c6c71c8f79df5054603f5255b82a4c7a4afca5b"
+      },
+      {
+        "name": "1stp_protein.maps.fld",
+        "git_blob_sha1": "a02da434c57ecba14c53b20225ae619527ad5ad7"
+      },
+      {
+        "name": "1stp_protein.maps.xyz",
+        "git_blob_sha1": "5f66592197569ce94de3155b829536a4a2401f9d"
+      },
+      {
+        "name": "1stp_protein.pdb",
+        "git_blob_sha1": "f7834199036bc363f9bef31d389843149b282f59"
+      },
+      {
+        "name": "1stp_protein.pdbqt",
+        "git_blob_sha1": "fd4f079f7dad36a2a00eb214ee6cbfa8c94bedfe"
+      }
+    ]
+  },
+  "prody": {
+    "version": "2.6.1",
+    "installation": "pip source build within .conda/docking; native arm64",
+    "source_url": "https://files.pythonhosted.org/packages/09/bd/2fbeee84c1f314d9fc502c4bf434eafc83d375aa53a4a46e9574b41e665b/prody-2.6.1.tar.gz",
+    "source_sha256": "911a8ca3ea7c5f8cd1a9c632e7d7f6e09ea1937db84d147030d08ff8c44b200b"
+  }
+}

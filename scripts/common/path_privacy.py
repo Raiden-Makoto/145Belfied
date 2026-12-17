@@ -15,6 +15,7 @@ def redact_paths(text):
         text = text.replace(HOME, "[USER_HOME]")
     text = re.sub(r"/(?:Users|home)/[^/\s\"']+", "[USER_HOME]", text)
     text = re.sub(r"(?:/private)?/var/folders/[^\s\"']+", "[TEMP]", text)
+    text = re.sub(r"\bby\s+" + re.escape(Path.home().name) + r"\b", "by [USER]", text)
     return text
 
 

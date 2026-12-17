@@ -1,4 +1,6 @@
-# Celiac drug discovery
+# TG2Scout
+
+Model-driven discovery of TG2 inhibitors for celiac disease.
 
 ## Project brief
 
@@ -324,3 +326,91 @@ verify electron-density quality, assign protonation, or validate docking. The
 comparison script only compares structures; it does not transplant atoms or
 change original coordinates. Preparation uses the original 2Q3Z coordinate frame
 and its own bound inhibitor (author chain X), rather than the aligned visualization copy.
+
+## Selected docking method and validation gate
+
+The selected starting method is **Meeko preparation + AutoDock-GPU tethered
+covalent docking**, following the [Meeko tethered-docking workflow](https://meeko.readthedocs.io/en/develop/tutorial3.html).
+Installation and local compatibility checks are complete. Native TG2 redocking
+validation is still pending.
+
+- Use the original 2Q3Z coordinate frame: TG2 author chain A and its native
+  inhibitor author chain X. Prepare the chemically correct inhibitor–Cys277
+  adduct, accounting for the deposited SG–ONL CE attachment.
+- Test the Apple Silicon OpenCL build from the [official AutoDock-GPU releases](https://github.com/forlilab/AutoDock-GPU/releases)
+  before preparing a production batch. This backend is separate from Mol2Mol's MPS backend.
+- Keep docking dependencies in the dedicated project-local Conda environment, `.conda/docking`.
+  Store the engine under `tools/AutoDock-GPU/` and future workflow scripts under
+  `scripts/docking/`. Record versions, checksums, settings, and random seeds;
+  keep local user paths redacted.
+
+The first benchmark will redock only the native 2Q3Z inhibitor. Use five fixed
+random seeds (11, 23, 37, 53, 71), randomizing ligand torsions while retaining
+only the attachment constraints required by the tethered method. Do not use the
+observed ligand pose as the sole starting conformation.
+
+The initial project acceptance criterion is a symmetry-aware ligand heavy-atom
+RMSD of **2.0 Å or less among the five highest-ranked distinct poses in at least
+four of the five seed runs**. Use a verified atom mapping to the observed chain-X
+inhibitor, evaluate in the fixed receptor coordinate frame, and exclude added
+cysteine anchor/dummy atoms from the ligand RMSD. Do not independently superpose
+the predicted ligand onto the reference. Report top-ranked and best-of-five
+RMSDs and failures for every seed. Check bond orders, valence, charges, and
+attachment geometry before accepting a benchmark result. These thresholds are
+our declared working benchmark, not an efficacy criterion.
+
+Passing establishes pose-recovery performance for this known, tethered complex;
+it does not establish reaction kinetics, TG2 inhibition, or transferability to
+other reactive groups. Before screening generated candidates, classify their
+reactive groups and define supported Cys277 adduct chemistry. Route candidates
+without a supported covalent reaction to a separate assessment rather than
+forcing an attachment. Keep docking scores separate from generation NLL.
+
+**Immediate next step:** prepare protein protonation and the native inhibitor–Cys277
+adduct for this benchmark. The 54 generated candidates remain outside the benchmark batch.
+
+## Installed docking toolchain
+
+The dedicated project-local environment is `.conda/docking`. It contains Meeko
+0.8.0, RDKit, Molscrub, ProDy 2.6.1, Gemmi, AutoGrid4, and CCTBX/Reduce2. The official
+AutoDock-GPU v1.6 Apple Silicon executable lives under `tools/AutoDock-GPU/bin/`;
+Reduce2's pinned geometry-restraint library is under `tools/geostd/`.
+The environment occupies about 1.3 GB and the restraint data about 1.9 GB.
+Downloaded tools, reference datasets, and the environment are excluded from Git.
+
+Run tools through the launcher, which selects the environment, configures the
+restraint library, includes the docking engine on PATH, and redacts local user paths:
+
+```sh
+bash scripts/docking/run.sh autodock_gpu --help
+bash scripts/docking/run.sh mk_prepare_ligand.py --help
+```
+
+Recreate the Python/Conda environment on Apple Silicon with the pinned export:
+
+```sh
+conda env create --prefix .conda/docking -f environment.docking.lock.yml
+```
+
+`environment.docking.yml` is the shorter dependency specification. ProDy requires
+`setuptools <81` because it imports `pkg_resources`. Meeko, ProDy, and Molscrub
+are installed with pip inside Conda to avoid conflicting ProDy metadata in the
+Conda package; ProDy was compiled natively for Apple Silicon. The pinned export records all
+installed package versions/builds, including pip dependencies. Engine and restraint
+download URLs, revisions, and recorded hashes are in `tools/docking/toolchain_sources.json`.
+The engine release API provides no independent asset checksum; its SHA-256 is
+recorded locally. Every official smoke-test fixture was verified against its Git blob hash.
+
+Repeat the compatibility checks with:
+
+```sh
+bash scripts/docking/run.sh python scripts/docking/check_compatibility.py
+```
+
+On this Mac, all checks passed: Meeko CLI/tethered-option availability, RDKit-to-Meeko
+ligand conversion, Molscrub conformer generation, Reduce2 hydrogen addition to a
+synthetic dipeptide, Meeko receptor preparation, AutoGrid map generation, and
+AutoDock-GPU docking on the Apple M3 Pro through OpenCL. The docking example
+uses the upstream 1STP fixture, not TG2 or a generated candidate. Re-running the checks creates local, Git-ignored results and redacted logs in
+`tools/docking/compatibility/`. These disposable outputs are not kept in the repository. This confirms toolchain compatibility, not the
+native-inhibitor pose-recovery benchmark or candidate efficacy.

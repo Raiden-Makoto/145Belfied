@@ -17,3 +17,7 @@ def test_formatted_log_and_exception_can_be_redacted_without_altering_message():
     record = logging.LogRecord("test", logging.INFO, "", 1,
         "Reading %s", (PROJECT_ROOT + "/runs/sampling.toml",), None)
     assert redact_paths(logging.Formatter().format(record)) == "Reading runs/sampling.toml"
+
+
+def test_tool_banner_hides_local_username():
+    assert redact_paths("Started by " + Path.home().name) == "Started by [USER]"

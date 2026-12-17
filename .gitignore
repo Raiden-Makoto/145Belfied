@@ -7,3 +7,8 @@ models/*.prior
 models/*.part
 __pycache__/
 .pytest_cache/
+.conda/
+tools/AutoDock-GPU/bin/
+tools/AutoDock-GPU/smoke-input/
+tools/geostd/
+tools/docking/compatibility/

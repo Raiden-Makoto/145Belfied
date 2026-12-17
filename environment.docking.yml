@@ -1,0 +1,19 @@
+# Create the dedicated project environment with:
+# conda env create --prefix .conda/docking -f environment.docking.yml
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - setuptools<81  # ProDy still imports pkg_resources.
+  - cctbx-base
+  - numpy
+  - scipy
+  - rdkit
+  - gemmi
+  - autogrid
+  - pip:
+      - meeko==0.8.0
+      - prody==2.6.1
+      - molscrub==0.3.2
