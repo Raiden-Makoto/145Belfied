@@ -1,0 +1,3821 @@
+{
+  "review_scope": "Chemistry/input audit only; recommendation for user decision, not docking authorization",
+  "preparation": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z",
+  "preparation_sha256": "6481e1f4267d84f1fd31ae5d83ab05cc4b49b542b7beb409ea6de291fe151028",
+  "candidate_count": 54,
+  "audited_3D_variants": 32,
+  "candidate_recommendations": {
+    "defer_pending_preparation": 23,
+    "separate_method_review": 15,
+    "consider_for_pilot": 16
+  },
+  "pilot_candidate_ids": [
+    6,
+    12,
+    15,
+    21,
+    28,
+    29,
+    30,
+    32,
+    39,
+    41,
+    42,
+    44,
+    48,
+    52,
+    53,
+    55
+  ],
+  "pilot_variant_count": 21,
+  "docking_authorized": false,
+  "docking_performed": false,
+  "rdkit_version": "2026.09.3",
+  "review_script_sha256": "bc2f6b06bc1253f07a8f0a23e3b6ef25cdaea972bb7e2eec5f27bde03982a445",
+  "sources": {
+    "reaction": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308545/",
+    "tetrazole": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640829/",
+    "piperazine": "https://pubs.rsc.org/en/content/articlehtml/2022/ra/d2ra03761k",
+    "stereo": "https://www.rdkit.org/docs/RDKit_Book.html#identification-of-potential-stereoatoms-stereobonds",
+    "alerts": "https://github.com/rdkit/rdkit/blob/master/Code/GraphMol/FilterCatalog/README",
+    "amide": "https://www.sciencedirect.com/science/article/abs/pii/S0040403918306361"
+  },
+  "limitations": [
+    "No experimental reactivity, stability, binding or candidate pKa measurements",
+    "No selected assay pH; microstate recommendations are conditional",
+    "No candidate docking, receptor-fit assessment, potency ranking or exclusion",
+    "Single frozen amide/conformer model per stereoisomer; pilot status does not establish conformational completeness",
+    "Dependent adamantane bridgehead descriptors retained as topology-fixed audit entries, not independently enumerated"
+  ],
+  "candidate_records": [
+    {
+      "candidate_index": "1",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Frozen cis-like secondary amide; prepare and compare supported rotamers",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCC[C@@H](NC(=O)NC(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          19,
+          21,
+          23,
+          25
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "416.522",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "2",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=C(CN(C(=O)C12CC3CC(CC(C3)C1)C2)C1CC1)OCC(=O)N1CCOCC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          6,
+          8,
+          10,
+          12
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "404.507",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "3",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "C=CCN(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)S(=O)(=O)C=C",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          13,
+          15,
+          17,
+          19
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "isolated_alkene",
+          "matches": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "isolated_alkene",
+      "parent_MW": "435.59",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "4",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Additional unresolved dependent ring stereochemistry; Existing product hold remains",
+      "cautions": "High parent flexibility; context flag, not exclusion",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)NCCCCNC(=O)C12CC(O)CC(C1)C2",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          18
+        ],
+        "additional_dependent_ring_sites": [
+          16,
+          21
+        ],
+        "topology_fixed_adamantane_sites": []
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Aliphatic_long_chain;Michael_acceptor_1",
+      "parent_MW": "337.42",
+      "parent_rotatable_bonds": "9",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "5",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Evaluate neutral/protonated amine microstates at the selected pH",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N[C@@H](C)[C@H](C)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [
+          9
+        ],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          15,
+          17,
+          19,
+          21
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.541",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "6",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "C/C=C/C(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "features": {
+        "sites": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "427.589",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "7",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCCC(NC(=O)OC23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          12
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "389.496",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "8",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Prepared-input technical checks failed",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          15,
+          17,
+          19,
+          21
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "413.562",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "9",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Multiple electrophile sites; choose or explicitly compare mono-adduct routes; Existing product hold remains; Evaluate carboxylate state at the selected pH",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 4,
+      "canonical_smiles": "CCN(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C(=O)C=CC(C)=CC(=O)O",
+      "features": {
+        "sites": [
+          [
+            27,
+            26,
+            24,
+            25
+          ],
+          [
+            28,
+            30,
+            31,
+            32
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [
+          [
+            31,
+            32,
+            33
+          ]
+        ],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          12,
+          14,
+          16,
+          18
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              27,
+              26,
+              24,
+              25
+            ]
+          ]
+        },
+        {
+          "name": "polyene",
+          "matches": [
+            [
+              26,
+              27,
+              28,
+              30
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1;polyene",
+      "parent_MW": "471.598",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "10",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "High parent flexibility; context flag, not exclusion",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=CCCC(=O)NCC(=O)NCCCCNC(=O)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          18,
+          20,
+          22,
+          24
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "aldehyde",
+          "matches": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              10,
+              11,
+              12,
+              13
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain;aldehyde",
+      "parent_MW": "391.512",
+      "parent_rotatable_bonds": "11",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "11",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "N=C(CS)C(=O)NCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [
+          [
+            3
+          ]
+        ],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "imine_1",
+          "matches": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "name": "thiol_2",
+          "matches": [
+            [
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "imine_1;thiol_2",
+      "parent_MW": "406.552",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "12",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "O=C(/C=C/C(F)(F)F)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "features": {
+        "sites": [
+          [
+            3,
+            2,
+            1,
+            0
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          23,
+          25,
+          27,
+          29
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              3,
+              2,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "481.559",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "13",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCCC(NC(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          12
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.497",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "14",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "Cc1ccc(C(=O)N2CCN(C(=O)C34CC5CC(CC(C5)C3)C4)CC2)c(O)c1Cl",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          13,
+          15,
+          17,
+          19
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "416.949",
+      "parent_rotatable_bonds": "2",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "15",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CC(C)C",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "415.578",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "16",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "High parent flexibility; context flag, not exclusion",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "COC(=O)CCCNC(=O)CNC(=O)CCCNC(=O)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              4,
+              5,
+              6,
+              7
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain",
+      "parent_MW": "421.538",
+      "parent_rotatable_bonds": "11",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "17",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "C#CCN(C)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [
+          3
+        ],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "triple_bond",
+          "matches": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "triple_bond",
+      "parent_MW": "357.498",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "18",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCC2(CC1)CN(C(=O)C13CC4CC(C1)CC(n1ccnn1)(C4)C3)C2",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          20,
+          22
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          18,
+          25
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "466.586",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "19",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NC1CCCN(C(=O)CNC(=O)CC23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          5
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "387.524",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "20",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Additional unresolved dependent ring stereochemistry; Evaluate neutral/protonated amine microstates at the selected pH",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CCC1CCC(C(=O)N2CCN(C)CC2)CC1)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [
+          16
+        ],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [
+          7,
+          10
+        ],
+        "topology_fixed_adamantane_sites": [
+          22,
+          24,
+          26,
+          28
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "441.66",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "21",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CCCCC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          19,
+          21,
+          23,
+          25
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              5,
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain;Michael_acceptor_1",
+      "parent_MW": "429.605",
+      "parent_rotatable_bonds": "8",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "22",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "High parent flexibility; context flag, not exclusion",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "C=CCC(=O)NCC(=O)NCCCCCNC(=O)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          18,
+          20,
+          22,
+          24
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        },
+        {
+          "name": "isolated_alkene",
+          "matches": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain;isolated_alkene",
+      "parent_MW": "389.54",
+      "parent_rotatable_bonds": "11",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "23",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Additional unresolved dependent ring stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCN(C(=O)C23CC4CCC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          16,
+          19
+        ],
+        "additional_dependent_ring_sites": [
+          14,
+          21
+        ],
+        "topology_fixed_adamantane_sites": []
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.497",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "24",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)CC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          18,
+          20,
+          22,
+          24
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "beta-keto/anhydride",
+          "matches": [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1;beta-keto/anhydride",
+      "parent_MW": "398.547",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "25",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains; Evaluate neutral/protonated amine microstates at the selected pH; N,O-acetal/hemiaminal stability requires chemistry review",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCCC(C(O)NC23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [
+          15
+        ],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [
+          [
+            15,
+            13,
+            14
+          ]
+        ],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          12,
+          13
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "het-C-het_not_in_ring",
+          "matches": [
+            [
+              14,
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1;het-C-het_not_in_ring",
+      "parent_MW": "375.513",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "26",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Evaluate neutral/protonated amine microstates at the selected pH",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N1CCN(C2CCN(C(=O)C34CC5CC(CC(C5)C3)C4)CC2)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [
+          7
+        ],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "385.552",
+      "parent_rotatable_bonds": "3",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "27",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "N,O-acetal/hemiaminal stability requires chemistry review",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(COC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "het-C-het_not_in_ring",
+          "matches": [
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1;het-C-het_not_in_ring",
+      "parent_MW": "403.523",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "28",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          15,
+          17,
+          19,
+          21
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.497",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "29",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCC[C@H](C(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          15,
+          17,
+          19,
+          21
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "358.482",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "30",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "427.589",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "31",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "C=CCC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "isolated_alkene",
+          "matches": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "isolated_alkene",
+      "parent_MW": "401.551",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "32",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)C[C@@H]1C",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.497",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "33",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=C([C@@H]1CCS(=O)(=O)C1)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "448.629",
+      "parent_rotatable_bonds": "2",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "34",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)Nc1nc(CCC(=O)N2CCCC(NC(=O)C34CC5CC(CC(C5)C3)C4)C2)cs1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          16
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "470.639",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "35",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Additional unresolved dependent ring stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC2C4)C3)CC1)C1CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          16,
+          18
+        ],
+        "additional_dependent_ring_sites": [
+          14,
+          20
+        ],
+        "topology_fixed_adamantane_sites": []
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "385.508",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "36",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Additional unresolved dependent ring stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC(CC(O)(CC)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          20
+        ],
+        "additional_dependent_ring_sites": [
+          16,
+          18
+        ],
+        "topology_fixed_adamantane_sites": []
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "391.512",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "38",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=C(CNC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)N1CCCC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          12,
+          14,
+          16,
+          18
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "402.539",
+      "parent_rotatable_bonds": "3",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "39",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "CC=CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "features": {
+        "sites": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "427.589",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "40",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains; Additional thiol reactivity/intramolecular reaction needs review",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NC(CS)C(=O)N1CCCC(NC(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [
+          [
+            7
+          ]
+        ],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          5,
+          14
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          18,
+          20,
+          22,
+          24
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "thiol_2",
+          "matches": [
+            [
+              7
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1;thiol_2",
+      "parent_MW": "419.591",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "41",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CCCC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "427.589",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "42",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)Cc1ccc(C(C)C)cc1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "491.676",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "43",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Beta heteroatom substitution changes the reference-warhead electronics",
+      "cautions": "Parent MW >500; context flag, not exclusion; High parent flexibility; context flag, not exclusion; Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "O=C(C=Cn1ccc(Br)c1)NCC(=O)NCCCCNC(=O)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [
+          [
+            3,
+            2,
+            1,
+            0
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [
+          [
+            3,
+            4
+          ]
+        ],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          22,
+          24,
+          26,
+          28
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              14,
+              15,
+              16,
+              17
+            ]
+          ]
+        },
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              3,
+              2,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain;Michael_acceptor_1",
+      "parent_MW": "505.457",
+      "parent_rotatable_bonds": "10",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "44",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)C[C@H]1C",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "373.497",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "45",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Evaluate tetrazolate/prototropic states; neutral-only input is insufficient",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "C=C(C(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)c1nnn[nH]1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [
+          [
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        ],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          19,
+          21,
+          23,
+          25
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "481.601",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "46",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Unspecified parent stereochemistry; Existing product hold remains",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCCC(CNC(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [
+          12
+        ],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk;unspecified_stereochemistry",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "387.524",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "47",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=C(CN(C(=O)c1cccnc1)C1CC1)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          21,
+          23,
+          25,
+          27
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "450.583",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "48",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CC1CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "413.562",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "49",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "CC(=O)CCNC(=O)CNC(=O)CNC(=O)C12CC3CC(CC(C3)C1)C2",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "363.458",
+      "parent_rotatable_bonds": "8",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "50",
+      "recommendation": "defer_pending_preparation",
+      "reasons": "Hydrazide N-N chemistry and protonation need separate assessment",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NN(CCC#N)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          19,
+          21,
+          23,
+          25
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "Oxygen-nitrogen_single_bond",
+          "matches": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1;Oxygen-nitrogen_single_bond",
+      "parent_MW": "427.549",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "51",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "Cn1cc(C(=O)NCC(=O)N2CCC3(CC2)CCN(C(=O)C24CC5CC(CC(C5)C2)C4)C3)cn1",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          21,
+          23,
+          25,
+          27
+        ]
+      },
+      "brenk_matches": [],
+      "pains_matches": [],
+      "original_review_flags": "",
+      "original_brenk_alerts": "",
+      "parent_MW": "467.614",
+      "parent_rotatable_bonds": "4",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "52",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "CCC(=O)N(C/C=C/C(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+      "features": {
+        "sites": [
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          16,
+          18,
+          20,
+          22
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              6,
+              7,
+              8,
+              9
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "427.589",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "53",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "Parent MW >500; context flag, not exclusion; Substituted acceptor; retain all enumerated product stereoisomers",
+      "prepared_variant_count": 2,
+      "total_product_hypotheses": 2,
+      "canonical_smiles": "CCN(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C(=O)/C=C\\c1cccc(Br)c1",
+      "features": {
+        "sites": [
+          [
+            27,
+            26,
+            24,
+            25
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          12,
+          14,
+          16,
+          18
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              27,
+              26,
+              24,
+              25
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "542.518",
+      "parent_rotatable_bonds": "6",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "54",
+      "recommendation": "separate_method_review",
+      "reasons": "No carbonyl-Michael site; do not force this attachment",
+      "cautions": "",
+      "prepared_variant_count": 0,
+      "total_product_hypotheses": 0,
+      "canonical_smiles": "O=C(CNC(=O)CC12CC3CC(CC(C3)C1)C2)NCCCO",
+      "features": {
+        "sites": [],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          7,
+          9,
+          11,
+          13
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Aliphatic_long_chain",
+          "matches": [
+            [
+              17,
+              18,
+              19,
+              20
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Aliphatic_long_chain",
+      "parent_MW": "308.422",
+      "parent_rotatable_bonds": "7",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "55",
+      "recommendation": "consider_for_pilot",
+      "reasons": "",
+      "cautions": "",
+      "prepared_variant_count": 1,
+      "total_product_hypotheses": 1,
+      "canonical_smiles": "C=CC(=O)NCC(=O)N1CCN(C(=O)[C@@](C)(O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "features": {
+        "sites": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "basic_amine_indices": [],
+        "acidic_tetrazole_rings": [],
+        "carboxylic_acids": [],
+        "free_thiols": [],
+        "hydrazides": [],
+        "N_methylene_O": [],
+        "hemiaminals": [],
+        "beta_heteroatom_substitution": [],
+        "unspecified_centers": [],
+        "additional_dependent_ring_sites": [],
+        "topology_fixed_adamantane_sites": [
+          17,
+          19,
+          21,
+          23
+        ]
+      },
+      "brenk_matches": [
+        {
+          "name": "Michael_acceptor_1",
+          "matches": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "pains_matches": [],
+      "original_review_flags": "brenk",
+      "original_brenk_alerts": "Michael_acceptor_1",
+      "parent_MW": "403.523",
+      "parent_rotatable_bonds": "5",
+      "protonation_assessment": "Qualitative functional-group review; no measured/predicted candidate pKa or fixed assay pH",
+      "docking_authorized": false,
+      "docking_performed": false
+    }
+  ],
+  "variant_records": [
+    {
+      "candidate_index": "1",
+      "variant_id": "candidate_001_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [
+          {
+            "indices": [
+              13,
+              14,
+              16,
+              17
+            ],
+            "degrees": 3.926183142761955
+          }
+        ],
+        "sulfur_beta_distance_angstrom": 1.824843494659202,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0020000000000000287
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "5",
+      "variant_id": "candidate_005_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8257799812682816,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000002
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "6",
+      "variant_id": "candidate_006_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8438192617499167,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "6",
+      "variant_id": "candidate_006_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8461799289343375,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "8",
+      "variant_id": "candidate_008_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [
+          "missing_grid_atom_type"
+        ],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.82781467878995,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "CG0",
+          "G0",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [
+          "CG0",
+          "G0"
+        ],
+        "partial_charge_sum": -0.0020000000000001475
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "12",
+      "variant_id": "candidate_012_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8599681825235606,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "F",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.002999999999999947
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "12",
+      "variant_id": "candidate_012_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8648625927933662,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "F",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.002999999999999947
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "15",
+      "variant_id": "candidate_015_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8292280994998982,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000159
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "20",
+      "variant_id": "candidate_020_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8287821330054579,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0010000000000000694
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "21",
+      "variant_id": "candidate_021_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8356853624736478,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0020000000000001674
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "26",
+      "variant_id": "candidate_026_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8272090903889426,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0010000000000000555
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "27",
+      "variant_id": "candidate_027_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.82539175521311,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0020000000000001674
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "28",
+      "variant_id": "candidate_028_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8253554996219226,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "29",
+      "variant_id": "candidate_029_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8279682272949906,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0020000000000000217
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "30",
+      "variant_id": "candidate_030_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8288502699783813,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0030000000000002594
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "32",
+      "variant_id": "candidate_032_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8242303610015904,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0010000000000000833
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "39",
+      "variant_id": "candidate_039_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8438192617499167,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "39",
+      "variant_id": "candidate_039_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8461799289343375,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "41",
+      "variant_id": "candidate_041_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8305195246158945,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000145
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "42",
+      "variant_id": "candidate_042_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8233921958810733,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0020000000000001544
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "43",
+      "variant_id": "candidate_043_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.839584708568756,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "Br",
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -2.7755575615628914e-17
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "43",
+      "variant_id": "candidate_043_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8345453851022613,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "Br",
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -2.7755575615628914e-17
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "44",
+      "variant_id": "candidate_044_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.832046778878747,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0010000000000000833
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "45",
+      "variant_id": "candidate_045_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8371978826462871,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "C",
+          "HD",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0030000000000000027
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "45",
+      "variant_id": "candidate_045_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8318007779231826,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "C",
+          "HD",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0030000000000000027
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "48",
+      "variant_id": "candidate_048_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.827509671657031,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000159
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "50",
+      "variant_id": "candidate_050_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8213932936079467,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "NA",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.0010000000000001666
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "52",
+      "variant_id": "candidate_052_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8510423522977533,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "52",
+      "variant_id": "candidate_052_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8534458422085018,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000113
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "53",
+      "variant_id": "candidate_053_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.847650370064639,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "Br",
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000204
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "53",
+      "variant_id": "candidate_053_site_01_stereo_02",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8583750778570012,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "A",
+          "Br",
+          "C",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": -0.003000000000000204
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    },
+    {
+      "candidate_index": "55",
+      "variant_id": "candidate_055_site_01_stereo_01",
+      "geometry_checks": {
+        "technical_issues": [],
+        "cis_secondary_amides": [],
+        "sulfur_beta_distance_angstrom": 1.8252240136487323,
+        "max_anchor_coordinate_error_angstrom": 0.0,
+        "severe_heavy_atom_overlaps": [],
+        "pdbqt_atom_types": [
+          "C",
+          "HD",
+          "N",
+          "OA",
+          "SA"
+        ],
+        "missing_maps": [],
+        "partial_charge_sum": 0.0009999999999998777
+      },
+      "docking_authorized": false,
+      "docking_performed": false
+    }
+  ],
+  "output_sha256": {
+    "parent_structures_1.svg": "9add7b5a20bb87a2560af2ad8f2eef09018054be17a30de1f6d95f6641e2bf5f",
+    "parent_structures_3.svg": "2e53e28de0287aa2b12db136bc4dedfb29e1de5023b36389552e39ad8caf1ee1",
+    "parent_structures_2.svg": "fd7ab1e4f65c7cbd4c5c6beabe88e51fc615dffd6d3ecbf82d63c37215076957",
+    "report.md": "8939c59a2c408f4dcbb0e7de4a4fe8360e326f6dd3ede53c418954c3caf0d3d7",
+    "candidate_review.csv": "9ce782db0781a3b0858e3269c8de78d6adf30fee6eb27c125e3c56e76b76b609",
+    "variant_review.csv": "38c17f073e2060f67fb7137e37de51124dcac7084a1448db94f5e921b1c98858"
+  },
+  "status": "superseded",
+  "superseded_by": "2026-12-18_02-19-32.377243Z/summary.json",
+  "supersession_reason": "Corrected CGx/Gx grid alias handling from AutoDock-GPU v1.6 source; flexible-ring closure still needs separate evaluation, not literal CG0/G0 maps."
+}

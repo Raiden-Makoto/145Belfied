@@ -844,3 +844,16 @@ retained. Existing alerts, product chemistry, and protonation still need review;
 No candidate docking or affinity ranking has been performed.
 
 [Preparation results and review queue](runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/report.md)
+
+The subsequent chemistry review recommends **16 candidates / 21 variants for
+consideration in a first pilot**, defers 23 candidates for preparation/chemistry
+work, and retains 15 on the separate-method route. This recommendation does not
+authorize docking. The review catches additional protonation, relative ring
+stereochemistry, frozen-amide rotamer, and ring-closure issues beyond the initial
+file-validity checks. Original prepared inputs remain unchanged.
+
+```sh
+Rscript scripts/docking/review_candidate_adducts.r
+```
+
+[Chemistry review, candidate decisions, and structure sheets](runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/reviews/2026-12-18_02-19-32.377243Z/report.md)
