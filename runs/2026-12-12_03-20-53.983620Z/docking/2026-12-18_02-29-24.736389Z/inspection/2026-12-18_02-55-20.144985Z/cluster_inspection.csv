@@ -1,0 +1,29 @@
+product_id,pose_id,cluster,representative_seed,representative_pose_index,best_score_kcal_mol,seed_support_top5,seed_support_top1,top5_members,no_severe_overlap_members,template_repaired_contact_atoms,modified_observed_contact_atoms,observed_hbonds,repaired_hbonds
+candidate_006_site_01_stereo_01,candidate_006_site_01_stereo_01__seed_23_pose_4,1,23,4,-11.53,5,5,5,5,[],[],2,0
+candidate_006_site_01_stereo_02,candidate_006_site_01_stereo_02__seed_11_pose_3,1,11,3,-10.86,5,5,5,5,[],[],2,0
+candidate_012_site_01_stereo_01,candidate_012_site_01_stereo_01__seed_11_pose_2,1,11,2,-11.48,5,5,5,5,[],[],1,0
+candidate_012_site_01_stereo_02,candidate_012_site_01_stereo_02__seed_11_pose_9,1,11,9,-10.92,5,5,5,5,[],[],1,0
+candidate_015_site_01_stereo_01,candidate_015_site_01_stereo_01__seed_71_pose_4,1,71,4,-12.95,5,5,5,5,"[""A329:CD"", ""A329:OE2""]",[],2,0
+candidate_021_site_01_stereo_01,candidate_021_site_01_stereo_01__seed_37_pose_5,1,37,5,-13.29,4,4,4,4,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_028_site_01_stereo_01,candidate_028_site_01_stereo_01__seed_23_pose_5,1,23,5,-12.04,5,5,5,5,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_029_site_01_stereo_01,candidate_029_site_01_stereo_01__seed_11_pose_3,1,11,3,-13.74,5,5,5,5,"[""A329:OE2""]",[],1,0
+candidate_030_site_01_stereo_01,candidate_030_site_01_stereo_01__seed_23_pose_2,3,23,2,-12.01,5,1,5,5,[],[],0,0
+candidate_030_site_01_stereo_01,candidate_030_site_01_stereo_01__seed_23_pose_6,1,23,6,-12.85,1,1,1,1,"[""A329:CD"", ""A329:OE2""]",[],1,0
+candidate_030_site_01_stereo_01,candidate_030_site_01_stereo_01__seed_53_pose_3,2,53,3,-12.57,5,3,5,5,[],[],2,0
+candidate_030_site_01_stereo_01,candidate_030_site_01_stereo_01__seed_71_pose_2,4,71,2,-11.74,1,0,1,1,[],[],0,0
+candidate_032_site_01_stereo_01,candidate_032_site_01_stereo_01__seed_11_pose_1,1,11,1,-12.14,5,5,5,5,"[""A329:OE2""]",[],2,0
+candidate_041_site_01_stereo_01,candidate_041_site_01_stereo_01__seed_37_pose_8,1,37,8,-12.55,5,5,5,5,[],[],0,0
+candidate_042_site_01_stereo_01,candidate_042_site_01_stereo_01__seed_37_pose_10,1,37,10,-13.65,5,5,5,5,[],[],0,0
+candidate_044_site_01_stereo_01,candidate_044_site_01_stereo_01__seed_11_pose_6,1,11,6,-10.83,5,5,5,5,"[""A329:CD"", ""A329:OE2""]",[],2,0
+candidate_048_site_01_stereo_01,candidate_048_site_01_stereo_01__seed_11_pose_3,2,11,3,-11.87,2,2,2,2,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_048_site_01_stereo_01,candidate_048_site_01_stereo_01__seed_11_pose_6,3,11,6,-11.18,1,0,1,1,"[""A329:CD"", ""A329:OE2""]",[],2,0
+candidate_048_site_01_stereo_01,candidate_048_site_01_stereo_01__seed_23_pose_10,4,23,10,-10.97,5,2,5,5,[],[],0,0
+candidate_048_site_01_stereo_01,candidate_048_site_01_stereo_01__seed_37_pose_2,5,37,2,-10.55,5,0,5,5,[],[],0,0
+candidate_048_site_01_stereo_01,candidate_048_site_01_stereo_01__seed_71_pose_8,1,71,8,-12.89,2,1,2,2,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_052_site_01_stereo_01,candidate_052_site_01_stereo_01__seed_23_pose_10,1,23,10,-12.74,5,5,5,5,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_052_site_01_stereo_02,candidate_052_site_01_stereo_02__seed_23_pose_7,1,23,7,-12.6,5,5,5,5,"[""A329:CD"", ""A329:OE2""]",[],0,0
+candidate_053_site_01_stereo_01,candidate_053_site_01_stereo_01__seed_11_pose_2,1,11,2,-13.88,5,5,5,5,[],[],0,0
+candidate_053_site_01_stereo_02,candidate_053_site_01_stereo_02__seed_11_pose_7,1,11,7,-13.66,5,5,5,5,[],[],1,0
+candidate_055_site_01_stereo_01,candidate_055_site_01_stereo_01__seed_11_pose_1,2,11,1,-11.29,5,2,5,5,[],[],2,0
+candidate_055_site_01_stereo_01,candidate_055_site_01_stereo_01__seed_11_pose_5,3,11,5,-11.09,2,0,2,2,[],[],1,0
+candidate_055_site_01_stereo_01,candidate_055_site_01_stereo_01__seed_11_pose_10,1,11,10,-12.93,3,3,3,3,"[""A329:OE2""]",[],1,0

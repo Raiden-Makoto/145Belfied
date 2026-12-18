@@ -1,0 +1,672 @@
+{
+  "source_inspection": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/inspection.json",
+  "source_inspection_sha256": "5473ddeba6c30ac10ba6551b95976f8d8598b044d3c702f84bff426a10285161",
+  "selection_policy": "Compact, qualitative follow-up recommendation; evidence from recurrent poses, observed contact geometry, direct repaired-atom exposure; not an affinity ranking",
+  "primary_unique_products": 4,
+  "comparison_unique_products": 2,
+  "unique_products": 6,
+  "variant_records": 8,
+  "candidate_ids": [
+    6,
+    12,
+    39,
+    53
+  ],
+  "new_docking_performed": false,
+  "followup_started": false,
+  "shortlist": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both adduct stereoisomers reproduce Trp241 NE1 / Cys277 backbone N donor contacts in five seeds; no direct rebuilt-atom contacts in inspected poses. Candidate 39 is an alias, not an independent hit.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both adduct stereoisomers reproduce Trp241 NE1 / Cys277 backbone N donor contacts in five seeds; no direct rebuilt-atom contacts in inspected poses. Candidate 39 is an alias, not an independent hit.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both stereoisomers are reproducible, with observed Gln276 OE1 or Asn333 ND2 contact candidates in five seeds. The former residue-level Arg317 flag does not correspond to a rebuilt-atom contact.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 481.559,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 8,
+          "direction": "ligand_donor",
+          "receptor_residue": "A276",
+          "receptor_atom": "OE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both stereoisomers are reproducible, with observed Gln276 OE1 or Asn333 ND2 contact candidates in five seeds. The former residue-level Arg317 flag does not correspond to a rebuilt-atom contact.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 481.559,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 11,
+          "direction": "receptor_donor",
+          "receptor_residue": "A333",
+          "receptor_atom": "ND2",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "role": "comparison_followup",
+      "rationale": "Both stereoisomers are reproducible and avoid direct rebuilt-atom contacts in inspected poses. Stereo 02 has a persistent Asn333 backbone-N donor contact; stereo 01 has no persistent detected N/O hydrogen bond. Retain both as a bulkier comparison, with parent MW 542.5 and only 74\u201377% of parent heavy atoms within 4 \u00c5 of protein in the best poses. This proximity fraction is not SASA or a solubility measurement.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 542.518,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "role": "comparison_followup",
+      "rationale": "Both stereoisomers are reproducible and avoid direct rebuilt-atom contacts in inspected poses. Stereo 02 has a persistent Asn333 backbone-N donor contact; stereo 01 has no persistent detected N/O hydrogen bond. Retain both as a bulkier comparison, with parent MW 542.5 and only 74\u201377% of parent heavy atoms within 4 \u00c5 of protein in the best poses. This proximity fraction is not SASA or a solubility measurement.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 542.518,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 5,
+          "direction": "receptor_donor",
+          "receptor_residue": "A333",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    }
+  ],
+  "all_product_recommendations": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both adduct stereoisomers reproduce Trp241 NE1 / Cys277 backbone N donor contacts in five seeds; no direct rebuilt-atom contacts in inspected poses. Candidate 39 is an alias, not an independent hit.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both adduct stereoisomers reproduce Trp241 NE1 / Cys277 backbone N donor contacts in five seeds; no direct rebuilt-atom contacts in inspected poses. Candidate 39 is an alias, not an independent hit.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 4,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both stereoisomers are reproducible, with observed Gln276 OE1 or Asn333 ND2 contact candidates in five seeds. The former residue-level Arg317 flag does not correspond to a rebuilt-atom contact.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 481.559,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 8,
+          "direction": "ligand_donor",
+          "receptor_residue": "A276",
+          "receptor_atom": "OE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "rationale": "Both stereoisomers are reproducible, with observed Gln276 OE1 or Asn333 ND2 contact candidates in five seeds. The former residue-level Arg317 flag does not correspond to a rebuilt-atom contact.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 481.559,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 11,
+          "direction": "receptor_donor",
+          "receptor_residue": "A333",
+          "receptor_atom": "ND2",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 15,
+          "variant_id": "candidate_015_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 415.578,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 21,
+          "variant_id": "candidate_021_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 4,
+      "parent_MW": 429.605,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 4,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 28,
+          "variant_id": "candidate_028_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 373.497,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 29,
+          "variant_id": "candidate_029_site_01_stereo_01"
+        }
+      ],
+      "role": "receptor_sensitivity_control",
+      "rationale": "Compact, reproducible and favorably scored, but the modeled pose has a His335 ND1 donor contact under the HIP assignment and lies near rebuilt Glu329 OE2. Test receptor/protonation sensitivity before interpreting the score.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 358.482,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A335",
+          "receptor_atom": "ND1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 30,
+          "variant_id": "candidate_030_site_01_stereo_01"
+        }
+      ],
+      "role": "resolve_competing_modes",
+      "rationale": "Lowest-score family is rare (top 1 in one seed), touches rebuilt Glu329, and uses a His335 donor contact; a different, recurrent family uses Trp241/Cys277 donor geometry. Pose choice remains unresolved.",
+      "best_cluster_top1_seeds": 1,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 1,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 32,
+          "variant_id": "candidate_032_site_01_stereo_01"
+        }
+      ],
+      "role": "receptor_sensitivity_control",
+      "rationale": "Reproducible observed Trp241/Cys277 donor contacts, plus proximity to rebuilt Glu329 OE2. Useful paired stereochemical control with 44 after receptor sensitivity is addressed.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 373.497,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 41,
+          "variant_id": "candidate_041_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 42,
+          "variant_id": "candidate_042_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 491.676,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 44,
+          "variant_id": "candidate_044_site_01_stereo_01"
+        }
+      ],
+      "role": "receptor_sensitivity_control",
+      "rationale": "Same observed donor-contact pattern as 32, but a different methyl stereocenter and pose/score. Keep as a paired control; rebuilt Glu329 CD/OE2 proximity prevents treating the score gap as measured stereoselectivity.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 373.497,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A241",
+          "receptor_atom": "NE1",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        },
+        {
+          "ligand_atom_index": 3,
+          "direction": "receptor_donor",
+          "receptor_residue": "A277",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 48,
+          "variant_id": "candidate_048_site_01_stereo_01"
+        }
+      ],
+      "role": "resolve_competing_modes",
+      "rationale": "The lowest-score family occurs in only two top-five seed sets and touches rebuilt Glu329. Alternative families recur across all seeds; no persistent top-one N/O hydrogen bond distinguishes a unique mode.",
+      "best_cluster_top1_seeds": 1,
+      "parent_MW": 413.562,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 3,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_01"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_02"
+        }
+      ],
+      "role": "reserve_consistent",
+      "rationale": "Retain as an exploratory reserve. The compact shortlist favors recurring directional contact evidence and lower direct exposure to rebuilt atoms; absent detected hydrogen bonds do not establish weak binding.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 427.589,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 5,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "role": "comparison_followup",
+      "rationale": "Both stereoisomers are reproducible and avoid direct rebuilt-atom contacts in inspected poses. Stereo 02 has a persistent Asn333 backbone-N donor contact; stereo 01 has no persistent detected N/O hydrogen bond. Retain both as a bulkier comparison, with parent MW 542.5 and only 74\u201377% of parent heavy atoms within 4 \u00c5 of protein in the best poses. This proximity fraction is not SASA or a solubility measurement.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 542.518,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "role": "comparison_followup",
+      "rationale": "Both stereoisomers are reproducible and avoid direct rebuilt-atom contacts in inspected poses. Stereo 02 has a persistent Asn333 backbone-N donor contact; stereo 01 has no persistent detected N/O hydrogen bond. Retain both as a bulkier comparison, with parent MW 542.5 and only 74\u201377% of parent heavy atoms within 4 \u00c5 of protein in the best poses. This proximity fraction is not SASA or a solubility measurement.",
+      "best_cluster_top1_seeds": 5,
+      "parent_MW": 542.518,
+      "persistent_top1_hbonds": [
+        {
+          "ligand_atom_index": 5,
+          "direction": "receptor_donor",
+          "receptor_residue": "A333",
+          "receptor_atom": "N",
+          "receptor_origin": "observed_position",
+          "seed_support": 5
+        }
+      ],
+      "direct_rebuilt_contact_top1_seeds": 0,
+      "followup_docking_started": false
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 55,
+          "variant_id": "candidate_055_site_01_stereo_01"
+        }
+      ],
+      "role": "resolve_competing_modes",
+      "rationale": "Top-one poses split between Glu329-adjacent and extended families with different observed-backbone hydrogen-bond candidates. Score/consensus do not identify a unique reliable mode.",
+      "best_cluster_top1_seeds": 3,
+      "parent_MW": 403.523,
+      "persistent_top1_hbonds": [],
+      "direct_rebuilt_contact_top1_seeds": 3,
+      "followup_docking_started": false
+    }
+  ],
+  "competing_mode_comparisons": [
+    {
+      "candidate_index": 30,
+      "best_cluster": 1,
+      "alternative_cluster": 2,
+      "representative_rmsd_A": 9.65942978013813,
+      "score_gap_kcal_mol": 0.27999999999999936,
+      "best_cluster_top1_top5_seeds": [
+        1,
+        1
+      ],
+      "alternative_cluster_top1_top5_seeds": [
+        3,
+        5
+      ],
+      "best_rebuilt_contacts": [
+        "A329:CD",
+        "A329:OE2"
+      ],
+      "alternative_rebuilt_contacts": []
+    },
+    {
+      "candidate_index": 48,
+      "best_cluster": 1,
+      "alternative_cluster": 4,
+      "representative_rmsd_A": 8.652852928369926,
+      "score_gap_kcal_mol": 1.92,
+      "best_cluster_top1_top5_seeds": [
+        1,
+        2
+      ],
+      "alternative_cluster_top1_top5_seeds": [
+        2,
+        5
+      ],
+      "best_rebuilt_contacts": [
+        "A329:CD",
+        "A329:OE2"
+      ],
+      "alternative_rebuilt_contacts": []
+    },
+    {
+      "candidate_index": 55,
+      "best_cluster": 1,
+      "alternative_cluster": 2,
+      "representative_rmsd_A": 11.979805196735219,
+      "score_gap_kcal_mol": 1.6400000000000006,
+      "best_cluster_top1_top5_seeds": [
+        3,
+        3
+      ],
+      "alternative_cluster_top1_top5_seeds": [
+        2,
+        5
+      ],
+      "best_rebuilt_contacts": [
+        "A329:OE2"
+      ],
+      "alternative_rebuilt_contacts": []
+    }
+  ]
+}

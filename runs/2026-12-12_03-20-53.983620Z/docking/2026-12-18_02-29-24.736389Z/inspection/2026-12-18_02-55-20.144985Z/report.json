@@ -1,0 +1,15 @@
+{
+  "inspection_sha256": "5473ddeba6c30ac10ba6551b95976f8d8598b044d3c702f84bff426a10285161",
+  "report_script_sha256": "592d143a1e8c1d89178a7af1adb78afea811655daebaab5f9c9c8858b944c846",
+  "feature_definitions_sha256": "085f2194651ea7ef9e3740363540173bef1f83b69245db70853bab2e031d9806",
+  "software_versions": {
+    "rdkit": "2026.09.3",
+    "meeko": "0.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "output_sha256": {
+    "report.md": "74336b6596aa03f9ef13c2b0e329801f877ac4bfd527f0da868656fe35384b92",
+    "shortlist.json": "2f08f17a0288cbb722fcdc8e3fa6af18302c98f056a9d7058c096b42ee2dbfaa"
+  },
+  "new_docking_performed": false
+}

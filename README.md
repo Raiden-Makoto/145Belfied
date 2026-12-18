@@ -890,3 +890,33 @@ symmetry-corrected RMSD within each product, without superposition. Scores and
 pose consistency remain separate from generation NLL and biological potency.
 
 [Exploratory results, seed consistency, pose files, and score-variability figure](runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/report.md)
+
+## Representative-pose inspection and follow-up shortlist
+
+```sh
+Rscript scripts/docking/inspect_candidate_poses.r
+```
+
+Inspection covers all 95 seed winners plus competing representatives: **101
+poses and 28 cluster representatives**, with atom-level receptor contacts,
+directional N/O hydrogen-bond candidates, and three orthographic pocket views.
+The 13/19 repaired-residue proximity flags resolve to **11/19 best poses with
+direct rebuilt-atom contacts**, all involving Glu329 CD/OE2. Candidate 12 stereo
+02 and candidate 41 contact observed atoms in repaired residues, rather than
+the rebuilt atoms themselves. Hydrogen-bond geometry uses the actual docked
+polar H coordinates; these are contact hypotheses, not measured binding energies.
+
+The recommended follow-up is **6/39 and 12 as primary groups, with 53 as a
+bulkier comparison**. Retaining both product stereoisomers gives six unique
+adducts and eight provenance-linked variant records. Candidate 39 remains an
+alias of the same saturated products as 6. The selected products have recurring
+five-seed pose families and no direct rebuilt-atom contacts in the inspected
+poses. This lowers one specific model concern; it does not establish binding.
+
+Candidates 30/48/55 retain unresolved competing modes. Candidate 29 is a useful
+His335/Glu329 sensitivity control, and 32/44 are a useful matched stereochemical
+pair near rebuilt Glu329. Neither favorable scores nor missing detected
+hydrogen bonds establish activity or inactivity. Inspection saves a recommendation
+and launches no additional docking.
+
+[Inspection report, shortlist, atom-level evidence, and molecular views](runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/report.md)
