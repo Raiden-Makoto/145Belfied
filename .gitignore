@@ -39,3 +39,5 @@ tools/9BC2/validation/*/raw/
 ## Candidate preparation retains products and checks, but not tool logs.
 runs/*/docking_readiness/adducts/*/*/docking_input/raw/
 runs/*/docking/*/*/raw/
+runs/*/docking_followup/*/*/raw/
+runs/*/docking_followup/*/inputs/*/*/raw/

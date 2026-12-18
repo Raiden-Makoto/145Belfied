@@ -1,0 +1,99 @@
+{
+  "product_id": "candidate_006_site_01_stereo_02__independent",
+  "aliases": [
+    {
+      "candidate_index": 6,
+      "variant_id": "candidate_006_site_01_stereo_02"
+    },
+    {
+      "candidate_index": 39,
+      "variant_id": "candidate_039_site_01_stereo_02"
+    }
+  ],
+  "status": "complete",
+  "ligand_heavy_atoms": 31,
+  "seeds_completed": 5,
+  "poses": 250,
+  "chemistry_geometry_valid_poses": 250,
+  "no_severe_overlap_poses": 250,
+  "best_score_kcal_mol": -11.36,
+  "best_no_severe_overlap_score_kcal_mol": -11.36,
+  "median_seed_best_score_kcal_mol": -11.35,
+  "best_score_cluster_seed_support_top5": 5,
+  "largest_cluster_seed_support_top5": 5,
+  "best_pose_severe_receptor_overlap_pairs": 0,
+  "seed_results": [
+    {
+      "seed": 101,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -11.35
+    },
+    {
+      "seed": 211,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -11.36
+    },
+    {
+      "seed": 307,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -11.36
+    },
+    {
+      "seed": 401,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -11.35
+    },
+    {
+      "seed": 503,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -11.35
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": 1,
+      "representative_seed": 211,
+      "representative_pose_index": 33,
+      "best_score_kcal_mol": -11.36,
+      "seed_support_top5": 5,
+      "seed_support_top1": 5,
+      "top5_members": 5,
+      "no_severe_overlap_members": 5
+    },
+    {
+      "cluster": 2,
+      "representative_seed": 101,
+      "representative_pose_index": 7,
+      "best_score_kcal_mol": -10.93,
+      "seed_support_top5": 5,
+      "seed_support_top1": 0,
+      "top5_members": 5,
+      "no_severe_overlap_members": 5
+    }
+  ]
+}

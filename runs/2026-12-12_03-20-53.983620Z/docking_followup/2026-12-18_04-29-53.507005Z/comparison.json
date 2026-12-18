@@ -1,0 +1,757 @@
+{
+  "source_followup_manifest": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/followup.json",
+  "source_followup_sha256": "68a158e2283b80db84b40f3c9e01a1417eb8e0f44d179b8316c468b2c4081a06",
+  "report_script_sha256": "22b7158ee1aa8a204d9536a7512139187c9accc0d7fbf4bc5a0f39e16c5b9a36",
+  "contact_method_sha256": "c48db7ebd7873ce2ef1a9758fc86f084064ed645bcb128099b29669fe68f94dd",
+  "new_docking_performed_by_report": false,
+  "results": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "assessment": "preparation_sensitive",
+      "recommended_next_action": "resolve_preparation_or_sampling_sensitivity",
+      "best_scores": {
+        "original": -11.53,
+        "independent": -11.81
+      },
+      "between_preparation_leading_pose_rmsd_A": 9.35225056322696,
+      "pooled_leading_family_top1_seeds": {
+        "original": 0,
+        "independent": 5
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 0,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 0.028277352232094443
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.024728909183399084
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 0.031335432378354046
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 0.03172608725200526
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 0.017153991460167353
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 9.346818026179275
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 9.364838919216757
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 9.362695368364609
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 9.356440736063817
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 9.36256789132947
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.017153991460167353,
+          "max": 0.03172608725200526
+        },
+        "independent": {
+          "min": 9.346818026179275,
+          "max": 9.364838919216757
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [],
+      "pilot_contacts_retained_between_preparations": 0,
+      "pilot_contact_count": 2,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            6,
+            7,
+            9,
+            10
+          ],
+          "original_angle_degrees": -0.9482760044523102,
+          "independent_angle_degrees": 178.73127859426512,
+          "circular_change_degrees": 179.67955459871743,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        },
+        {
+          "dihedral_atom_indices": [
+            20,
+            18,
+            17,
+            16
+          ],
+          "original_angle_degrees": 179.88642020192077,
+          "independent_angle_degrees": -4.999228656046847,
+          "circular_change_degrees": 175.11435114203238,
+          "N_substituent_exchange_symmetry": false,
+          "interpretation": "Different frozen amide orientation for nonequivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 1,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "assessment": "preparation_sensitive",
+      "recommended_next_action": "resolve_preparation_or_sampling_sensitivity",
+      "best_scores": {
+        "original": -10.86,
+        "independent": -11.36
+      },
+      "between_preparation_leading_pose_rmsd_A": 7.5426266362656404,
+      "pooled_leading_family_top1_seeds": {
+        "original": 0,
+        "independent": 5
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 0,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 0.01306206160137945
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.02375824066213837
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 0.008815738992646673
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 0.012813813418567088
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 0.005111592024740886
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 7.547521826152768
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 7.538990365007321
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 7.531435154596538
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 7.5356318166904055
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 7.5230078451371085
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.005111592024740886,
+          "max": 0.02375824066213837
+        },
+        "independent": {
+          "min": 7.5230078451371085,
+          "max": 7.547521826152768
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [],
+      "pilot_contacts_retained_between_preparations": 0,
+      "pilot_contact_count": 2,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            20,
+            18,
+            17,
+            16
+          ],
+          "original_angle_degrees": -174.99835151900643,
+          "independent_angle_degrees": 4.9955787530013955,
+          "circular_change_degrees": 179.99393027200782,
+          "N_substituent_exchange_symmetry": false,
+          "interpretation": "Different frozen amide orientation for nonequivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 1,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "role": "primary_followup",
+      "assessment": "cross_preparation_agreement",
+      "recommended_next_action": "inspect_family_and_receptor_sensitivity",
+      "best_scores": {
+        "original": -11.48,
+        "independent": -12.32
+      },
+      "between_preparation_leading_pose_rmsd_A": 1.8629648978504232,
+      "pooled_leading_family_top1_seeds": {
+        "original": 5,
+        "independent": 5
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 5,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 0.5406693384319495
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.5421663651309986
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 0.5389981382711961
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 0.5729562629607444
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 0.5329605874271498
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 2.0708449608605344
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 2.066261764902162
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 2.0647677169601333
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 2.065686518269674
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 2.0680178832004525
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.5329605874271498,
+          "max": 0.5729562629607444
+        },
+        "independent": {
+          "min": 2.0647677169601333,
+          "max": 2.0708449608605344
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [
+        [
+          8,
+          "ligand_donor",
+          "A276",
+          "OE1",
+          "observed_position"
+        ]
+      ],
+      "pilot_contacts_retained_between_preparations": 1,
+      "pilot_contact_count": 1,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            9,
+            10,
+            12,
+            13
+          ],
+          "original_angle_degrees": -179.03951896046837,
+          "independent_angle_degrees": -4.991070480342186,
+          "circular_change_degrees": 174.04844848012618,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 0,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "role": "primary_followup",
+      "assessment": "sampling_inconsistent",
+      "recommended_next_action": "resolve_preparation_or_sampling_sensitivity",
+      "best_scores": {
+        "original": -10.95,
+        "independent": -11.99
+      },
+      "between_preparation_leading_pose_rmsd_A": 1.9741938223408584,
+      "pooled_leading_family_top1_seeds": {
+        "original": 2,
+        "independent": 5
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 2,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 2,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 9.329014292456593
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.03030161116845914
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 9.355528822142801
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 0.027643731897377365
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 9.370840643535821
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 9.185732874883577
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 9.174703866299549
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 9.181021247978824
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 9.180554261981932
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 9.1913066270301
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.027643731897377365,
+          "max": 9.370840643535821
+        },
+        "independent": {
+          "min": 9.174703866299549,
+          "max": 9.1913066270301
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [],
+      "pilot_contacts_retained_between_preparations": 0,
+      "pilot_contact_count": 1,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            9,
+            10,
+            12,
+            13
+          ],
+          "original_angle_degrees": 177.45535615293463,
+          "independent_angle_degrees": 4.994124183552097,
+          "circular_change_degrees": 172.46123196938254,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        },
+        {
+          "dihedral_atom_indices": [
+            23,
+            21,
+            20,
+            19
+          ],
+          "original_angle_degrees": -4.994534965736597,
+          "independent_angle_degrees": 177.0259664276899,
+          "circular_change_degrees": 177.97949860657354,
+          "N_substituent_exchange_symmetry": false,
+          "interpretation": "Different frozen amide orientation for nonequivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 1,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "role": "comparison_followup",
+      "assessment": "ranking_sensitive",
+      "recommended_next_action": "resolve_competing_family_ranking",
+      "best_scores": {
+        "original": -13.89,
+        "independent": -13.55
+      },
+      "between_preparation_leading_pose_rmsd_A": 3.1092455793675677,
+      "pooled_leading_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 5,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 0.2857903291598725
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.285061068870981
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 1.146362131715214
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 1.1462115836910873
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 1.1466196025897826
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 3.0729462650786696
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 3.057259008760686
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 3.064641982581934
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 3.0671477910827436
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 3.013048582174092
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.285061068870981,
+          "max": 1.1466196025897826
+        },
+        "independent": {
+          "min": 3.013048582174092,
+          "max": 3.0729462650786696
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [],
+      "pilot_contacts_retained_between_preparations": 0,
+      "pilot_contact_count": 0,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "original_angle_degrees": 5.000870563426673,
+          "independent_angle_degrees": 177.500865429036,
+          "circular_change_degrees": 172.49999486560932,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        },
+        {
+          "dihedral_atom_indices": [
+            26,
+            24,
+            2,
+            1
+          ],
+          "original_angle_degrees": 4.9926128292503655,
+          "independent_angle_degrees": -175.00145480875906,
+          "circular_change_degrees": 179.99406763800943,
+          "N_substituent_exchange_symmetry": false,
+          "interpretation": "Different frozen amide orientation for nonequivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 1,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "role": "comparison_followup",
+      "assessment": "preparation_sensitive",
+      "recommended_next_action": "resolve_preparation_or_sampling_sensitivity",
+      "best_scores": {
+        "original": -13.66,
+        "independent": -13.72
+      },
+      "between_preparation_leading_pose_rmsd_A": 4.334992555224972,
+      "pooled_leading_family_top1_seeds": {
+        "original": 0,
+        "independent": 5
+      },
+      "pooled_leading_family_top5_seeds": {
+        "original": 3,
+        "independent": 5
+      },
+      "pilot_family_top1_seeds": {
+        "original": 5,
+        "independent": 0
+      },
+      "rebuilt_atom_contact_top1_seeds": {
+        "original": 0,
+        "independent": 0
+      },
+      "pilot_rmsd_top1_by_seed": {
+        "original": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 0.026719046138620074
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 0.05413161953219696
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 0.01580806511870988
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 0.010406016448032764
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 0.04045608983304009
+          }
+        ],
+        "independent": [
+          {
+            "seed": 101,
+            "rmsd_angstrom": 4.325617306559305
+          },
+          {
+            "seed": 211,
+            "rmsd_angstrom": 4.344007958538684
+          },
+          {
+            "seed": 307,
+            "rmsd_angstrom": 4.324352595506739
+          },
+          {
+            "seed": 401,
+            "rmsd_angstrom": 4.3185898322454435
+          },
+          {
+            "seed": 503,
+            "rmsd_angstrom": 4.342647006075775
+          }
+        ]
+      },
+      "pilot_rmsd_top1_ranges": {
+        "original": {
+          "min": 0.010406016448032764,
+          "max": 0.05413161953219696
+        },
+        "independent": {
+          "min": 4.3185898322454435,
+          "max": 4.344007958538684
+        }
+      },
+      "persistent_contacts_shared_between_preparations": [],
+      "pilot_contacts_retained_between_preparations": 0,
+      "pilot_contact_count": 1,
+      "frozen_amide_orientation_changes": [
+        {
+          "dihedral_atom_indices": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "original_angle_degrees": -1.9128540413976678,
+          "independent_angle_degrees": -179.6461060701056,
+          "circular_change_degrees": 177.7332520287079,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        },
+        {
+          "dihedral_atom_indices": [
+            12,
+            10,
+            9,
+            8
+          ],
+          "original_angle_degrees": -175.00098690309892,
+          "independent_angle_degrees": -5.002673675595865,
+          "circular_change_degrees": 169.99831322750305,
+          "N_substituent_exchange_symmetry": true,
+          "interpretation": "Index-based flip can exchange equivalent N branches"
+        }
+      ],
+      "nonequivalent_frozen_amide_orientation_changes": 0,
+      "valid_poses": 500,
+      "no_severe_overlap_poses": 500,
+      "total_poses": 500
+    }
+  ],
+  "output_sha256": {
+    "report.md": "f9fdffeec0a1d6b197cdc846d9744f19ea065293a2907abd82fd11deb7f0417e",
+    "leading_pose_comparison.pdf": "7e26a46be058d5f3c13d25fbabbcbed892513866a9202851828fe16c12060adc",
+    "preparation_comparison.csv": "0779bb42997a146cf0e48fffe4592804a5dd9b30d5efc9d92abf387bd5b01641",
+    "winning_pose_profiles.csv": "1667fb424e902634822b05338fe6849a81c826208b4d9f7e7bbe29ee80d3f25f",
+    "winning_pose_hbond_candidates.csv": "83e8338b03b99b7d40a5ea429155daf7af894effbed04bdab167aec5195e16c6",
+    "fresh_seed_scores.csv": "8eca2b297da5a72e979db772063aa398afb22fff511e6eba1455dbc1ffaace1c",
+    "comparison_views/candidate_006_site_01_stereo_01.png": "931aa953cd4f9080f82c8717e7ecd8503584c76fbf33e10223de2ad3d1e586d2",
+    "comparison_views/candidate_006_site_01_stereo_02.png": "9d98e35c13c7e1981494ef9baa2069152a6d397a31afaa9c6863d84480e7a856",
+    "comparison_views/candidate_012_site_01_stereo_01.png": "906621a794d5284bfcb3a5b3f16bfc8b1ca7d6065956b58d8cd16f90c6b7e566",
+    "comparison_views/candidate_012_site_01_stereo_02.png": "c283c13e2c7f125864b9758be233ebd1b3f4b467252292679a9d9249c159aa79",
+    "comparison_views/candidate_053_site_01_stereo_01.png": "8df46f778ebb981555b24df5828d8517e38d26b542fed473c961792f3e83cb99",
+    "comparison_views/candidate_053_site_01_stereo_02.png": "d8f325148e100e713db5f7bb1d866a2149856db27de31233c315bbb030cc9be2"
+  }
+}

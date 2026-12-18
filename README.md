@@ -178,6 +178,11 @@ select 9BC2. Candidate motif review finds 39 carbonyl-Michael matches (38
 acrylamide-like) and no DON-like structures. The reviewed exploratory pilot has
 docked 16 candidates represented by 21 variants / 19 unique adduct products;
 the other 38 candidates remain deferred or on a separate-method route.
+The six-product shortlist follow-up has completed 3,000 additional searches.
+It exposes preparation, ranking, and sampling sensitivity; candidate 12's first
+adduct shows the closest agreement across preparations, with a cutoff-sensitive
+relationship to the pilot. The results do not support selecting compounds by
+raw docking score.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -920,3 +925,36 @@ hydrogen bonds establish activity or inactivity. Inspection saves a recommendati
 and launches no additional docking.
 
 [Inspection report, shortlist, atom-level evidence, and molecular views](runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/report.md)
+
+## Paired shortlist follow-up
+
+```sh
+Rscript scripts/docking/followup_shortlist.r
+```
+
+`runs/shortlist_followup.toml` selects the six unique adducts and the paired
+sampling protocol. Each original preparation and a checked independent
+ETKDG/MMFF preparation receives five fresh seeds and 50 searches per seed:
+**12 conditions, 60 jobs, 3,000 searches**. The receptor, maps, scoring function,
+and other search limits remain shared with the validated 9BC2 reference. Both
+stereoisomers and the duplicate candidate-6/39 provenance links are retained.
+Use `--resume <follow-up-directory>` for an interrupted run, or
+`--analyze-only <follow-up-directory>` to reanalyze existing results.
+
+All 3,000 poses passed chemistry/geometry QC and the severe-overlap screen.
+Exact reanalysis reproduced 121 scientific files. Of the six products, three
+are preparation-sensitive, one ranking-sensitive, and one sampling-inconsistent.
+Candidate 12 stereo 01 has a shared leading cluster in all five seeds under both
+preparations, but its independently prepared winners lie 2.065–2.071 Å from the
+pilot, just outside the 2 Å cutoff; the leading poses from the two preparations
+are 1.86 Å apart. This is limited agreement, not proof of a new binding mode or
+unqualified reproduction of the pilot.
+
+The comparison distinguishes genuine changes in frozen tertiary-amide
+orientations from symmetry-equivalent nitrogen-branch relabeling. These are
+associated preparation differences, not proof of causation. A controlled
+ensemble of supported amide rotamers and rigid-ring conformers is the next
+corrective step before further score-based prioritization. The study still
+does not establish candidate affinity, reaction kinetics, or drug efficacy.
+
+[Paired-preparation results, contact persistence, and pose overlays](runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/report.md)

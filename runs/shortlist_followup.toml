@@ -1,0 +1,15 @@
+shortlist = "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json"
+search_config = "runs/redocking.toml"
+evaluation_config = "runs/candidate_docking.toml"
+output_base = "runs/2026-12-12_03-20-53.983620Z/docking_followup"
+seeds = [101, 211, 307, 401, 503]
+runs_per_seed = 50
+per_seed_timeout_seconds = 1200
+
+[independent_preparation]
+random_seed = 2027
+embedding_attempts = 5
+embedding_max_iterations = 100
+minimization_iterations = 5000
+maximum_preparation_attempts = 3
+minimum_start_rmsd_angstrom = 2.0

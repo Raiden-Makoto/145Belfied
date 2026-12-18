@@ -1,0 +1,2455 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-18T04:29:53.507350+00:00",
+  "configuration": {
+    "shortlist": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json",
+    "search_config": "runs/redocking.toml",
+    "evaluation_config": "runs/candidate_docking.toml",
+    "output_base": "runs/2026-12-12_03-20-53.983620Z/docking_followup",
+    "seeds": [
+      101,
+      211,
+      307,
+      401,
+      503
+    ],
+    "runs_per_seed": 50,
+    "per_seed_timeout_seconds": 1200,
+    "independent_preparation": {
+      "random_seed": 2027,
+      "embedding_attempts": 5,
+      "embedding_max_iterations": 100,
+      "minimization_iterations": 5000,
+      "maximum_preparation_attempts": 3,
+      "minimum_start_rmsd_angstrom": 2.0
+    },
+    "reference_preparation": "tools/9BC2/redocking",
+    "evaluation": {
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "top_poses_per_seed": 5,
+      "severe_vdw_overlap_angstrom": 1.0,
+      "max_anchor_movement_angstrom": 0.01,
+      "max_covalent_bond_change_angstrom": 0.03,
+      "max_rigid_amide_change_degrees": 1.0
+    },
+    "search": {
+      "runs_per_seed": 50,
+      "max_evaluations": 2500000,
+      "max_generations": 42000,
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "heuristics": false,
+      "autostop": false
+    }
+  },
+  "source_shortlist": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json",
+  "source_pilot": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z",
+  "source_products": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "canonical_product_smiles": "CCS[C@@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_006_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "canonical_product_smiles": "CCS[C@@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_006_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "canonical_product_smiles": "CCS[C@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_006_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "canonical_product_smiles": "CCS[C@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_006_site_01_stereo_02",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_012_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_012_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_012_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "followup_role": "primary_followup",
+      "canonical_product_id": "candidate_012_site_01_stereo_02",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup",
+      "canonical_product_id": "candidate_053_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup",
+      "canonical_product_id": "candidate_053_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup",
+      "canonical_product_id": "candidate_053_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ],
+      "followup_role": "comparison_followup",
+      "canonical_product_id": "candidate_053_site_01_stereo_02",
+      "preparation_condition": "independent"
+    }
+  ],
+  "executions": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 18.661
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 18.782
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.876
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 18.903
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 18.673
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 18.669
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 18.743
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.73
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 19.005
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_01__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 18.935
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 18.734
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 18.878
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.64
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 18.748
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 18.736
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 18.837
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 18.722
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.672
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 18.761
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_006_site_01_stereo_02__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 18.721
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 21.706
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 21.473
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 21.548
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 21.441
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 21.577
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 21.387
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 21.397
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 21.569
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 21.578
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_01__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 21.369
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 21.456
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 21.531
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 21.777
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 21.411
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 21.38
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 21.48
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 21.4
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 21.667
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 21.411
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_012_site_01_stereo_02__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 21.891
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 22.087
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 21.946
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.309
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 22.466
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 22.273
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 22.488
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 22.387
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.504
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 22.44
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_01__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 22.932
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__original/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 22.468
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__original/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 22.231
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__original/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.218
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__original/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 22.302
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__original/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 22.178
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "seed": 101,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 101,1101,2101 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__independent/raw/seed_101",
+      "exit_code": 0,
+      "elapsed_seconds": 22.281
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "seed": 211,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 211,1211,2211 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__independent/raw/seed_211",
+      "exit_code": 0,
+      "elapsed_seconds": 22.323
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "seed": 307,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 307,1307,2307 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__independent/raw/seed_307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.366
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "seed": 401,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 401,1401,2401 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__independent/raw/seed_401",
+      "exit_code": 0,
+      "elapsed_seconds": 22.321
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "seed": 503,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 503,1503,2503 --resnam runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/candidate_053_site_01_stereo_02__independent/raw/seed_503",
+      "exit_code": 0,
+      "elapsed_seconds": 22.344
+    }
+  ],
+  "product_results": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01__original",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -11.53,
+      "best_no_severe_overlap_score_kcal_mol": -11.53,
+      "median_seed_best_score_kcal_mol": -11.52,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.52
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.53
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.52
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.53
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.52
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 211,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -11.53,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 101,
+          "representative_pose_index": 32,
+          "best_score_kcal_mol": -10.88,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 401,
+          "representative_pose_index": 41,
+          "best_score_kcal_mol": -10.71,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 401,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -10.56,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        }
+      ],
+      "canonical_product_id": "candidate_006_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01__independent",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -11.81,
+      "best_no_severe_overlap_score_kcal_mol": -11.81,
+      "median_seed_best_score_kcal_mol": -11.8,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.81
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.8
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.81
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.8
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.8
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -11.81,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_006_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__original",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -10.86,
+      "best_no_severe_overlap_score_kcal_mol": -10.86,
+      "median_seed_best_score_kcal_mol": -10.86,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 11,
+          "best_score_kcal_mol": -10.86,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_006_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02__independent",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -11.36,
+      "best_no_severe_overlap_score_kcal_mol": -11.36,
+      "median_seed_best_score_kcal_mol": -11.35,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.35
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.36
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.36
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.35
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.35
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 211,
+          "representative_pose_index": 33,
+          "best_score_kcal_mol": -11.36,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 101,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -10.93,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_006_site_01_stereo_02",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__original",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -11.48,
+      "best_no_severe_overlap_score_kcal_mol": -11.48,
+      "median_seed_best_score_kcal_mol": -11.48,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -11.48,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_012_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01__independent",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -12.32,
+      "best_no_severe_overlap_score_kcal_mol": -12.32,
+      "median_seed_best_score_kcal_mol": -12.31,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.31
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.32
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.31
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.31
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.32
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 211,
+          "representative_pose_index": 13,
+          "best_score_kcal_mol": -12.32,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_012_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__original",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -10.95,
+      "best_no_severe_overlap_score_kcal_mol": -10.95,
+      "median_seed_best_score_kcal_mol": -10.94,
+      "best_score_cluster_seed_support_top5": 4,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.95
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.92
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.94
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.92
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.94
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -10.95,
+          "seed_support_top5": 4,
+          "seed_support_top1": 3,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 101,
+          "representative_pose_index": 16,
+          "best_score_kcal_mol": -10.92,
+          "seed_support_top5": 5,
+          "seed_support_top1": 2,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_012_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02__independent",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -11.99,
+      "best_no_severe_overlap_score_kcal_mol": -11.99,
+      "median_seed_best_score_kcal_mol": -11.99,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.99
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 43,
+          "best_score_kcal_mol": -11.99,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 307,
+          "representative_pose_index": 14,
+          "best_score_kcal_mol": -10.96,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 211,
+          "representative_pose_index": 26,
+          "best_score_kcal_mol": -10.56,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 211,
+          "representative_pose_index": 20,
+          "best_score_kcal_mol": -10.54,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 5,
+          "representative_seed": 503,
+          "representative_pose_index": 28,
+          "best_score_kcal_mol": -10.43,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 6,
+          "representative_seed": 101,
+          "representative_pose_index": 18,
+          "best_score_kcal_mol": -10.36,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ],
+      "canonical_product_id": "candidate_012_site_01_stereo_02",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__original",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -13.89,
+      "best_no_severe_overlap_score_kcal_mol": -13.89,
+      "median_seed_best_score_kcal_mol": -13.89,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.89
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.89
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.89
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.89
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.89
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 32,
+          "best_score_kcal_mol": -13.89,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 401,
+          "representative_pose_index": 30,
+          "best_score_kcal_mol": -13.23,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 211,
+          "representative_pose_index": 25,
+          "best_score_kcal_mol": -11.82,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ],
+      "canonical_product_id": "candidate_053_site_01_stereo_01",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01__independent",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -13.55,
+      "best_no_severe_overlap_score_kcal_mol": -13.55,
+      "median_seed_best_score_kcal_mol": -13.55,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -13.55
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -13.55
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.55
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.54
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.54
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 11,
+          "best_score_kcal_mol": -13.55,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 211,
+          "representative_pose_index": 25,
+          "best_score_kcal_mol": -13.26,
+          "seed_support_top5": 2,
+          "seed_support_top1": 0,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 101,
+          "representative_pose_index": 21,
+          "best_score_kcal_mol": -13.18,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 101,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -13.12,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_053_site_01_stereo_01",
+      "preparation_condition": "independent"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__original",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -13.66,
+      "best_no_severe_overlap_score_kcal_mol": -13.66,
+      "median_seed_best_score_kcal_mol": -13.66,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -13.66
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -13.66,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 101,
+          "representative_pose_index": 11,
+          "best_score_kcal_mol": -13.41,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 401,
+          "representative_pose_index": 13,
+          "best_score_kcal_mol": -13.27,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        }
+      ],
+      "canonical_product_id": "candidate_053_site_01_stereo_02",
+      "preparation_condition": "original"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02__independent",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 250,
+      "chemistry_geometry_valid_poses": 250,
+      "no_severe_overlap_poses": 250,
+      "best_score_kcal_mol": -13.72,
+      "best_no_severe_overlap_score_kcal_mol": -13.72,
+      "median_seed_best_score_kcal_mol": -13.72,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 101,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.72
+        },
+        {
+          "seed": 211,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.72
+        },
+        {
+          "seed": 307,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.72
+        },
+        {
+          "seed": 401,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.72
+        },
+        {
+          "seed": 503,
+          "status": "complete",
+          "error": "",
+          "poses": 50,
+          "chemistry_geometry_valid_poses": 50,
+          "no_severe_overlap_poses": 50,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.72
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 101,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -13.72,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ],
+      "canonical_product_id": "candidate_053_site_01_stereo_02",
+      "preparation_condition": "independent"
+    }
+  ],
+  "unique_products": 6,
+  "preparation_conditions": [
+    "original",
+    "independent"
+  ],
+  "variant_records": 8,
+  "planned_searches": 3000,
+  "scope": "Paired fresh-seed sampling and starting-preparation sensitivity; no receptor change or affinity claim",
+  "preparation_audit": [
+    {
+      "canonical_product_id": "candidate_006_site_01_stereo_01",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 8.94871601577387,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              -174.99976129780958,
+              178.72952146852626,
+              -5.000025162782113
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "0a9b2acf8e3a2b77c8eb048f79b14119218422155d861cf94e47d301c977691c",
+            "pdbqt_sha256": "90624ac52da7ccf88bfbc3a05a0c5d42918f03cba4b0c19e4e47f1cac21d9d9c"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1"
+        }
+      ]
+    },
+    {
+      "canonical_product_id": "candidate_006_site_01_stereo_02",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 15.458407132710834,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              -174.99988812028704,
+              177.02728152522525,
+              5.000068778430269
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "d0f4eb8d4aac7783e094f3b9969aa099451e1e656a5e933549b03fc9aadda762",
+            "pdbqt_sha256": "9005db18e692d3d5c88084f6a0b41402e2c4373ac646ce95604240eab73d049a"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1"
+        }
+      ]
+    },
+    {
+      "canonical_product_id": "candidate_012_site_01_stereo_01",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 9.4790975461492,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              179.90638246041738,
+              -5.000243758576401,
+              -5.000034619084002
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "d875944fc97cedec45b79d82e59933e3a19cf40138e7357441a1a48ddbaac726",
+            "pdbqt_sha256": "e9ba40b7be6509f855584ff65ae8aea98d22ec7846bb420a9e516e7d20d69561"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1"
+        }
+      ]
+    },
+    {
+      "canonical_product_id": "candidate_012_site_01_stereo_02",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 20.401928250737363,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              -174.9997277395808,
+              5.000129926960209,
+              177.0256455244485
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "00874477139bfcb523caa48e8ab4b4c05503fa2bf223186add5017183ba4b83d",
+            "pdbqt_sha256": "6f823069dadd9e605bfe8f088f2c4f3701e648627f5d3a4d0e7a84a26b0fd6f0"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1"
+        }
+      ]
+    },
+    {
+      "canonical_product_id": "candidate_053_site_01_stereo_01",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 15.869518484449541,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              177.49868911494116,
+              178.21676530508165,
+              -174.99997795530945
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "c6c4c0e5596b0b36e4853087bf5078bfb274f5c9df4125b6ac33a7b6591cb009",
+            "pdbqt_sha256": "fcbf8e81e27e80b901ca3421a85f067d77643ce033dd949f0b79bb6d48b96201"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1"
+        }
+      ]
+    },
+    {
+      "canonical_product_id": "candidate_053_site_01_stereo_02",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_embedding_seed": 2027,
+          "status": "accepted",
+          "start_to_original_rmsd_angstrom": 12.200990411449625,
+          "checks": {
+            "embedding_seed": 2027,
+            "mmff_converged": true,
+            "amide_angles_degrees": [
+              -179.64221016905776,
+              -5.000104701456939,
+              4.999853863023414
+            ],
+            "previous_attempt_failures": [],
+            "graph_and_stereo_roundtrip": true,
+            "all_amides_rigid": true,
+            "unique_tether_site": true,
+            "sdf_sha256": "a980c06b48007a53ae2b40b5d2c5851d4b234256fc124b17d4c023605448c605",
+            "pdbqt_sha256": "8aedf3502dfcb3e553f83e6c9400ae81497554a2eafc24c2770948ca78dbcc2c"
+          },
+          "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1"
+        }
+      ]
+    }
+  ],
+  "execution_script_sha256": "24dd730d3985f8b2390a96725fa3b337f58bfcb34edd6b48a86a942d7b94811b",
+  "input_sha256": {
+    "runs/shortlist_followup.toml": "1ccf44770dfc9136e960d425e652f15bc460c4e92807d3af98a08aa69b32ed78",
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json": "2f08f17a0288cbb722fcdc8e3fa6af18302c98f056a9d7058c096b42ee2dbfaa",
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/inspection.json": "5473ddeba6c30ac10ba6551b95976f8d8598b044d3c702f84bff426a10285161",
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/docking.json": "c6d7a104881f565c52e8776c53be8b541df5c04ebb4c331c89bf15137cc22535",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "runs/redocking.toml": "7bf5393a6bc9f95adf50c75c17f136de518924dae645bd06ad2fb25363300b6a",
+    "runs/candidate_docking.toml": "1617ac577190ae6ee3d2609a93930e77871f98eec813faa647af6cbba9be8def",
+    "scripts/docking/followup_shortlist.py": "24dd730d3985f8b2390a96725fa3b337f58bfcb34edd6b48a86a942d7b94811b",
+    "scripts/docking/dock_candidates.py": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+    "scripts/docking/prepare_candidate_adducts.py": "0edbe9649943e5f926ca672493fc799bdc0659da9c01fcebd8d4fe73d4d29d2b",
+    "scripts/docking/run_redocking.py": "9258977d84600ae767f224a990b303ee769565c71854f93f7b21170f68330387",
+    "tools/9BC2/redocking/protein_H.pdb": "ce90fa178a709043b3f81455d24a9d88fd64f0873bfb343fbd4187775046af43",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "tools/9BC2/redocking/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "tools/9BC2/redocking/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "tools/9BC2/redocking/grids/receptor_rigid.A.map": "7b0874ae9b32047db8560ea845ed3ac876760241d9039ed651682735aa4be332",
+    "tools/9BC2/redocking/grids/receptor_rigid.B.map": "4cc8c99bad74d53f412097b60f79a3ba6eb55e21c0d89048eb4cb344cc06b1f0",
+    "tools/9BC2/redocking/grids/receptor_rigid.Br.map": "d9b95e1018f1dbcb960ed8438f1ab0cffead18f5ab85fd520ff3fa2fe791212f",
+    "tools/9BC2/redocking/grids/receptor_rigid.C.map": "92f1c0d6d4bb987daff4229795005b4a81a6f8b34de6d60109676bd84c953233",
+    "tools/9BC2/redocking/grids/receptor_rigid.Cl.map": "b6d8bbf02929cdd79c2dd37f5648ca4ce0afc87d5386ff1c4fe227f9e806375d",
+    "tools/9BC2/redocking/grids/receptor_rigid.F.map": "3d0e4dbb9d73a6e4e4164c80d9164687f714067bee92b03729d0a38ecea79a6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.HD.map": "c4cabdba0951f160a4f6d11415bcdb4b1dabf560fa0825d9f89a8b4bce4407fc",
+    "tools/9BC2/redocking/grids/receptor_rigid.I.map": "953a9aaae835a0a2340aacfd338479964f42be2cf6873ff9e7623a0b8900e796",
+    "tools/9BC2/redocking/grids/receptor_rigid.N.map": "13cf1c850e342788a98562a6801dc042ab476b0928259c08906256ff6417c02e",
+    "tools/9BC2/redocking/grids/receptor_rigid.NA.map": "4be064ec2f487e9544db23c0a9c0d38105149ad0435588bc99d51fc4b737ca39",
+    "tools/9BC2/redocking/grids/receptor_rigid.OA.map": "8c754f9fad63ac363ec28d0d29b20dfbc1cdbb7146a610968ad89b9763542f19",
+    "tools/9BC2/redocking/grids/receptor_rigid.P.map": "8ae7a6fda1aff511401ada8a22c6c184618a73cbe035216daa41dc0db8a2b7dc",
+    "tools/9BC2/redocking/grids/receptor_rigid.S.map": "bf2d79b4d08384fca2e8ef1aca34058589326d4f0b56755a9ed48a0184da6743",
+    "tools/9BC2/redocking/grids/receptor_rigid.SA.map": "0e0f603bab0e026fe262bee34201a91bfec174318aeffc4383b8189cd966f21e",
+    "tools/9BC2/redocking/grids/receptor_rigid.Si.map": "68ec0049d1ba7e1bd89171c7e06aeeaf3a67aa4fbd7b837979078d450bcacfe3",
+    "tools/9BC2/redocking/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "tools/9BC2/redocking/grids/receptor_rigid.e.map": "ee1e978d860abcc9500f2a3c2a95ed3a77910d649c77ffbc939a5346de670b6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "tools/AutoDock-GPU/bin/autodock_gpu": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_start.sdf": "5576846c7b9c1d55ea5eead2c2d4dd9d849640b135e71822ff30a53a787cb43a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "e2520e72a7c42ee16677cfd78dae4965826169fc3e23bcfabccc4a85d4929275",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_start.sdf": "0a9b2acf8e3a2b77c8eb048f79b14119218422155d861cf94e47d301c977691c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "90624ac52da7ccf88bfbc3a05a0c5d42918f03cba4b0c19e4e47f1cac21d9d9c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_start.sdf": "f734890e6ad7e161942180efd4e0c64f1b8f21ee65e718500ee8ba001933400d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "a96ff5666c80d7298b9581df8603e24213f4c59038c5e8f8edc555079a5fab8f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_start.sdf": "d0f4eb8d4aac7783e094f3b9969aa099451e1e656a5e933549b03fc9aadda762",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "9005db18e692d3d5c88084f6a0b41402e2c4373ac646ce95604240eab73d049a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_start.sdf": "610d8b503f8fc93b9ae4fb91b49fc33f5701510523dacf1436eb201c2f47100c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "1e4a1056b8e00a729e73c69b1817c4f34731438ae7f1714a1d995cab0c973d0a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_start.sdf": "d875944fc97cedec45b79d82e59933e3a19cf40138e7357441a1a48ddbaac726",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "e9ba40b7be6509f855584ff65ae8aea98d22ec7846bb420a9e516e7d20d69561",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_start.sdf": "f9a6f42a5093b722fbffc4427f9c9bb480325567ff21b80691122cb2c05c390d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "ed991b5278e96bdd426f325a5d0448b6fe8dd3705a026088b6a970d75c7063c5",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_start.sdf": "00874477139bfcb523caa48e8ab4b4c05503fa2bf223186add5017183ba4b83d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "6f823069dadd9e605bfe8f088f2c4f3701e648627f5d3a4d0e7a84a26b0fd6f0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_start.sdf": "899eb74cfdf507d84fd8eed35cce5cc14fcb507b3d376434c27b998bd0b1b79a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "f8521ceca1e02e0d0d2db8134d613d3d3dd58989f24ac85fe84537e15a5b44c0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_start.sdf": "c6c4c0e5596b0b36e4853087bf5078bfb274f5c9df4125b6ac33a7b6591cb009",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "fcbf8e81e27e80b901ca3421a85f067d77643ce033dd949f0b79bb6d48b96201",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_start.sdf": "17f46aa22827577c738b642503f32f1f8d2c3f8bb8128b456058edc662430634",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "5e793c10bc30086974b3732b443fd1129488c4b03c19755de20e5ec0184afabd",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_start.sdf": "a980c06b48007a53ae2b40b5d2c5851d4b234256fc124b17d4c023605448c605",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "8aedf3502dfcb3e553f83e6c9400ae81497554a2eafc24c2770948ca78dbcc2c"
+  },
+  "analysis_script_sha256": "24dd730d3985f8b2390a96725fa3b337f58bfcb34edd6b48a86a942d7b94811b",
+  "output_sha256": {
+    "condition_summary.csv": "4922e4fae7336d605bde6ff30ea2f56bbb3dd13b92962c5a8d61db8ef5393676",
+    "candidate_006_site_01_stereo_02__original/cluster_metrics.csv": "63ade92f9385607952b6a133f76caf22e88feb2a6ef59f404c5f881f6cb0d84f",
+    "candidate_006_site_01_stereo_02__original/analysis.json": "2943184f6d0cd00cc1eb6e41887f224ee134cf9e7ddd050206f0acba61648030",
+    "candidate_006_site_01_stereo_02__original/seed_metrics.csv": "73815294f161d9ea90d18186f4bbf1d7f85d9f59b1fa36844f231a8e2afdeb1f",
+    "candidate_006_site_01_stereo_02__original/pose_metrics.csv": "acd5ec7058fc891abc39fbbde007c0aee1fec4f132c2f21852ecf253e1fc822a",
+    "candidate_006_site_01_stereo_02__original/poses/seed_211_top5.sdf": "78c06a0c4884a6dcf8b3ba72c656a129b9c25eb03e10a2c807bcf2b864404f20",
+    "candidate_006_site_01_stereo_02__original/poses/seed_101_top5.sdf": "07bf09b8796e2ba8104aaab77163a780347c9ba3de4cd975e7e749c08b4615f4",
+    "candidate_006_site_01_stereo_02__original/poses/seed_401_top5.sdf": "12c43b842806c76bf20f14d8b9e1a3febd500911681e289976bfee1d1839602a",
+    "candidate_006_site_01_stereo_02__original/poses/seed_503_top5.sdf": "4c925c8fce384c674050f4bf94b4c6cc7dc9f7a2bb3732869dd427af0f31efd4",
+    "candidate_006_site_01_stereo_02__original/poses/seed_307_top5.sdf": "1d8be5b9ea211bf039bb671171ee2b6092a6ee8b1ea057651bed0602641fa9e0",
+    "candidate_012_site_01_stereo_02__independent/cluster_metrics.csv": "9badd890a05fcf0f7c719fe19878c25af8c522b067531f051c0cdf4bda178514",
+    "candidate_012_site_01_stereo_02__independent/analysis.json": "aee29f2a90197b2d6c6fcab3279158d353af25c14238ddea83be33bce33d2420",
+    "candidate_012_site_01_stereo_02__independent/seed_metrics.csv": "3752892a765d6aed7e09296ee7b51ead2afbba7ac23204d24c0b5d2e7db821c0",
+    "candidate_012_site_01_stereo_02__independent/pose_metrics.csv": "89f86e9988a9f6e3b85d4f94f3a3d415525c866e3643e9901e67a2b2e6e84bd1",
+    "candidate_012_site_01_stereo_02__independent/poses/seed_211_top5.sdf": "047b26fb4a41af2f4dbf1dfb0b11d2602d94de935897694cafadac9ea7bfcb68",
+    "candidate_012_site_01_stereo_02__independent/poses/seed_101_top5.sdf": "f5cefd8955bdd2d8fa0300cd1df94b424a17bfe6d521744825a3c261c86349bf",
+    "candidate_012_site_01_stereo_02__independent/poses/seed_401_top5.sdf": "0ced9b045b26468e9c4f20a8178bff9cbad9d0db7d51f1ca555da6f7b8da8cb2",
+    "candidate_012_site_01_stereo_02__independent/poses/seed_503_top5.sdf": "c5b604b9adfa3932d3c2754ae6742ecaecb39c8be10e1da5065887f4dc170c35",
+    "candidate_012_site_01_stereo_02__independent/poses/seed_307_top5.sdf": "4f53e9c5409fb49902816bd5af527b15cc6f568ad79b537770d32c6df36bb914",
+    "candidate_012_site_01_stereo_01__original/cluster_metrics.csv": "4c4216992509118b1dca9a986fbd94038282c8da4cfccfd1d191c673893961db",
+    "candidate_012_site_01_stereo_01__original/analysis.json": "b15ff5fcff50e9f281a98cb7a6260c3564faf76d02f1da1f6b9df05e351c3ea5",
+    "candidate_012_site_01_stereo_01__original/seed_metrics.csv": "c0b692cc9ca4222f676849f3338b78e353a8e49ce0a7844b6e66096bbf7eecf3",
+    "candidate_012_site_01_stereo_01__original/pose_metrics.csv": "52f3842991bc4f16e7f35a2be759d9531ea417a9c6022d4c34ed9980678d11cc",
+    "candidate_012_site_01_stereo_01__original/poses/seed_211_top5.sdf": "b26e8534dab7302b064d58a7d422bd459bedf259ab829170d5f2b995cd8c90ee",
+    "candidate_012_site_01_stereo_01__original/poses/seed_101_top5.sdf": "a6075c4ed58ca15ae41fb3f7c555182e8ec4a1e64839430c277ad28325476438",
+    "candidate_012_site_01_stereo_01__original/poses/seed_401_top5.sdf": "2d7ccedc122cbd10a6cc7ea3c92cfcefb4364179da49061fbee4d6b8144ed94d",
+    "candidate_012_site_01_stereo_01__original/poses/seed_503_top5.sdf": "59f49552a4d7d653ef7ac427374b111243b410fab8af5884061f834a717edfea",
+    "candidate_012_site_01_stereo_01__original/poses/seed_307_top5.sdf": "7f0d9bfb051e817bd2b4f31007c7fffbc790456d118b93cc52f8c6da37add045",
+    "candidate_053_site_01_stereo_01__independent/cluster_metrics.csv": "616ef17798b82bf9694b2159c7c0556973d84c8dbe2b1b1633027593a7764a69",
+    "candidate_053_site_01_stereo_01__independent/analysis.json": "3e342d1e529e46ea247ac7505c54f74a1f314ff25934aaff3186b26549f4df1c",
+    "candidate_053_site_01_stereo_01__independent/seed_metrics.csv": "c52443705c54406e03c316ac599bac235d16978de996eecf36e8e5dd2f78e3e3",
+    "candidate_053_site_01_stereo_01__independent/pose_metrics.csv": "d62c0307d9270236387ed1193fb729b6f0f4830dff0108edc8d622b73b5f282d",
+    "candidate_053_site_01_stereo_01__independent/poses/seed_211_top5.sdf": "bc17d867f5648eabb7e8aa2963b6a6ab3686c44be23c09b955079f36a90d7a65",
+    "candidate_053_site_01_stereo_01__independent/poses/seed_101_top5.sdf": "43d58cb1c7d853dc611002afcfd95b9021069d339d958ef7c5609212b4b27d46",
+    "candidate_053_site_01_stereo_01__independent/poses/seed_401_top5.sdf": "3fc39ff4ff3fed1ccb639f11acba2865fbb834a6b112a94dcc2583b1b4ba912f",
+    "candidate_053_site_01_stereo_01__independent/poses/seed_503_top5.sdf": "0908d41cf5c4baa413ceebd23694961f5686d0b68b5786da8f1d6f9bfc38fb50",
+    "candidate_053_site_01_stereo_01__independent/poses/seed_307_top5.sdf": "18286cffef4591d09cb1c350847b0df4de10887bd24949f06bdda06a312bf4d0",
+    "candidate_053_site_01_stereo_02__original/cluster_metrics.csv": "244d191f5ca24515deee2eb2e2436179b3492ce83a53717a907ef5de7ef7cd12",
+    "candidate_053_site_01_stereo_02__original/analysis.json": "ddb5a1a725ba88139386aebcf8b1d6be828febfbb8334a913ace56fef95166ef",
+    "candidate_053_site_01_stereo_02__original/seed_metrics.csv": "c13005853ae2e266e12b6ec0ef21a0142321cc5ae594b096f6db83a43538ad8b",
+    "candidate_053_site_01_stereo_02__original/pose_metrics.csv": "12470a407fb38a43c42fbedd02bf453665d415d5df074b75327822d83eb38b2f",
+    "candidate_053_site_01_stereo_02__original/poses/seed_211_top5.sdf": "0475c05ca172feaba0ddf15bc45c7071e4905b8888b2c6c47a28599087b718ac",
+    "candidate_053_site_01_stereo_02__original/poses/seed_101_top5.sdf": "ff5604a98388153cb73a60ac9fa5e7eea78bdcf8a3070babeeb8128640e28ddb",
+    "candidate_053_site_01_stereo_02__original/poses/seed_401_top5.sdf": "9d953dfc02d526b44ccd8a173ecb24d702b87b47e25eba9af3ddc4c91a008917",
+    "candidate_053_site_01_stereo_02__original/poses/seed_503_top5.sdf": "93771843e8ac3d9c98213799ae828f0affb92b669066cc1ad153ba0a6084c4f4",
+    "candidate_053_site_01_stereo_02__original/poses/seed_307_top5.sdf": "b036827a3183df541f415a8d35878ccae72d498dbd8ebce210514c29a208716f",
+    "candidate_006_site_01_stereo_02__independent/cluster_metrics.csv": "9aa98e61669604575d50c7327abcdb74a6003126f503b0cea74e106701a5bdcf",
+    "candidate_006_site_01_stereo_02__independent/analysis.json": "5a244954dd0986304051afb126b68b4f7cb77675a7ab6610497dde5de017a2b2",
+    "candidate_006_site_01_stereo_02__independent/seed_metrics.csv": "233b7881b5ba3d0deb659a343b8af017935582cb90442b0bc635555e3ef95cf3",
+    "candidate_006_site_01_stereo_02__independent/pose_metrics.csv": "de57c6ab36f94f6cc7b97cbfa2717ce88805ee7d05adedcf5e6fd43781e2876e",
+    "candidate_006_site_01_stereo_02__independent/poses/seed_211_top5.sdf": "5513de5ba3d54d060bdef372af46c522bbc584209141f991d60061572eb1f3bf",
+    "candidate_006_site_01_stereo_02__independent/poses/seed_101_top5.sdf": "9d0f7be9aa394e36de91730d52e1cbc94ac7d57804a5881af15d1b4962840b30",
+    "candidate_006_site_01_stereo_02__independent/poses/seed_401_top5.sdf": "d51f244d6687053e736e40b0feac2c42f5bfe529e17bc6f25349949534af2399",
+    "candidate_006_site_01_stereo_02__independent/poses/seed_503_top5.sdf": "dd3538537c127c503dea15e136bbbb21a87c04204a44503acbe8c3c5324e5517",
+    "candidate_006_site_01_stereo_02__independent/poses/seed_307_top5.sdf": "997f3abf8eba5e3efed85272621e703457406d9398df37165b80250836f52678",
+    "candidate_012_site_01_stereo_02__original/cluster_metrics.csv": "4c1964b50153aaedb80e84dd70edd8ad53ef756574bb8de6b5138486d924b340",
+    "candidate_012_site_01_stereo_02__original/analysis.json": "1dd282b3e9b0ac57a669edbbe24cbe06195f089e41903c2e249f4396289d4db2",
+    "candidate_012_site_01_stereo_02__original/seed_metrics.csv": "cd75ef7e46a6d119fd47e9b68fe8c56833262e5eb6f5b8e131be3e036cda1bd8",
+    "candidate_012_site_01_stereo_02__original/pose_metrics.csv": "408ddd5dee1ec7c577f84fdfb8ff95fc29e01bcd4df7803032039d813a0fd9e0",
+    "candidate_012_site_01_stereo_02__original/poses/seed_211_top5.sdf": "7612d7cbdcd597508a4cbacda784f87f85febd2795018322f5de2f87f09363f0",
+    "candidate_012_site_01_stereo_02__original/poses/seed_101_top5.sdf": "e27fa98a3b1c16cf84c925cf4c0a03c22352193806ee87a8fffda2a1547cf624",
+    "candidate_012_site_01_stereo_02__original/poses/seed_401_top5.sdf": "cff848dd2580359bbe47a217df6679f104b2d481ad8966e67eed61fd8cd55d42",
+    "candidate_012_site_01_stereo_02__original/poses/seed_503_top5.sdf": "792838f0faa0400800e991908b677c69050b60d3b2de994b407e7ce1ba5d0769",
+    "candidate_012_site_01_stereo_02__original/poses/seed_307_top5.sdf": "b9412bac446076131990f3ef014f4d42d1dfdba196421fe558276c119a7af8d6",
+    "candidate_006_site_01_stereo_01__independent/cluster_metrics.csv": "e7d5639395aa9111a90a031edd43ef782fc50f280e0763f4f5f38fa3c9600dc6",
+    "candidate_006_site_01_stereo_01__independent/analysis.json": "689ebc8c7d201004b5e02504260575b271672cae8fcbacc8f631cf31807f6f92",
+    "candidate_006_site_01_stereo_01__independent/seed_metrics.csv": "687e5fae143c68e815d26f6a7f4c459f4e1f6a3492142287eeeab1726997cd3b",
+    "candidate_006_site_01_stereo_01__independent/pose_metrics.csv": "4eb3cef5fd1665163b8b61fff787f7c9665b968125ac26234d2779cd8fc9710b",
+    "candidate_006_site_01_stereo_01__independent/poses/seed_211_top5.sdf": "fcc65791fa2d630de8e6d37bbb62a2eb471c506550fafabb52197e8de62207c0",
+    "candidate_006_site_01_stereo_01__independent/poses/seed_101_top5.sdf": "2c1a110d8b521ddc48f856c1436f7e9caab41e78a5b9043509cb082b5bfb4849",
+    "candidate_006_site_01_stereo_01__independent/poses/seed_401_top5.sdf": "d656ce7666976475da9a76b0ce355f0dda9e77197e5ee3abfc3fc7658b88a53a",
+    "candidate_006_site_01_stereo_01__independent/poses/seed_503_top5.sdf": "9419716774672e3fd57ba2ee561f3ea577c3db5ed79ef48ba12179fe5efd88aa",
+    "candidate_006_site_01_stereo_01__independent/poses/seed_307_top5.sdf": "d8bce8cd7534c3b31b01f46eb25fd1ee5b0c5ba9bd5c07125341af7aa4676925",
+    "candidate_053_site_01_stereo_01__original/cluster_metrics.csv": "93961db4b2e22093a81066a5b0e9b9c7a98e9f67b259ec578fff6ea40f73a282",
+    "candidate_053_site_01_stereo_01__original/analysis.json": "ca5742df268a3afe97e24630b87b5b15998f285b5e0674388f9b3baa1598bcc4",
+    "candidate_053_site_01_stereo_01__original/seed_metrics.csv": "2369625770238f1210aa974ac22cf23e82002db9691a49046887b0be431f4bc0",
+    "candidate_053_site_01_stereo_01__original/pose_metrics.csv": "040c785f1594ee93f061b145b9aef3ac4058992d25c9e4582e1b20160fc64e66",
+    "candidate_053_site_01_stereo_01__original/poses/seed_211_top5.sdf": "d75135b29534f9a1987a8ff8915896e4714cbb74e81ed5cfe25a9d2da61bc73c",
+    "candidate_053_site_01_stereo_01__original/poses/seed_101_top5.sdf": "30683674e56134bd05451ddc1a275421cf538c97e1560d93f4b005d789560959",
+    "candidate_053_site_01_stereo_01__original/poses/seed_401_top5.sdf": "5d6362251f0117080da5ec867ce174492e82c4f3d14320430f7faca418223849",
+    "candidate_053_site_01_stereo_01__original/poses/seed_503_top5.sdf": "b90f6a88386e00ec60d630c874a898b62b2e39b094d61e92a7f2d0434a965239",
+    "candidate_053_site_01_stereo_01__original/poses/seed_307_top5.sdf": "553b49af981dbda8187888a7382facf313fe0b214c72604f235a33bff876f5e4",
+    "candidate_053_site_01_stereo_02__independent/cluster_metrics.csv": "f091896ccc89d085a0cc0fb0d317b1be5efe4014a5887f6fe6e64bbf203c5cea",
+    "candidate_053_site_01_stereo_02__independent/analysis.json": "19b784560dd67e15c6ad9f6d10a430ffcb2c9d8847b6fe4d2629fcc89a80d6c0",
+    "candidate_053_site_01_stereo_02__independent/seed_metrics.csv": "e7507c1dd41b7819edc796af64219d30851c9e6026f627729f5684c305b44ee7",
+    "candidate_053_site_01_stereo_02__independent/pose_metrics.csv": "b4ea54345486236ead79339a7d3636c92e3ccac6a276c695e95350fb7496f2fb",
+    "candidate_053_site_01_stereo_02__independent/poses/seed_211_top5.sdf": "9fe4c2d68bac712ed00dc9036e60dbed052676c86af78fcca64a88f7e69fb786",
+    "candidate_053_site_01_stereo_02__independent/poses/seed_101_top5.sdf": "a7bea8af0a36f7135e6691ba4d03dfba426ef70a2bea2a4f053493f5bc374cb3",
+    "candidate_053_site_01_stereo_02__independent/poses/seed_401_top5.sdf": "3b89ea630a2aa5561a6881c8713fdd66bbd7621398619380646f1fc886470f47",
+    "candidate_053_site_01_stereo_02__independent/poses/seed_503_top5.sdf": "c98853aa17675256e85f080a755d7d18b770e94a092f8ee2fc9caa4b5ec944cb",
+    "candidate_053_site_01_stereo_02__independent/poses/seed_307_top5.sdf": "e583a618d9eb6bd09ef07ac1d1d41541102b5a490dd1ea109a0cd32cb39e4ba9",
+    "candidate_006_site_01_stereo_01__original/cluster_metrics.csv": "42eebf7cdc6808783ba591f87932e66c6d02da40c17f2b2f8efada8f65c0b20a",
+    "candidate_006_site_01_stereo_01__original/analysis.json": "1031abd0537957df367fdc3418e0c8c40e1408d9f1872daebf617cd1b1aa2bc4",
+    "candidate_006_site_01_stereo_01__original/seed_metrics.csv": "c29b9ea473447bcb90d04cba5556ab257099ba0f5ab0597ad4d2721b65a571e3",
+    "candidate_006_site_01_stereo_01__original/pose_metrics.csv": "7746e1bdbc211917f5729834052540ee26c9c987d5cd2dd1681581e32212279b",
+    "candidate_006_site_01_stereo_01__original/poses/seed_211_top5.sdf": "f39e1c1c00ea6ea6bd4f0e0fdaa77384aff9b59c33b924101593499cf28eacd9",
+    "candidate_006_site_01_stereo_01__original/poses/seed_101_top5.sdf": "954c47c2559c314d2be4ca020dae86ff91c4d598d57ae74d8d7e79dcdf645240",
+    "candidate_006_site_01_stereo_01__original/poses/seed_401_top5.sdf": "8f252a146194617fcca500b880d9559bed5a332bc28b72cdc1240035120cb709",
+    "candidate_006_site_01_stereo_01__original/poses/seed_503_top5.sdf": "e5cf27ba61578908c4ed87c056d90eef542792c4460be019478d671b52547ad6",
+    "candidate_006_site_01_stereo_01__original/poses/seed_307_top5.sdf": "b58e5dc2a290af6037b33232f72290540f5fbe232c48222ddd73fdd9abc70071",
+    "candidate_012_site_01_stereo_01__independent/cluster_metrics.csv": "e1063894a55bbe1baf68777a100e35fffe480241dafff1fd946bab9ad394b903",
+    "candidate_012_site_01_stereo_01__independent/analysis.json": "ab1d075c900b9b4bb3ba97c0d36795dd42538b8bc67f02f25846b9eee51bbd31",
+    "candidate_012_site_01_stereo_01__independent/seed_metrics.csv": "1a288548622a196ae4166238c4265d3a152315fb536ce115b40d9cf4ea3220ce",
+    "candidate_012_site_01_stereo_01__independent/pose_metrics.csv": "521cdf9285acad3767d5dbd5b86b908c4f6e95c28ce70e5f1e4a556c590eefbc",
+    "candidate_012_site_01_stereo_01__independent/poses/seed_211_top5.sdf": "9190beb8be739449a10c866f0b6d7d4f755ab1435f75038d29c98a210fd379af",
+    "candidate_012_site_01_stereo_01__independent/poses/seed_101_top5.sdf": "2ca672870ad5f3e900e88f2c9a9423cb46677b48e2026cf03edd634b09936223",
+    "candidate_012_site_01_stereo_01__independent/poses/seed_401_top5.sdf": "93034ee9729645393b3c86a4b5890e715595192d883a91a5dcb98bfe63b5ba2a",
+    "candidate_012_site_01_stereo_01__independent/poses/seed_503_top5.sdf": "7e4717f5da84802d008d5b78c916dcc9b4955932e0e2749baac97f98f8364393",
+    "candidate_012_site_01_stereo_01__independent/poses/seed_307_top5.sdf": "9c0973cc8fcff30647cb6b82cc04bed1f19c59b8c1576ef2f5decc75fa1d8b86",
+    "inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "90624ac52da7ccf88bfbc3a05a0c5d42918f03cba4b0c19e4e47f1cac21d9d9c",
+    "inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_start.sdf": "0a9b2acf8e3a2b77c8eb048f79b14119218422155d861cf94e47d301c977691c",
+    "inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "6f823069dadd9e605bfe8f088f2c4f3701e648627f5d3a4d0e7a84a26b0fd6f0",
+    "inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_start.sdf": "00874477139bfcb523caa48e8ab4b4c05503fa2bf223186add5017183ba4b83d",
+    "inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "fcbf8e81e27e80b901ca3421a85f067d77643ce033dd949f0b79bb6d48b96201",
+    "inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_start.sdf": "c6c4c0e5596b0b36e4853087bf5078bfb274f5c9df4125b6ac33a7b6591cb009",
+    "inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "9005db18e692d3d5c88084f6a0b41402e2c4373ac646ce95604240eab73d049a",
+    "inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_start.sdf": "d0f4eb8d4aac7783e094f3b9969aa099451e1e656a5e933549b03fc9aadda762",
+    "inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "8aedf3502dfcb3e553f83e6c9400ae81497554a2eafc24c2770948ca78dbcc2c",
+    "inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_start.sdf": "a980c06b48007a53ae2b40b5d2c5851d4b234256fc124b17d4c023605448c605",
+    "inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "e9ba40b7be6509f855584ff65ae8aea98d22ec7846bb420a9e516e7d20d69561",
+    "inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_start.sdf": "d875944fc97cedec45b79d82e59933e3a19cf40138e7357441a1a48ddbaac726"
+  }
+}

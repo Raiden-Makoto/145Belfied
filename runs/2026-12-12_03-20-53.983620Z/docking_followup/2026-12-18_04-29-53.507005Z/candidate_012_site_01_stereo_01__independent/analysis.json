@@ -1,0 +1,85 @@
+{
+  "product_id": "candidate_012_site_01_stereo_01__independent",
+  "aliases": [
+    {
+      "candidate_index": 12,
+      "variant_id": "candidate_012_site_01_stereo_01"
+    }
+  ],
+  "status": "complete",
+  "ligand_heavy_atoms": 34,
+  "seeds_completed": 5,
+  "poses": 250,
+  "chemistry_geometry_valid_poses": 250,
+  "no_severe_overlap_poses": 250,
+  "best_score_kcal_mol": -12.32,
+  "best_no_severe_overlap_score_kcal_mol": -12.32,
+  "median_seed_best_score_kcal_mol": -12.31,
+  "best_score_cluster_seed_support_top5": 5,
+  "largest_cluster_seed_support_top5": 5,
+  "best_pose_severe_receptor_overlap_pairs": 0,
+  "seed_results": [
+    {
+      "seed": 101,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 1,
+      "best_score_kcal_mol": -12.31
+    },
+    {
+      "seed": 211,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 1,
+      "best_score_kcal_mol": -12.32
+    },
+    {
+      "seed": 307,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 1,
+      "best_score_kcal_mol": -12.31
+    },
+    {
+      "seed": 401,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 1,
+      "best_score_kcal_mol": -12.31
+    },
+    {
+      "seed": 503,
+      "status": "complete",
+      "error": "",
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "distinct_poses": 1,
+      "best_score_kcal_mol": -12.32
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": 1,
+      "representative_seed": 211,
+      "representative_pose_index": 13,
+      "best_score_kcal_mol": -12.32,
+      "seed_support_top5": 5,
+      "seed_support_top1": 5,
+      "top5_members": 5,
+      "no_severe_overlap_members": 5
+    }
+  ]
+}
