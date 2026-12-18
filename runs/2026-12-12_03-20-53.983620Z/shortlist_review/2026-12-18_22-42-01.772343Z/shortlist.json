@@ -1,0 +1,1278 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "selection_policy": "Qualitative pose-validation priority from recovery, observed contacts and intrinsic deformation; no composite affinity score",
+  "source_runs": {
+    "paired_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z",
+    "strain_run": "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z",
+    "sensitivity_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z",
+    "ensemble_run": "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z"
+  },
+  "new_docking_performed": false,
+  "new_refinement_performed": false,
+  "unique_products": 6,
+  "prioritized_unique_products": 2,
+  "shortlist": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "initial_inspection_role": "primary_followup",
+      "ensemble_assessment": "geometry_or_sampling_sensitive",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 5,
+          "top5": 5
+        },
+        "new_core_02": {
+          "top1": 0,
+          "top5": 0
+        }
+      },
+      "priority": 1,
+      "selected_panel": "core_02_refined",
+      "evidence_rows": [
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_refined",
+          "variant_id": "baseline",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 5,
+          "clean_family_and_Gln276_top1_seeds": 5,
+          "observed_N_O_hbond_winners": 5,
+          "penalty_kcal_mol": {
+            "minimum": 15.374540699734737,
+            "median": 15.4525654862653,
+            "maximum": 15.551753640046783
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 15.374540699734737,
+            "median": 15.4525654862653,
+            "maximum": 15.551753640046783
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.6129032258064516,
+            "median": 0.6129032258064516,
+            "maximum": 0.6129032258064516
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_refined",
+          "variant_id": "mm_30",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 5,
+          "clean_family_and_Gln276_top1_seeds": 5,
+          "observed_N_O_hbond_winners": 5,
+          "penalty_kcal_mol": {
+            "minimum": 15.233396101934964,
+            "median": 15.432953556460511,
+            "maximum": 15.752187438983071
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 15.233396101934964,
+            "median": 15.432953556460511,
+            "maximum": 15.752187438983071
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.6129032258064516,
+            "median": 0.6129032258064516,
+            "maximum": 0.6129032258064516
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_refined",
+          "variant_id": "mp0",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 4,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 4,
+          "clean_family_and_Gln276_top1_seeds": 4,
+          "observed_N_O_hbond_winners": 4,
+          "penalty_kcal_mol": {
+            "minimum": 15.397572500829646,
+            "median": 15.426404598575502,
+            "maximum": 32.460917986268846
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 15.397572500829646,
+            "median": 15.425884672272801,
+            "maximum": 15.51034336362526
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.6129032258064516,
+            "median": 0.6129032258064516,
+            "maximum": 0.9354838709677419
+          },
+          "rebuilt_contact_winners": 1,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_unrefined",
+          "variant_id": "baseline",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 5,
+          "clean_family_and_Gln276_top1_seeds": 5,
+          "observed_N_O_hbond_winners": 5,
+          "penalty_kcal_mol": {
+            "minimum": 17.831709108367733,
+            "median": 18.005743773381937,
+            "maximum": 18.57925054689199
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 17.831709108367733,
+            "median": 18.005743773381937,
+            "maximum": 18.57925054689199
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.5806451612903226,
+            "median": 0.5806451612903226,
+            "maximum": 0.5806451612903226
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_unrefined",
+          "variant_id": "mm_30",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 5,
+          "clean_family_and_Gln276_top1_seeds": 5,
+          "observed_N_O_hbond_winners": 5,
+          "penalty_kcal_mol": {
+            "minimum": 17.838303858653752,
+            "median": 17.95334979741076,
+            "maximum": 18.30915632323464
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 17.838303858653752,
+            "median": 17.95334979741076,
+            "maximum": 18.30915632323464
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.5806451612903226,
+            "median": 0.5806451612903226,
+            "maximum": 0.6129032258064516
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "panel": "core_02_unrefined",
+          "variant_id": "mp0",
+          "seeds": [
+            5003,
+            5101,
+            5209,
+            5303,
+            5413
+          ],
+          "runs_per_seed": 50,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": 5,
+          "clean_family_and_Gln276_top1_seeds": 5,
+          "observed_N_O_hbond_winners": 5,
+          "penalty_kcal_mol": {
+            "minimum": 17.85386563520288,
+            "median": 18.009959378539683,
+            "maximum": 18.540900551750447
+          },
+          "family_witness_penalty_kcal_mol": {
+            "minimum": 17.85386563520288,
+            "median": 18.009959378539683,
+            "maximum": 18.540900551750447
+          },
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.5806451612903226,
+            "median": 0.5806451612903226,
+            "maximum": 0.5806451612903226
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+        }
+      ],
+      "role": "primary_pose_validation",
+      "rationale": "Observed Gln276 family meets the 4/5 recovery criterion after refinement/re-preparation and retains a smaller strain advantage over its matched control.",
+      "limitations": [
+        "Geometry-conditional recovery; broader input panels remain sensitive.",
+        "Refined penalty rebounds from 9.9 to about 15.4\u201315.5 kcal/mol.",
+        "One mp0 winner contacts repaired Glu329 and displaces the Gln276 family to rank two."
+      ],
+      "selected_input_dir": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined",
+      "recovered_pose_files": [
+        "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/baseline__refined_top5.sdf",
+        "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mm_30__refined_top5.sdf",
+        "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mp0__refined_top5.sdf"
+      ]
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "initial_inspection_role": "primary_followup",
+      "ensemble_assessment": "geometry_or_sampling_sensitive",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 0,
+          "top5": 0
+        },
+        "new_core_02": {
+          "top1": 5,
+          "top5": 5
+        }
+      },
+      "priority": null,
+      "selected_panel": null,
+      "evidence_rows": [],
+      "role": "hold_geometry_sampling_review",
+      "rationale": "Completed balanced ensemble reports geometry/sampling sensitivity; this comparison adds no new targeted recovery, contact or strain evidence for this product.",
+      "limitations": [
+        "Hold for method review; no inference of inactivity."
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "initial_inspection_role": "primary_followup",
+      "ensemble_assessment": "geometry_or_sampling_sensitive",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 5,
+          "top5": 5
+        },
+        "new_core_02": {
+          "top1": 0,
+          "top5": 0
+        }
+      },
+      "priority": null,
+      "selected_panel": null,
+      "evidence_rows": [],
+      "role": "hold_geometry_sampling_review",
+      "rationale": "Completed balanced ensemble reports geometry/sampling sensitivity; this comparison adds no new targeted recovery, contact or strain evidence for this product.",
+      "limitations": [
+        "Hold for method review; no inference of inactivity."
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "initial_inspection_role": "primary_followup",
+      "ensemble_assessment": "geometry_or_sampling_sensitive",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 5,
+          "top5": 5
+        },
+        "new_core_02": {
+          "top1": 0,
+          "top5": 0
+        }
+      },
+      "priority": null,
+      "selected_panel": null,
+      "evidence_rows": [],
+      "role": "hold_geometry_sampling_review",
+      "rationale": "Completed balanced ensemble reports geometry/sampling sensitivity; this comparison adds no new targeted recovery, contact or strain evidence for this product.",
+      "limitations": [
+        "Hold for method review; no inference of inactivity."
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "initial_inspection_role": "comparison_followup",
+      "ensemble_assessment": "finite_panel_agreement",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 5,
+          "top5": 5
+        },
+        "new_core_02": {
+          "top1": 5,
+          "top5": 5
+        }
+      },
+      "priority": 2,
+      "selected_panel": "core_01",
+      "evidence_rows": [
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_01",
+          "variant_id": "baseline",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 25.207688922746428,
+            "median": 25.376772358318746,
+            "maximum": 25.567331081771115
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.7428571428571429,
+            "median": 0.7428571428571429,
+            "maximum": 0.7428571428571429
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_01",
+          "variant_id": "mm_30",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 25.166284180698767,
+            "median": 25.390542152125292,
+            "maximum": 25.643519520887594
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.7428571428571429,
+            "median": 0.7428571428571429,
+            "maximum": 0.7428571428571429
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_01",
+          "variant_id": "mp0",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 25.32051946923407,
+            "median": 25.389193480469515,
+            "maximum": 25.605579521742087
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.7428571428571429,
+            "median": 0.7428571428571429,
+            "maximum": 0.8
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_02",
+          "variant_id": "baseline",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 36.855817449007944,
+            "median": 40.13764762520377,
+            "maximum": 40.473050335807486
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.8857142857142857,
+            "median": 0.8857142857142857,
+            "maximum": 0.8857142857142857
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_02",
+          "variant_id": "mm_30",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 37.47853902945313,
+            "median": 39.55941275376314,
+            "maximum": 40.14914187592582
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.8857142857142857,
+            "median": 0.8857142857142857,
+            "maximum": 0.8857142857142857
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "panel": "core_02",
+          "variant_id": "mp0",
+          "seeds": [
+            1213,
+            1301,
+            1409,
+            1511,
+            1601
+          ],
+          "runs_per_seed": 20,
+          "top1_family_seeds": 5,
+          "top5_family_seeds": 5,
+          "Gln276_top1_seeds": null,
+          "clean_family_and_Gln276_top1_seeds": null,
+          "observed_N_O_hbond_winners": 0,
+          "penalty_kcal_mol": {
+            "minimum": 36.99304707349843,
+            "median": 38.118888936595184,
+            "maximum": 39.48791383233639
+          },
+          "family_witness_penalty_kcal_mol": null,
+          "heavy_atom_contact_fraction_4A": {
+            "minimum": 0.8857142857142857,
+            "median": 0.8857142857142857,
+            "maximum": 0.8857142857142857
+          },
+          "rebuilt_contact_winners": 0,
+          "modified_observed_contact_winners": 0,
+          "severe_overlap_winners": 0,
+          "winner_count": 5,
+          "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+        }
+      ],
+      "role": "packing_comparison",
+      "rationale": "Shared family agrees across both tested new geometry panels and all three receptor tips; core 01 has lower within-product deformation than core 02.",
+      "limitations": [
+        "No persistent detected N/O hydrogen bond; packing alone does not establish affinity.",
+        "Core 01 penalty is about 25.4 kcal/mol relative to its own sampled reference.",
+        "No matched restrained-refinement/re-preparation/redocking test yet; seeds and search budget differ from 6/39."
+      ],
+      "selected_input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01",
+      "recovered_pose_files": [
+        "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__baseline__core_01.sdf",
+        "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mm_30__core_01.sdf",
+        "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mp0__core_01.sdf"
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "initial_inspection_role": "comparison_followup",
+      "ensemble_assessment": "geometry_or_sampling_sensitive",
+      "shared_new_leader_panel_support": {
+        "new_core_01": {
+          "top1": 0,
+          "top5": 3
+        },
+        "new_core_02": {
+          "top1": 5,
+          "top5": 5
+        }
+      },
+      "priority": null,
+      "selected_panel": null,
+      "evidence_rows": [],
+      "role": "hold_receptor_and_strain_review",
+      "rationale": "Original pooled family is Glu329-tip sensitive; its stable alternative core 01 retains a material deformation burden.",
+      "limitations": [
+        "No equivalent refined/control confirmation."
+      ]
+    }
+  ],
+  "comparison_rows": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_refined",
+      "variant_id": "baseline",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 5,
+      "clean_family_and_Gln276_top1_seeds": 5,
+      "observed_N_O_hbond_winners": 5,
+      "penalty_kcal_mol": {
+        "minimum": 15.374540699734737,
+        "median": 15.4525654862653,
+        "maximum": 15.551753640046783
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 15.374540699734737,
+        "median": 15.4525654862653,
+        "maximum": 15.551753640046783
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.6129032258064516,
+        "median": 0.6129032258064516,
+        "maximum": 0.6129032258064516
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_refined",
+      "variant_id": "mm_30",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 5,
+      "clean_family_and_Gln276_top1_seeds": 5,
+      "observed_N_O_hbond_winners": 5,
+      "penalty_kcal_mol": {
+        "minimum": 15.233396101934964,
+        "median": 15.432953556460511,
+        "maximum": 15.752187438983071
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 15.233396101934964,
+        "median": 15.432953556460511,
+        "maximum": 15.752187438983071
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.6129032258064516,
+        "median": 0.6129032258064516,
+        "maximum": 0.6129032258064516
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_refined",
+      "variant_id": "mp0",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 4,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 4,
+      "clean_family_and_Gln276_top1_seeds": 4,
+      "observed_N_O_hbond_winners": 4,
+      "penalty_kcal_mol": {
+        "minimum": 15.397572500829646,
+        "median": 15.426404598575502,
+        "maximum": 32.460917986268846
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 15.397572500829646,
+        "median": 15.425884672272801,
+        "maximum": 15.51034336362526
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.6129032258064516,
+        "median": 0.6129032258064516,
+        "maximum": 0.9354838709677419
+      },
+      "rebuilt_contact_winners": 1,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_unrefined",
+      "variant_id": "baseline",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 5,
+      "clean_family_and_Gln276_top1_seeds": 5,
+      "observed_N_O_hbond_winners": 5,
+      "penalty_kcal_mol": {
+        "minimum": 17.831709108367733,
+        "median": 18.005743773381937,
+        "maximum": 18.57925054689199
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 17.831709108367733,
+        "median": 18.005743773381937,
+        "maximum": 18.57925054689199
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.5806451612903226,
+        "median": 0.5806451612903226,
+        "maximum": 0.5806451612903226
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_unrefined",
+      "variant_id": "mm_30",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 5,
+      "clean_family_and_Gln276_top1_seeds": 5,
+      "observed_N_O_hbond_winners": 5,
+      "penalty_kcal_mol": {
+        "minimum": 17.838303858653752,
+        "median": 17.95334979741076,
+        "maximum": 18.30915632323464
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 17.838303858653752,
+        "median": 17.95334979741076,
+        "maximum": 18.30915632323464
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.5806451612903226,
+        "median": 0.5806451612903226,
+        "maximum": 0.6129032258064516
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02_unrefined",
+      "variant_id": "mp0",
+      "seeds": [
+        5003,
+        5101,
+        5209,
+        5303,
+        5413
+      ],
+      "runs_per_seed": 50,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": 5,
+      "clean_family_and_Gln276_top1_seeds": 5,
+      "observed_N_O_hbond_winners": 5,
+      "penalty_kcal_mol": {
+        "minimum": 17.85386563520288,
+        "median": 18.009959378539683,
+        "maximum": 18.540900551750447
+      },
+      "family_witness_penalty_kcal_mol": {
+        "minimum": 17.85386563520288,
+        "median": 18.009959378539683,
+        "maximum": 18.540900551750447
+      },
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.5806451612903226,
+        "median": 0.5806451612903226,
+        "maximum": 0.5806451612903226
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_01",
+      "variant_id": "baseline",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 25.207688922746428,
+        "median": 25.376772358318746,
+        "maximum": 25.567331081771115
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.7428571428571429,
+        "median": 0.7428571428571429,
+        "maximum": 0.7428571428571429
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_01",
+      "variant_id": "mm_30",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 25.166284180698767,
+        "median": 25.390542152125292,
+        "maximum": 25.643519520887594
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.7428571428571429,
+        "median": 0.7428571428571429,
+        "maximum": 0.7428571428571429
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_01",
+      "variant_id": "mp0",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 25.32051946923407,
+        "median": 25.389193480469515,
+        "maximum": 25.605579521742087
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.7428571428571429,
+        "median": 0.7428571428571429,
+        "maximum": 0.8
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_02",
+      "variant_id": "baseline",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 36.855817449007944,
+        "median": 40.13764762520377,
+        "maximum": 40.473050335807486
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8857142857142857,
+        "median": 0.8857142857142857,
+        "maximum": 0.8857142857142857
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_02",
+      "variant_id": "mm_30",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 37.47853902945313,
+        "median": 39.55941275376314,
+        "maximum": 40.14914187592582
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8857142857142857,
+        "median": 0.8857142857142857,
+        "maximum": 0.8857142857142857
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_02",
+      "variant_id": "mp0",
+      "seeds": [
+        1213,
+        1301,
+        1409,
+        1511,
+        1601
+      ],
+      "runs_per_seed": 20,
+      "top1_family_seeds": 5,
+      "top5_family_seeds": 5,
+      "Gln276_top1_seeds": null,
+      "clean_family_and_Gln276_top1_seeds": null,
+      "observed_N_O_hbond_winners": 0,
+      "penalty_kcal_mol": {
+        "minimum": 36.99304707349843,
+        "median": 38.118888936595184,
+        "maximum": 39.48791383233639
+      },
+      "family_witness_penalty_kcal_mol": null,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8857142857142857,
+        "median": 0.8857142857142857,
+        "maximum": 0.8857142857142857
+      },
+      "rebuilt_contact_winners": 0,
+      "modified_observed_contact_winners": 0,
+      "severe_overlap_winners": 0,
+      "winner_count": 5,
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+    }
+  ],
+  "ranking_exceptions": [
+    {
+      "variant_id": "mp0",
+      "member_id": "refined",
+      "seed": 5101,
+      "winner": {
+        "variant_id": "mp0",
+        "member_id": "refined",
+        "seed": 5101,
+        "pose_index": 16,
+        "docking_score_kcal_mol": -11.03,
+        "target_rmsd_A": 15.36533276084165,
+        "original_control_rmsd_A": 15.5046496820058,
+        "no_severe_overlap_basic": true,
+        "profile": {
+          "seed": 5101,
+          "pose_index": 16,
+          "score_kcal_mol": -11.03,
+          "contacted_ligand_atom_fraction_4A": 0.9354838709677419,
+          "contact_residues_4A": [
+            "A241",
+            "A276",
+            "A277",
+            "A328",
+            "A329",
+            "A330",
+            "A332",
+            "A334",
+            "A335",
+            "A358",
+            "A360",
+            "A361",
+            "A371",
+            "A392",
+            "A395",
+            "A396",
+            "A573"
+          ],
+          "template_repaired_contact_atoms": [
+            "A329:CD",
+            "A329:OE2"
+          ],
+          "modified_observed_contact_atoms": [],
+          "template_repaired_contact_pairs": 5,
+          "observed_position_hbonds": 0,
+          "template_repaired_hbonds": 0,
+          "modified_observed_hbonds": 0,
+          "max_vdw_overlap_angstrom_including_Cys277": 0.799370067978054,
+          "severe_overlap_pairs_including_Cys277": 0,
+          "product_id": "candidate_006_site_01_stereo_01",
+          "member_id": "refined",
+          "role": "paired_refined",
+          "assignment_id": "preserved_source_orbit"
+        },
+        "Gln276_contact": false,
+        "strain_status": "complete",
+        "H_optimized_MMFF_energy_kcal_mol": {
+          "total": 67.44209138268491,
+          "Bond": 10.29350392106594,
+          "Angle": 26.92491312753951,
+          "StretchBend": 0.01591827853092828,
+          "Oop": -0.07559010876486356,
+          "Torsion": 17.100321165765052,
+          "VdW": 70.50403964789132,
+          "Ele": -57.321014649343034
+        },
+        "reference_penalty_kcal_mol": 32.460917986268846
+      },
+      "best_target_family_pose": {
+        "variant_id": "mp0",
+        "member_id": "refined",
+        "seed": 5101,
+        "pose_index": 11,
+        "docking_score_kcal_mol": -10.97,
+        "target_rmsd_A": 0.4008671631036529,
+        "original_control_rmsd_A": 0.14352008608518135,
+        "no_severe_overlap_basic": true,
+        "profile": {
+          "seed": 5101,
+          "pose_index": 11,
+          "score_kcal_mol": -10.97,
+          "contacted_ligand_atom_fraction_4A": 0.6129032258064516,
+          "contact_residues_4A": [
+            "A169",
+            "A241",
+            "A252",
+            "A276",
+            "A277",
+            "A278",
+            "A332",
+            "A333",
+            "A334"
+          ],
+          "template_repaired_contact_atoms": [],
+          "modified_observed_contact_atoms": [],
+          "template_repaired_contact_pairs": 0,
+          "observed_position_hbonds": 1,
+          "template_repaired_hbonds": 0,
+          "modified_observed_hbonds": 0,
+          "max_vdw_overlap_angstrom_including_Cys277": 0.7425026960658712,
+          "severe_overlap_pairs_including_Cys277": 0,
+          "product_id": "candidate_006_site_01_stereo_01",
+          "member_id": "refined",
+          "role": "paired_refined",
+          "assignment_id": "preserved_source_orbit"
+        },
+        "Gln276_contact": true,
+        "strain_status": "complete",
+        "H_optimized_MMFF_energy_kcal_mol": {
+          "total": 50.40705806868886,
+          "Bond": 10.11311968385777,
+          "Angle": 24.840167962212327,
+          "StretchBend": 0.23252568692477354,
+          "Oop": 0.0016709324991882896,
+          "Torsion": 10.530239510585835,
+          "VdW": 63.29934541785434,
+          "Ele": -58.610011125245364
+        },
+        "reference_penalty_kcal_mol": 15.425884672272801
+      }
+    }
+  ],
+  "matched_6_penalty_delta_kcal_mol": {
+    "minimum": -3.111393098521802,
+    "median": -2.6312030736471996,
+    "maximum": 14.450958607729163
+  },
+  "higher_burden_53_core02_action": "hold_for_refinement; retain as geometry control, not an additional compound",
+  "other_catalog_products": {
+    "source": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json",
+    "status": "not_reassessed_by_this_review",
+    "product_ids": [
+      "candidate_015_site_01_stereo_01",
+      "candidate_021_site_01_stereo_01",
+      "candidate_028_site_01_stereo_01",
+      "candidate_029_site_01_stereo_01",
+      "candidate_030_site_01_stereo_01",
+      "candidate_032_site_01_stereo_01",
+      "candidate_041_site_01_stereo_01",
+      "candidate_042_site_01_stereo_01",
+      "candidate_044_site_01_stereo_01",
+      "candidate_048_site_01_stereo_01",
+      "candidate_052_site_01_stereo_01",
+      "candidate_052_site_01_stereo_02",
+      "candidate_055_site_01_stereo_01"
+    ]
+  },
+  "next_step": "Run the same bounded, pocket-aware refinement feasibility test on candidate 53 stereo 01 core 01, without a hydrogen-bond target, checking deformation reduction, covalent geometry, pocket clashes and preservation of its recovered family before any matched redocking.",
+  "source_sha256": {
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json": "2f08f17a0288cbb722fcdc8e3fa6af18302c98f056a9d7058c096b42ee2dbfaa",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/seed_winners.csv": "029a967fd62bbb99716ec24451ea876b6fe1ba8169804a7559f8bc9c4cee9f7f",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/report.json": "720fe6c93e5fceb70727ec34cb4d94f02e1edd3cd84618021a7b2b78a0594427",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/audit.json": "c22aa6e972a751ecd9d17a5894f4c20e0ba2a81ee069285528c3e75e2fd941bd",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/analysis.json": "f391e6d3109c0d99de0071af7165223452c9df78adad889afe5c3c29d2f8875b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/experiment.json": "f8cda4de68e41487ef2ddff745cb39e17f1841d6644970def8718915493d2ded",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/view_summary.csv": "89dd1348c15b4952470dd9e34e4b74fc42bc724d0fea7dcf455b18c2c0fa55c7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/analysis.json": "45b3a08e4e49db6ae6df314d07fc120b9e4492c9aaac030766d583b48d7a883f",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_start.sdf": "99ce1256d6f98488a9428aab3c9d7d8db505c6472159ee088ca6684b89f6fe76",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt": "5f073742d4830bb57520ee881a9aeaf714100c32bfd043a4f53d22ef264aee6e",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/baseline__refined_top5.sdf": "0fdc25beb8b70669dc3ce8c3d9f4b2d66b48e7eec7daf792383b46721fa2d22b",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mm_30__refined_top5.sdf": "065e28ec8198c32fe99a63831afd342861dc044fc84c433a922a610fb4c7ecbe",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mp0__refined_top5.sdf": "2171706490f44274f4f529e0fbb98978cb6079cdccc4863616f4c210d9459ac7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "2127bc89673f367ef4310ff3b60e7cd4171799b6b8a6113f844f456bfd2fe434",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "8e4015a3b82fd40a99f8c234bd55083e091898d08cbc45d31d02990f44c1594b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__baseline__core_01.sdf": "a9fdfe0dead15cee52a921d4b9a7ad42ec11f89a90c865ce7f466d36cdfb83bc",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mm_30__core_01.sdf": "8e7015c9b371176f56f8e984199b4b16c45ab70dd55e97ce0355fd451b5dda18",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mp0__core_01.sdf": "f67452f758b4b379dcf88b6d255c2b16efde2ac62756bdf613d43c2460415831"
+  },
+  "input_sha256": {
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json": "2f08f17a0288cbb722fcdc8e3fa6af18302c98f056a9d7058c096b42ee2dbfaa",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/seed_winners.csv": "029a967fd62bbb99716ec24451ea876b6fe1ba8169804a7559f8bc9c4cee9f7f",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/report.json": "720fe6c93e5fceb70727ec34cb4d94f02e1edd3cd84618021a7b2b78a0594427",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/audit.json": "c22aa6e972a751ecd9d17a5894f4c20e0ba2a81ee069285528c3e75e2fd941bd",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/analysis.json": "f391e6d3109c0d99de0071af7165223452c9df78adad889afe5c3c29d2f8875b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/experiment.json": "f8cda4de68e41487ef2ddff745cb39e17f1841d6644970def8718915493d2ded",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/view_summary.csv": "89dd1348c15b4952470dd9e34e4b74fc42bc724d0fea7dcf455b18c2c0fa55c7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/analysis.json": "45b3a08e4e49db6ae6df314d07fc120b9e4492c9aaac030766d583b48d7a883f",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_start.sdf": "99ce1256d6f98488a9428aab3c9d7d8db505c6472159ee088ca6684b89f6fe76",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt": "5f073742d4830bb57520ee881a9aeaf714100c32bfd043a4f53d22ef264aee6e",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/baseline__refined_top5.sdf": "0fdc25beb8b70669dc3ce8c3d9f4b2d66b48e7eec7daf792383b46721fa2d22b",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mm_30__refined_top5.sdf": "065e28ec8198c32fe99a63831afd342861dc044fc84c433a922a610fb4c7ecbe",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mp0__refined_top5.sdf": "2171706490f44274f4f529e0fbb98978cb6079cdccc4863616f4c210d9459ac7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "2127bc89673f367ef4310ff3b60e7cd4171799b6b8a6113f844f456bfd2fe434",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "8e4015a3b82fd40a99f8c234bd55083e091898d08cbc45d31d02990f44c1594b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__baseline__core_01.sdf": "a9fdfe0dead15cee52a921d4b9a7ad42ec11f89a90c865ce7f466d36cdfb83bc",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mm_30__core_01.sdf": "8e7015c9b371176f56f8e984199b4b16c45ab70dd55e97ce0355fd451b5dda18",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mp0__core_01.sdf": "f67452f758b4b379dcf88b6d255c2b16efde2ac62756bdf613d43c2460415831",
+    "runs/shortlist_review.toml": "6d907cdf56781e6998bab02ac7011beac2ef650eb98428f361560b6b2b84569b",
+    "scripts/docking/review_shortlist.py": "3a2788992b88bab04ece890105c7323e414b2f7887d3e43c5fcfc2d8e904bd9d",
+    "scripts/docking/review_shortlist.r": "c82e23dabad5b5629c58e774b4bb89776bd1e5305890f76d54a0c3e3a325e33f"
+  }
+}

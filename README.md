@@ -1249,6 +1249,49 @@ regenerates analysis of the completed run.
 
 [Paired recovery findings, provenance, contacts, strain and figures](runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/report.md)
 
-Next, compare the recovered 6/39 family with candidate 53 stereo 01 using the
-completed recovery, observed-contact and strain evidence, then update the
-shortlist with an explicit priority and remaining limitations.
+The completed shortlist review below combines these recovery results with the
+53 stereo 01 packing-family evidence.
+
+
+## Current shortlist: recovery, contacts and strain
+
+The current [shortlist pointer](runs/active_shortlist.json) selects the completed
+[comparison and decision report](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/report.md).
+This review uses existing checked results; it performs no docking or refinement.
+
+| Priority | Product / retained family | Basis and remaining gap |
+|---|---|---|
+| 1: primary pose validation | 6/39 stereo 01, refined core 02 Gln276 alternative | First-ranked family/contact recovery 5/5, 5/5, 4/5; all top-five 5/5. Median post-docking penalty 15.4–15.5 kcal/mol versus about 18.0 for its matched control. Strain rebounds from the refined 9.9; one repaired-Glu329 competing winner remains. |
+| 2: packing comparison | 53 stereo 01, core 01 | Shared family retained across both new core panels and all receptor tips. No detected persistent N/O hydrogen bond; core 01 penalty about 25.4 kcal/mol versus 39.3 for core 02. Equivalent bounded refinement and refined/control redocking remain untested. |
+
+The priority concerns modeled pose validation, not potency. The MMFF penalties
+use separate product-specific sampled references and cannot establish a
+binding-energy difference. The source searches also have different seed sets
+and budgets (50 searches/seed/input for the 6/39 pair, 20 for the 53 receptor
+comparison). Candidate 39 is an alias, and 53 core 02 is a geometry control,
+not another compound. Absence of detected hydrogen bonds does not imply inactivity.
+
+All six original shortlist products remain represented in the new
+[shortlist JSON](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/shortlist.json).
+6/39 stereo 02 and both candidate-12 stereoisomers stay on geometry/sampling
+review; 53 stereo 02 stays on receptor/strain review. Other initial catalog
+products are explicitly not reassessed. Historical inspection and docking
+snapshots remain unchanged. Selected prepared inputs and per-receptor recovered
+pose files are linked in the machine-readable shortlist and covered by hashes.
+
+```sh
+Rscript scripts/docking/review_shortlist.r
+```
+
+This reads the sources in `runs/shortlist_review.toml`, creates a timestamped
+review and updates `runs/active_shortlist.json`. To reproduce the completed
+review in place, with an exact source-hash check:
+
+```sh
+Rscript scripts/docking/review_shortlist.r --output runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z
+```
+
+Next, run the same bounded, pocket-aware refinement feasibility test on
+53 stereo 01 core 01 without a hydrogen-bond target, checking whether its strain
+can fall while covalent geometry, pocket compatibility and the recovered family
+survive, before matched redocking.

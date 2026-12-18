@@ -1,0 +1,7 @@
+output_base = "runs/2026-12-12_03-20-53.983620Z/shortlist_review"
+active_pointer = "runs/active_shortlist.json"
+initial_shortlist = "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json"
+paired_run = "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z"
+strain_run = "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z"
+sensitivity_run = "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+ensemble_run = "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z"

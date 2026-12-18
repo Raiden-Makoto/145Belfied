@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "input_sha256": {
+    "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/inspection/2026-12-18_02-55-20.144985Z/shortlist.json": "2f08f17a0288cbb722fcdc8e3fa6af18302c98f056a9d7058c096b42ee2dbfaa",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/seed_winners.csv": "029a967fd62bbb99716ec24451ea876b6fe1ba8169804a7559f8bc9c4cee9f7f",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/report.json": "720fe6c93e5fceb70727ec34cb4d94f02e1edd3cd84618021a7b2b78a0594427",
+    "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/audit.json": "c22aa6e972a751ecd9d17a5894f4c20e0ba2a81ee069285528c3e75e2fd941bd",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/analysis.json": "f391e6d3109c0d99de0071af7165223452c9df78adad889afe5c3c29d2f8875b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/experiment.json": "f8cda4de68e41487ef2ddff745cb39e17f1841d6644970def8718915493d2ded",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/view_summary.csv": "89dd1348c15b4952470dd9e34e4b74fc42bc724d0fea7dcf455b18c2c0fa55c7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/analysis.json": "45b3a08e4e49db6ae6df314d07fc120b9e4492c9aaac030766d583b48d7a883f",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_start.sdf": "99ce1256d6f98488a9428aab3c9d7d8db505c6472159ee088ca6684b89f6fe76",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt": "5f073742d4830bb57520ee881a9aeaf714100c32bfd043a4f53d22ef264aee6e",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/baseline__refined_top5.sdf": "0fdc25beb8b70669dc3ce8c3d9f4b2d66b48e7eec7daf792383b46721fa2d22b",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mm_30__refined_top5.sdf": "065e28ec8198c32fe99a63831afd342861dc044fc84c433a922a610fb4c7ecbe",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/mp0__refined_top5.sdf": "2171706490f44274f4f529e0fbb98978cb6079cdccc4863616f4c210d9459ac7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "2127bc89673f367ef4310ff3b60e7cd4171799b6b8a6113f844f456bfd2fe434",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "8e4015a3b82fd40a99f8c234bd55083e091898d08cbc45d31d02990f44c1594b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__baseline__core_01.sdf": "a9fdfe0dead15cee52a921d4b9a7ad42ec11f89a90c865ce7f466d36cdfb83bc",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mm_30__core_01.sdf": "8e7015c9b371176f56f8e984199b4b16c45ab70dd55e97ce0355fd451b5dda18",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/poses/candidate_053_site_01_stereo_01__mp0__core_01.sdf": "f67452f758b4b379dcf88b6d255c2b16efde2ac62756bdf613d43c2460415831",
+    "runs/shortlist_review.toml": "6d907cdf56781e6998bab02ac7011beac2ef650eb98428f361560b6b2b84569b",
+    "scripts/docking/review_shortlist.py": "3a2788992b88bab04ece890105c7323e414b2f7887d3e43c5fcfc2d8e904bd9d",
+    "scripts/docking/review_shortlist.r": "c82e23dabad5b5629c58e774b4bb89776bd1e5305890f76d54a0c3e3a325e33f"
+  },
+  "new_docking_performed": false,
+  "new_refinement_performed": false,
+  "output_sha256": {
+    "shortlist.json": "729f01fb99d96e435897e4dc29b4a1b5ef65092145de78d88ac38a888afe46e2",
+    "comparison.csv": "2fc47d3044ac49108b9f9843f0775bd7a022b45e4e02747a48db3b2bc614beb6",
+    "decisions.csv": "d8af33d7619af1763f39e2ef0fa02e2183b208ab969190921536ca9dca12f99d",
+    "report.md": "b2f53204ccc8b9eca46c05e355f70133a95f8b7f644701c344e7a39952869587"
+  }
+}
