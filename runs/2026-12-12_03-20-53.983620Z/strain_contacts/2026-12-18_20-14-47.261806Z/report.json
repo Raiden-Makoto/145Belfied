@@ -1,0 +1,508 @@
+{
+  "audit_manifest_sha256": "c22aa6e972a751ecd9d17a5894f4c20e0ba2a81ee069285528c3e75e2fd941bd",
+  "report_script_sha256": "8bdd861d1f3dfad9716c122f30f6d45d4e2798621392afd014bb6009c51cc845",
+  "input_sha256": {
+    "scripts/docking/report_strain_contacts.py": "8bdd861d1f3dfad9716c122f30f6d45d4e2798621392afd014bb6009c51cc845",
+    "scripts/docking/inspect_candidate_poses.py": "c48db7ebd7873ce2ef1a9758fc86f084064ed645bcb128099b29669fe68f94dd",
+    "scripts/docking/report_ensemble_docking.py": "64ac5cd80bbde17d68c87b6132ab19bb21442481048ec43eeae8820494c148ac",
+    "scripts/docking/audit_strain_contacts.py": "b22c4954ac6593dc2f85d1091600a8e83b274247a50ae0b85b88439d01e7c025"
+  },
+  "status": "complete",
+  "families": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_01",
+      "role": "tip_sensitive_input_control",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 17.22799244804913,
+        "median": 19.677676012687748,
+        "maximum": 20.328163285525953
+      },
+      "prepared_input_reference_excess_kcal_mol": 1.3759668687298898,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 15.852025579319239,
+        "median": 18.301709143957858,
+        "maximum": 18.952196416796063
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 17.227992443422117,
+        "median": 17.61477089630177,
+        "maximum": 18.098068829688785
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 17.04677662877291,
+        "median": 17.601078648255218,
+        "maximum": 18.56079999969502
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 5,
+      "sampled_reference_id": "candidate_006_site_01_stereo_01__core_01__baseline__seed_1601__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 0.2767221668835589,
+        "Angle": 2.546185745376647,
+        "StretchBend": -0.1775631216552574,
+        "Oop": 0.34766885232372263,
+        "Torsion": 7.091842912876564,
+        "VdW": 7.881042680339455,
+        "Ele": 1.9328479781597494
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.03717111296399064,
+        "median": 0.355306130116676,
+        "maximum": 0.35729597337155583
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.2936127195093454,
+        "median": 0.9405285249413017,
+        "maximum": 1.900492528201982
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [],
+      "observed_position_persistent_atom_pairs": 2,
+      "shared_observed_contact_residues": [
+        "A277",
+        "A334"
+      ],
+      "rebuilt_atom_contact_poses": 5,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8064516129032258,
+        "median": 0.8387096774193549,
+        "maximum": 0.9354838709677419
+      },
+      "review_action": "receptor_sensitive_input_control"
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "panel": "core_02",
+      "role": "receptor_stable",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 18.26543709136039,
+        "median": 18.577405860887538,
+        "maximum": 19.300324834112814
+      },
+      "prepared_input_reference_excess_kcal_mol": 6.90603038974286,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 11.35940670161753,
+        "median": 11.671375471144678,
+        "maximum": 12.394294444369955
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 14.175546075036465,
+        "median": 15.107604730826822,
+        "maximum": 16.382919298600214
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 13.919118418787455,
+        "median": 14.27487682748012,
+        "maximum": 15.258915928371259
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 0,
+      "sampled_reference_id": "candidate_006_site_01_stereo_01__core_01__baseline__seed_1601__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 0.6062061623297463,
+        "Angle": 4.856930553573701,
+        "StretchBend": 0.18118736820593223,
+        "Oop": 0.31404033946849597,
+        "Torsion": 6.672482304078737,
+        "VdW": 5.20998785745568,
+        "Ele": 0.7113597201184447
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.26563090165495346,
+        "median": 0.26752670694769926,
+        "maximum": 0.2684725894952554
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.1544176631253913,
+        "median": 0.3511552974444371,
+        "maximum": 0.8575165760668909
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [
+        {
+          "signature": [
+            5,
+            "ligand_donor",
+            "A276",
+            "OE1"
+          ],
+          "support_by_variant": {
+            "baseline": 5,
+            "mm_30": 5,
+            "mp0": 5
+          }
+        }
+      ],
+      "observed_position_persistent_atom_pairs": 55,
+      "shared_observed_contact_residues": [
+        "A169",
+        "A241",
+        "A252",
+        "A276",
+        "A277",
+        "A278",
+        "A332",
+        "A333",
+        "A334"
+      ],
+      "rebuilt_atom_contact_poses": 0,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.5806451612903226,
+        "median": 0.5806451612903226,
+        "maximum": 0.5806451612903226
+      },
+      "review_action": "first_restrained_geometry_feasibility_priority"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_01",
+      "role": "receptor_stable",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 25.166284180698767,
+        "median": 25.389193480469515,
+        "maximum": 25.643519520887594
+      },
+      "prepared_input_reference_excess_kcal_mol": 1.952752352861964,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 23.213531827836803,
+        "median": 23.43644112760755,
+        "maximum": 23.69076716802563
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 17.96348408515557,
+        "median": 18.23681104426595,
+        "maximum": 25.230597005530868
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 17.706897744605357,
+        "median": 17.99394409352543,
+        "maximum": 18.23638813452726
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 1,
+      "sampled_reference_id": "candidate_053_site_01_stereo_01__core_02__baseline__seed_1511__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 0.004704481267364002,
+        "Angle": 2.0441752486109195,
+        "StretchBend": -0.1015988298226147,
+        "Oop": -0.017806243769709747,
+        "Torsion": 2.868632700223777,
+        "VdW": 15.501512693851083,
+        "Ele": 5.125631359837723
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.0038136766673109745,
+        "median": 0.09661449040088008,
+        "maximum": 0.09909261863825801
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.09585947724928692,
+        "median": 0.5562909393390177,
+        "maximum": 1.7857930514757054
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [],
+      "observed_position_persistent_atom_pairs": 98,
+      "shared_observed_contact_residues": [
+        "A241",
+        "A276",
+        "A277",
+        "A278",
+        "A316",
+        "A317",
+        "A330",
+        "A331",
+        "A332",
+        "A333",
+        "A334",
+        "A335",
+        "A360"
+      ],
+      "rebuilt_atom_contact_poses": 0,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.7428571428571429,
+        "median": 0.7428571428571429,
+        "maximum": 0.8
+      },
+      "review_action": "packing_comparison_or_hold_for_refinement"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "panel": "core_02",
+      "role": "receptor_stable",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 36.855817449007944,
+        "median": 39.30808292590238,
+        "maximum": 40.473050335807486
+      },
+      "prepared_input_reference_excess_kcal_mol": 7.072871050031679,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 29.782946398976264,
+        "median": 32.235211875870704,
+        "maximum": 33.400179285775806
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 28.987724538157025,
+        "median": 31.915377849644813,
+        "maximum": 40.13764762520377
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 28.728948204993813,
+        "median": 31.039525842022726,
+        "maximum": 37.75016889012136
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 5,
+      "sampled_reference_id": "candidate_053_site_01_stereo_01__core_02__baseline__seed_1511__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 1.0217664874884225,
+        "Angle": 11.72287412771766,
+        "StretchBend": 0.3178824583709271,
+        "Oop": -0.06055056582580952,
+        "Torsion": 4.572334658091059,
+        "VdW": 16.16705525972482,
+        "Ele": 5.3140297103602165
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.04184608564481598,
+        "median": 0.12363760628399498,
+        "maximum": 0.1818936373247152
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.05124223383832668,
+        "median": 0.4855755291175723,
+        "maximum": 1.6493122749854245
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [],
+      "observed_position_persistent_atom_pairs": 101,
+      "shared_observed_contact_residues": [
+        "A241",
+        "A276",
+        "A277",
+        "A278",
+        "A316",
+        "A330",
+        "A331",
+        "A332",
+        "A333",
+        "A334",
+        "A335"
+      ],
+      "rebuilt_atom_contact_poses": 0,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8857142857142857,
+        "median": 0.8857142857142857,
+        "maximum": 0.8857142857142857
+      },
+      "review_action": "packing_comparison_or_hold_for_refinement"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "panel": "core_01",
+      "role": "receptor_stable",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 27.69059532402487,
+        "median": 28.182878100570548,
+        "maximum": 28.52895874034573
+      },
+      "prepared_input_reference_excess_kcal_mol": 2.1049901193615312,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 25.585605204663338,
+        "median": 26.077887981209017,
+        "maximum": 26.423968620984198
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 24.36087943842456,
+        "median": 27.150873906152384,
+        "maximum": 27.615936188497884
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 24.371960523898267,
+        "median": 26.918544658506733,
+        "maximum": 28.33687791839067
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 6,
+      "sampled_reference_id": "candidate_053_site_01_stereo_02__core_02__mp0__seed_1409__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 0.8024079648559681,
+        "Angle": 6.613364466716053,
+        "StretchBend": -0.04391756114430401,
+        "Oop": -0.34995674428025214,
+        "Torsion": -2.4099481188483614,
+        "VdW": 18.174592354168396,
+        "Ele": 5.424714411073168
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.07154100561192031,
+        "median": 0.21743166341268788,
+        "maximum": 0.5000649946082868
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.10398693667965908,
+        "median": 0.48836796903493157,
+        "maximum": 1.0769111570347571
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [],
+      "observed_position_persistent_atom_pairs": 88,
+      "shared_observed_contact_residues": [
+        "A241",
+        "A276",
+        "A277",
+        "A278",
+        "A331",
+        "A332",
+        "A333",
+        "A334",
+        "A335",
+        "A360"
+      ],
+      "rebuilt_atom_contact_poses": 0,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.8,
+        "median": 0.8285714285714286,
+        "maximum": 0.8285714285714286
+      },
+      "review_action": "packing_comparison_or_hold_for_refinement"
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "panel": "core_02",
+      "role": "tip_sensitive_input_control",
+      "poses": 15,
+      "strain_valid_poses": 15,
+      "sampled_reference_penalty_kcal_mol": {
+        "minimum": 42.42993871845144,
+        "median": 43.45326788895565,
+        "maximum": 64.6283931417085
+      },
+      "prepared_input_reference_excess_kcal_mol": 6.19791711003414,
+      "docking_added_intrinsic_energy_kcal_mol": {
+        "minimum": 36.2320216084173,
+        "median": 37.25535077892151,
+        "maximum": 58.43047603167436
+      },
+      "two_anchor_relaxation_penalty_kcal_mol": {
+        "minimum": 36.9290812549488,
+        "median": 39.16330313808716,
+        "maximum": 60.18125620004477
+      },
+      "three_cap_fixed_relaxation_penalty_kcal_mol": {
+        "minimum": 5.829945679524954,
+        "median": 42.54437947083041,
+        "maximum": 60.17934340682237
+      },
+      "three_cap_lower_than_two_anchor_local_minima": 8,
+      "sampled_reference_id": "candidate_053_site_01_stereo_02__core_02__mp0__seed_1409__two_cap_atoms_fixed",
+      "penalty_term_medians_kcal_mol": {
+        "Bond": 0.6692590256445801,
+        "Angle": 13.233266396321781,
+        "StretchBend": -0.09962604461473867,
+        "Oop": -0.030998836372158903,
+        "Torsion": 3.267324071341342,
+        "VdW": 24.64750458420471,
+        "Ele": 1.7773751384959589
+      },
+      "core_fitted_relaxation_rmsd_A": {
+        "minimum": 0.1885675002156056,
+        "median": 0.37148816629674253,
+        "maximum": 0.48731768318375424
+      },
+      "SG_relaxation_movement_A": {
+        "minimum": 0.1415171734198781,
+        "median": 0.9716087799348989,
+        "maximum": 1.5122789200214848
+      },
+      "observed_position_persistent_hbonds_shared_across_receptors": [],
+      "observed_position_persistent_atom_pairs": 1,
+      "shared_observed_contact_residues": [
+        "A277"
+      ],
+      "rebuilt_atom_contact_poses": 4,
+      "modified_observed_atom_contact_poses": 0,
+      "severe_overlap_winner_poses": 0,
+      "heavy_atom_contact_fraction_4A": {
+        "minimum": 0.7714285714285715,
+        "median": 0.7714285714285715,
+        "maximum": 1.0
+      },
+      "review_action": "receptor_sensitive_input_control"
+    }
+  ],
+  "reference_minima": {
+    "candidate_006_site_01_stereo_01": {
+      "reference_id": "candidate_006_site_01_stereo_01__core_01__baseline__seed_1601__two_cap_atoms_fixed",
+      "product_id": "candidate_006_site_01_stereo_01",
+      "kind": "pose_relaxation_two_cap_atoms_fixed",
+      "energy_kcal_mol": {
+        "total": 34.98117339641606,
+        "Bond": 9.430921253781449,
+        "Angle": 21.65946929883267,
+        "StretchBend": 0.034425288396225086,
+        "Oop": -0.18927352214001233,
+        "Torsion": 4.002564828726034,
+        "VdW": 58.94938107090689,
+        "Ele": -58.90631482208723
+      }
+    },
+    "candidate_053_site_01_stereo_02": {
+      "reference_id": "candidate_053_site_01_stereo_02__core_02__mp0__seed_1409__two_cap_atoms_fixed",
+      "product_id": "candidate_053_site_01_stereo_02",
+      "kind": "pose_relaxation_two_cap_atoms_fixed",
+      "energy_kcal_mol": {
+        "total": 87.67957869963831,
+        "Bond": 12.083819885181267,
+        "Angle": 18.199325981481017,
+        "StretchBend": 0.843894264448689,
+        "Oop": 0.018534699752945787,
+        "Torsion": 2.2006499111182407,
+        "VdW": 73.02541530907692,
+        "Ele": -18.69206135142079
+      }
+    },
+    "candidate_053_site_01_stereo_01": {
+      "reference_id": "candidate_053_site_01_stereo_01__core_02__baseline__seed_1511__two_cap_atoms_fixed",
+      "product_id": "candidate_053_site_01_stereo_01",
+      "kind": "pose_relaxation_two_cap_atoms_fixed",
+      "energy_kcal_mol": {
+        "total": 88.05510735267008,
+        "Bond": 12.043192755994566,
+        "Angle": 19.39629242859676,
+        "StretchBend": 0.9579018174714956,
+        "Oop": 0.07370544627808326,
+        "Torsion": 1.3410255357322147,
+        "VdW": 72.37451308609337,
+        "Ele": -18.131523717496545
+      }
+    }
+  },
+  "new_docking_performed": false,
+  "output_sha256": {
+    "report.md": "aa2d531b1991768fb3f4b9e4be7d7e987bae1e1f9134075466b841fea4564c6c",
+    "family_summary.csv": "f51a3d820efaf605130cb25547b54d2b64d69d55878ca0605f065d8db559271d",
+    "receptor_summary.csv": "f981b7cd599767a77d9a825bafc5fc0ada28aab3182bac71685fe39e3c068ac2",
+    "all_reference_candidates.csv": "bacee870a42f8da16c16ceb251ba7a4c32b9c1eda933f35775495408dbe26e02",
+    "prepared_input_controls.csv": "7e13030aa6fa5722902b069a0bed870d2041ba214535799426af484d18e7397b",
+    "strain_contact_audit.pdf": "c2574e53252c48732571d65b455dab1b22ff7db2320aa3bb3975c11a30662456",
+    "strain_comparison.png": "55c69da1289d70c8754575a8956261fa841aa87527107a27f9aa1aeae5c02558",
+    "views/candidate_006_site_01_stereo_01__core_01.png": "8412afa828e926b2f6e451dfe8c7f2cf43fecfbf0f6a7ac207f05530f3c71217",
+    "views/candidate_006_site_01_stereo_01__core_02.png": "2530484f2153510d50cd73dfd004b55a0c46ca25cdfdc74883e9ac8e776d8886",
+    "views/candidate_053_site_01_stereo_01__core_01.png": "46250e518b3043921d36d11deae1d76f765a48d661755e965c40399578ee0cd7",
+    "views/candidate_053_site_01_stereo_01__core_02.png": "41822d61f78a0b6b17c1206873f868a93b79e34625015d26079a8da383a77e5e",
+    "views/candidate_053_site_01_stereo_02__core_01.png": "6926d5b5ccff87eb9fa56e3cccb5ee10be67aa199b164fe4b2dbbdf79d15ed7a",
+    "views/candidate_053_site_01_stereo_02__core_02.png": "0ead67e8d0d7e1e1961ff15831570ce471bfdd2b78c8691c305a5a55186e3d43"
+  }
+}

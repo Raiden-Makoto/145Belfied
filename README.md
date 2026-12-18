@@ -192,8 +192,9 @@ A subsequent 2,550-search Glu329 tip comparison retains native recovery 5/5
 under all three receptors. Both flagged original candidate families disappear
 from the tested alternate-tip searches, while matched alternative-input
 families remain reproducible. Candidate 53 stereo 01 retains its original
-family across all receptors. The next step is ligand-strain and observed-contact
-review of those receptor-stable alternatives.
+family across all receptors. The strain/contact audit below now prioritizes 6/39 stereo 01 core 02 for
+a restrained geometry-feasibility test; its observed Gln276 contact persists
+but its capped-adduct deformation penalty remains material.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -1076,6 +1077,66 @@ Rscript scripts/docking/report_glu329_sensitivity.r runs/2026-12-12_03-20-53.983
 
 [Native gates, paired family recovery, raw-pose score gaps and contact audit](runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/report.md)
 
-The next step is to assess ligand strain and persistent observed-atom contacts
-for the receptor-stable alternative-input families before selecting a small
-confirmation shortlist.
+The completed strain/contact audit below evaluates these receptor-stable
+alternative-input families before confirmation planning.
+
+
+## Strain and observed-atom contact audit
+
+```sh
+Rscript scripts/docking/audit_strain_contacts.r
+```
+
+`runs/strain_contacts.toml` selects the completed receptor comparison and a
+finite, same-amide-orbit reference protocol. This audit uses existing docking
+outputs: **60 winners from four receptor-stable panels plus 30 tip-sensitive
+input controls**. It runs no new docking and installs no packages. All 90 poses
+have converged hydrogen-only and two local MMFF94 relaxation branches, with
+true stereochemistry, amide assignment and fixed-atom checks. The independent/
+prepared reference panel contains 31 conformers, including 24 fresh-seed ETKDG
+references. Pose-relaxation branches also enter the sampled reference pool.
+
+The contact audit uses original docked polar hydrogens and atom-level provenance.
+All stable panels have zero contacts to rebuilt atoms or repositioned observed
+atoms, and no severe inspected overlaps. **6/39 stereo 01 core 02** retains the
+observed-position **N5→Gln276 OE1** geometric hydrogen-bond candidate in **5/5 seeds
+under every receptor**. None of the three stable 53 panels has a geometric N/O
+hydrogen-bond candidate under the audit criteria; their contacts are mainly packing.
+
+| Stable input panel | Median capped-adduct sampled-reference penalty (kcal/mol) |
+|---|---:|
+| 6/39 stereo 01 core 02 | 18.6 |
+| 53 stereo 01 core 01 | 25.4 |
+| 53 stereo 02 core 01 | 28.2 |
+| 53 stereo 01 core 02 | 39.3 |
+
+These are vacuum MMFF94 deformation diagnostics within each chemical product and
+amide orbit. They exclude protein stabilization, solvent and entropy and retain
+the artificial cysteine cap. They are not affinity estimates or a universal
+pass/fail test. Hydrogens are optimized with docked heavy atoms fixed; subsequent
+branches fix either CA/CB or CA/CB/SG. Fresh unconstrained evaluations exclude
+restraint energy. The three-cap branch finds a lower local basin in 25/90 cases,
+so differences between branches cannot isolate a cysteine-cap energy. Both
+branches are retained, and no global-minimum claim is made.
+
+For 6/39 core 02, approximately 6.9 kcal/mol of its median 18.6 kcal/mol burden
+is already present in the prepared input; docking adds about 11.7 kcal/mol in
+this model. The report separates prepared-input and docking-added energy, local
+release, residual basin excess and all seven MMFF term components. Energies are
+not added to docking scores or converted to populations. Contacts are not
+recomputed on the vacuum-relaxed structures.
+
+```sh
+Rscript scripts/docking/report_strain_contacts.r runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z
+```
+
+Ten focused checks pass, including two numerical replays from original pose
+coordinates, energy decomposition closure, chemical identity, fixed atoms,
+source-pose provenance and observed-contact persistence.
+
+[Strain/contact findings, reference pool, energy components and figures](runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/report.md)
+
+Next, run a restrained geometry-feasibility check on **6/39 stereo 01 core 02**
+to test whether deformation can fall while its observed Gln276 contact survives.
+Keep 53 stereo 01 core 01 as the bulkier packing comparison; hold the other 53
+panels for refinement rather than promoting their raw docking scores.

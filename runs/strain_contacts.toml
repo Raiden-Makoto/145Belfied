@@ -1,0 +1,7 @@
+source_run = "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z"
+output_base = "runs/2026-12-12_03-20-53.983620Z/strain_contacts"
+reference_seeds = [4103, 4111, 4127, 4133, 4153, 4157, 4177, 4201]
+max_iterations = 6000
+minimization_blocks = 2
+amide_window_degrees = 5.0
+amide_force_constant = 100.0
