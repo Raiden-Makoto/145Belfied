@@ -1,0 +1,847 @@
+{
+  "analysis_script_sha256": "b17ee6a88596c9c057fd3451a02b01a9cc43da68380af13a046494778b8db54f",
+  "input_sha256": {
+    "scripts/docking/report_glu329_sensitivity.py": "b17ee6a88596c9c057fd3451a02b01a9cc43da68380af13a046494778b8db54f",
+    "scripts/docking/report_ensemble_docking.py": "64ac5cd80bbde17d68c87b6132ab19bb21442481048ec43eeae8820494c148ac",
+    "scripts/docking/inspect_candidate_poses.py": "c48db7ebd7873ce2ef1a9758fc86f084064ed645bcb128099b29669fe68f94dd",
+    "scripts/docking/report_shortlist_followup.py": "22b7158ee1aa8a204d9536a7512139187c9accc0d7fbf4bc5a0f39e16c5b9a36"
+  },
+  "candidate_poses": 1800,
+  "valid_candidate_poses": 1800,
+  "no_severe_overlap_candidate_poses": 1800,
+  "results": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "role": "Glu329_contact_target",
+      "assessment": "tip_dependent_family_or_sampling",
+      "receptor_stable_input_panels": [
+        "core_02"
+      ],
+      "qualified_variants": [
+        "baseline",
+        "mm_30",
+        "mp0"
+      ],
+      "pooled_views": [
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "variant_id": "baseline",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 5,
+          "baseline_family_top5_seeds": 5,
+          "baseline_family_any_pose_seeds": 5,
+          "baseline_family_any_clean_pose_seeds": 5,
+          "source_family_top1_seeds": 5,
+          "source_family_top5_seeds": 5,
+          "best_score_kcal_mol": -12.36,
+          "leader_to_baseline_rmsd_A": 0.0,
+          "leader_to_source_rmsd_A": 0.03682783946528089
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "variant_id": "mm_30",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 0,
+          "baseline_family_top5_seeds": 0,
+          "baseline_family_any_pose_seeds": 0,
+          "baseline_family_any_clean_pose_seeds": 0,
+          "source_family_top1_seeds": 0,
+          "source_family_top5_seeds": 0,
+          "best_score_kcal_mol": -11.82,
+          "leader_to_baseline_rmsd_A": 17.91425943696727,
+          "leader_to_source_rmsd_A": 17.91416349992873
+        },
+        {
+          "product_id": "candidate_006_site_01_stereo_01",
+          "variant_id": "mp0",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 0,
+          "baseline_family_top5_seeds": 0,
+          "baseline_family_any_pose_seeds": 0,
+          "baseline_family_any_clean_pose_seeds": 0,
+          "source_family_top1_seeds": 0,
+          "source_family_top5_seeds": 0,
+          "best_score_kcal_mol": -11.82,
+          "leader_to_baseline_rmsd_A": 17.926555521357436,
+          "leader_to_source_rmsd_A": 17.92645296967359
+        }
+      ],
+      "contacts": {
+        "baseline": {
+          "tip_contact_top1_seeds": 5,
+          "rebuilt_contact_top1_seeds": 5,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": [
+            {
+              "signature": [
+                4,
+                "receptor_donor",
+                "A277",
+                "N",
+                "observed_position"
+              ],
+              "seeds": 5
+            }
+          ]
+        },
+        "mm_30": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": [
+            {
+              "signature": [
+                5,
+                "ligand_donor",
+                "A276",
+                "OE1",
+                "observed_position"
+              ],
+              "seeds": 5
+            },
+            {
+              "signature": [
+                8,
+                "receptor_donor",
+                "A276",
+                "NE2",
+                "observed_position"
+              ],
+              "seeds": 5
+            }
+          ]
+        },
+        "mp0": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": [
+            {
+              "signature": [
+                5,
+                "ligand_donor",
+                "A276",
+                "OE1",
+                "observed_position"
+              ],
+              "seeds": 5
+            },
+            {
+              "signature": [
+                8,
+                "receptor_donor",
+                "A276",
+                "NE2",
+                "observed_position"
+              ],
+              "seeds": 5
+            }
+          ]
+        }
+      },
+      "quality_ok": true
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "role": "Glu329_contact_target",
+      "assessment": "tip_dependent_family_or_sampling",
+      "receptor_stable_input_panels": [
+        "core_01"
+      ],
+      "qualified_variants": [
+        "baseline",
+        "mm_30",
+        "mp0"
+      ],
+      "pooled_views": [
+        {
+          "product_id": "candidate_053_site_01_stereo_02",
+          "variant_id": "baseline",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 4,
+          "baseline_family_top5_seeds": 4,
+          "baseline_family_any_pose_seeds": 4,
+          "baseline_family_any_clean_pose_seeds": 4,
+          "source_family_top1_seeds": 4,
+          "source_family_top5_seeds": 4,
+          "best_score_kcal_mol": -14.51,
+          "leader_to_baseline_rmsd_A": 0.0,
+          "leader_to_source_rmsd_A": 0.057056888765622704
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_02",
+          "variant_id": "mm_30",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 0,
+          "baseline_family_top5_seeds": 0,
+          "baseline_family_any_pose_seeds": 0,
+          "baseline_family_any_clean_pose_seeds": 0,
+          "source_family_top1_seeds": 0,
+          "source_family_top5_seeds": 0,
+          "best_score_kcal_mol": -14.16,
+          "leader_to_baseline_rmsd_A": 11.111511956197036,
+          "leader_to_source_rmsd_A": 11.101725632010734
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_02",
+          "variant_id": "mp0",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 0,
+          "baseline_family_top5_seeds": 0,
+          "baseline_family_any_pose_seeds": 0,
+          "baseline_family_any_clean_pose_seeds": 0,
+          "source_family_top1_seeds": 0,
+          "source_family_top5_seeds": 0,
+          "best_score_kcal_mol": -14.16,
+          "leader_to_baseline_rmsd_A": 11.119591539299778,
+          "leader_to_source_rmsd_A": 11.109773592123394
+        }
+      ],
+      "contacts": {
+        "baseline": {
+          "tip_contact_top1_seeds": 4,
+          "rebuilt_contact_top1_seeds": 4,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": [
+            {
+              "signature": [
+                25,
+                "receptor_donor",
+                "A241",
+                "NE1",
+                "observed_position"
+              ],
+              "seeds": 4
+            },
+            {
+              "signature": [
+                25,
+                "receptor_donor",
+                "A277",
+                "N",
+                "observed_position"
+              ],
+              "seeds": 4
+            }
+          ]
+        },
+        "mm_30": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": []
+        },
+        "mp0": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": []
+        }
+      },
+      "quality_ok": true
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "role": "pose_consistent_comparison",
+      "assessment": "family_retained_across_tested_tips",
+      "receptor_stable_input_panels": [
+        "core_01",
+        "core_02"
+      ],
+      "qualified_variants": [
+        "baseline",
+        "mm_30",
+        "mp0"
+      ],
+      "pooled_views": [
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "variant_id": "baseline",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 5,
+          "baseline_family_top5_seeds": 5,
+          "baseline_family_any_pose_seeds": 5,
+          "baseline_family_any_clean_pose_seeds": 5,
+          "source_family_top1_seeds": 5,
+          "source_family_top5_seeds": 5,
+          "best_score_kcal_mol": -14.17,
+          "leader_to_baseline_rmsd_A": 0.0,
+          "leader_to_source_rmsd_A": 0.016204891602490182
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "variant_id": "mm_30",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 5,
+          "baseline_family_top5_seeds": 5,
+          "baseline_family_any_pose_seeds": 5,
+          "baseline_family_any_clean_pose_seeds": 5,
+          "source_family_top1_seeds": 5,
+          "source_family_top5_seeds": 5,
+          "best_score_kcal_mol": -14.17,
+          "leader_to_baseline_rmsd_A": 0.06795407882448273,
+          "leader_to_source_rmsd_A": 0.08036034808095895
+        },
+        {
+          "product_id": "candidate_053_site_01_stereo_01",
+          "variant_id": "mp0",
+          "panel": "pooled",
+          "valid_poses": 200,
+          "baseline_family_top1_seeds": 5,
+          "baseline_family_top5_seeds": 5,
+          "baseline_family_any_pose_seeds": 5,
+          "baseline_family_any_clean_pose_seeds": 5,
+          "source_family_top1_seeds": 5,
+          "source_family_top5_seeds": 5,
+          "best_score_kcal_mol": -14.17,
+          "leader_to_baseline_rmsd_A": 0.03242748807560043,
+          "leader_to_source_rmsd_A": 0.0319629571850328
+        }
+      ],
+      "contacts": {
+        "baseline": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": []
+        },
+        "mm_30": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": []
+        },
+        "mp0": {
+          "tip_contact_top1_seeds": 0,
+          "rebuilt_contact_top1_seeds": 0,
+          "severe_overlap_top1_seeds": 0,
+          "persistent_hbonds": []
+        }
+      },
+      "quality_ok": true
+    }
+  ],
+  "native_variants": [
+    {
+      "variant_id": "baseline",
+      "preparation_dir": "tools/9BC2/redocking",
+      "native_status": "passed",
+      "audit": {
+        "changed_receptor_atoms": []
+      },
+      "native_results": [
+        {
+          "seed": 1213,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3449971770975582,
+          "best_top5_rmsd_angstrom": 1.3449971770975582,
+          "best_any_pose_rmsd_angstrom": 0.9964782726368174,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1301,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.347873984894474,
+          "best_top5_rmsd_angstrom": 1.347873984894474,
+          "best_any_pose_rmsd_angstrom": 0.9966004948392659,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1409,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3480553985164945,
+          "best_top5_rmsd_angstrom": 1.3480553985164945,
+          "best_any_pose_rmsd_angstrom": 1.0258491912687615,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1511,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.344327835913989,
+          "best_top5_rmsd_angstrom": 1.344327835913989,
+          "best_any_pose_rmsd_angstrom": 1.0533610640898348,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1601,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.3494310684363313,
+          "best_top5_rmsd_angstrom": 1.3494310684363313,
+          "best_any_pose_rmsd_angstrom": 1.047901179907264,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "variant_id": "mm_30",
+      "preparation_dir": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30",
+      "native_status": "passed",
+      "audit": {
+        "rotamer_library_name": "mm-30",
+        "library_chi_angles": [
+          -66.0,
+          -66.54,
+          -31.66
+        ],
+        "chi1_policy": "Observed N/CA/CB/CG retained; library chi1 used only to choose nearest family",
+        "max_protein_vdw_overlap_A": -0.8763797879853286,
+        "minimum_other_residue_distance_A": 4.007898887845024,
+        "changed_receptor_atoms": [
+          "CD",
+          "OE1",
+          "OE2"
+        ],
+        "changed_protein_H_atoms": [
+          "CD",
+          "OE1",
+          "OE2",
+          "HG2",
+          "HG3"
+        ]
+      },
+      "native_results": [
+        {
+          "seed": 1213,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3508643119667876,
+          "best_top5_rmsd_angstrom": 1.3508643119667876,
+          "best_any_pose_rmsd_angstrom": 1.0520008645305268,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1301,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3464101706567402,
+          "best_top5_rmsd_angstrom": 1.3464101706567402,
+          "best_any_pose_rmsd_angstrom": 1.0119972625350733,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1409,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3479273466743078,
+          "best_top5_rmsd_angstrom": 1.3479273466743078,
+          "best_any_pose_rmsd_angstrom": 1.0551529818694614,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1511,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3460275473944403,
+          "best_top5_rmsd_angstrom": 1.3460275473944403,
+          "best_any_pose_rmsd_angstrom": 1.0532111865135902,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1601,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3494111561850057,
+          "best_top5_rmsd_angstrom": 1.3494111561850057,
+          "best_any_pose_rmsd_angstrom": 1.0491214050639468,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "variant_id": "mp0",
+      "preparation_dir": "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0",
+      "native_status": "passed",
+      "audit": {
+        "rotamer_library_name": "mp0",
+        "library_chi_angles": [
+          -66.88,
+          82.55,
+          3.35
+        ],
+        "chi1_policy": "Observed N/CA/CB/CG retained; library chi1 used only to choose nearest family",
+        "max_protein_vdw_overlap_A": -0.11094143012863444,
+        "minimum_other_residue_distance_A": 3.3609414301286344,
+        "changed_receptor_atoms": [
+          "CD",
+          "OE1",
+          "OE2"
+        ],
+        "changed_protein_H_atoms": [
+          "CD",
+          "OE1",
+          "OE2",
+          "HG2",
+          "HG3"
+        ]
+      },
+      "native_results": [
+        {
+          "seed": 1213,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.3510866120356448,
+          "best_top5_rmsd_angstrom": 1.3510866120356448,
+          "best_any_pose_rmsd_angstrom": 1.0476417201026327,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1301,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3457731336799728,
+          "best_top5_rmsd_angstrom": 1.3457731336799728,
+          "best_any_pose_rmsd_angstrom": 1.0198382052310244,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1409,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.34200369182832,
+          "best_top5_rmsd_angstrom": 1.34200369182832,
+          "best_any_pose_rmsd_angstrom": 1.0525215288605825,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1511,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3518783450689467,
+          "best_top5_rmsd_angstrom": 1.3518783450689467,
+          "best_any_pose_rmsd_angstrom": 1.033813545605028,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 1601,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.3498715251592102,
+          "best_top5_rmsd_angstrom": 1.3498715251592102,
+          "best_any_pose_rmsd_angstrom": 1.0197881940134115,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "new_docking_performed_by_report": false,
+  "output_sha256": {
+    "report.md": "2988558ba883cf59aa478964f55b733172918acb50fce19d1e6a691d602d3a71",
+    "sensitivity_poses.pdf": "1c9958b472d9ee3268757ee3a4d98b2f8e1897269c41f9f954aa05729844032a",
+    "winning_poses.csv": "cd286195029d5270c324b5ee9517d2c9aae456446c00a774574cea715f098f1c",
+    "view_summary.csv": "89dd1348c15b4952470dd9e34e4b74fc42bc724d0fea7dcf455b18c2c0fa55c7",
+    "winning_pose_hbonds.csv": "f1fc41f7c7794662185c65c6dda466d78689e61186b5badb66615fa5ad864fce",
+    "raw_family_recovery.csv": "e32f2300f5f00bd36225ebfbbd32ebbfd1e5ff6602da16aa19611acc1b5c2388",
+    "pose_metrics.csv": "461bdd5aad90539d447969ec10f5753607b19693e46b91cb56dfc3f0fefa21d9",
+    "winning_pose_profiles.csv": "501c56ce8deae1f7d33735ab8db69ba530cd0b8e43cc9dae84524e84b5c16f16",
+    "views/candidate_006_site_01_stereo_01__baseline.png": "8d9279478d9d583f79b626ba14ef789e2cebb8394c3728c93118c1589ed5bd76",
+    "views/candidate_006_site_01_stereo_01__mm_30.png": "152a1c052a47149c82ce72106a9b6c817d178a48e33862d9827471640c232866",
+    "views/candidate_006_site_01_stereo_01__mp0.png": "069ed45931bed2bd308cc0fc3079a38a7b69d8d34c736768ad3900ad925b87a1",
+    "views/candidate_053_site_01_stereo_01__baseline.png": "3e611017a1b2195d6b18a4f53f7b989e29117a325f7676f3fbd939a0c93289cc",
+    "views/candidate_053_site_01_stereo_01__mm_30.png": "cffadc7ddea2df89dad717c400d1baf6a0c434610c2a80455712f4edf8835b0e",
+    "views/candidate_053_site_01_stereo_01__mp0.png": "acf4c6eb994e9facc4a0aadf2fe94fdf5a140488b2d6a4178430a4c4adddc189",
+    "views/candidate_053_site_01_stereo_02__baseline.png": "927770209dcbbe75c37381ad5d9adbf57a1fed519cb915eff0cd559a9e0308a8",
+    "views/candidate_053_site_01_stereo_02__mm_30.png": "f33dd9cf5001445f3158d49c321c3a6488fa868f9637d4576ce33421be0102d0",
+    "views/candidate_053_site_01_stereo_02__mp0.png": "90fc392039e659ace17d4345db7c0f22825309d5fad754db7da16ef20c5ef7ee",
+    "poses/candidate_006_site_01_stereo_01__baseline__core_01.sdf": "2b7ec26492ecbc01510a7c66e81b10c6a872d8f775e52bf0c3a91fd1e7c2af5d",
+    "poses/candidate_006_site_01_stereo_01__baseline__core_02.sdf": "87ec257ab22158f429920ddc64e1a558d139b9043049bd0931add0164b4a8b60",
+    "poses/candidate_006_site_01_stereo_01__baseline__pooled.sdf": "3603f75204edbbb388850d165ad9bb4d1d35ac3cbf4e75c47053cd2eefc10aff",
+    "poses/candidate_006_site_01_stereo_01__mm_30__core_01.sdf": "adf45cbf8d00c1a619632146ebfb410705842c7388996e9128002de6a1557f96",
+    "poses/candidate_006_site_01_stereo_01__mm_30__core_02.sdf": "39ab3cc433a31560013cd87b91f59ff2b84f69e0f7fd6911b030a6d5681bce8c",
+    "poses/candidate_006_site_01_stereo_01__mm_30__pooled.sdf": "e580b3f70d17bc3d285f32558d32e0d9a3ac5576eff8d5270d6be14b858c8d21",
+    "poses/candidate_006_site_01_stereo_01__mp0__core_01.sdf": "0d0836464dab999b2b9cf0b070dfb63f779b37cc3d51205547868efeaee97c58",
+    "poses/candidate_006_site_01_stereo_01__mp0__core_02.sdf": "504811c9df6ea7dfa85c9a887133ae1d3bcf290a99a5a7130effd4a3b7242a33",
+    "poses/candidate_006_site_01_stereo_01__mp0__pooled.sdf": "94109115d57911c2654b9c918b1ea6ee44454708aa38dd6edf28d5d03c739ef6",
+    "poses/candidate_053_site_01_stereo_01__baseline__core_01.sdf": "a9fdfe0dead15cee52a921d4b9a7ad42ec11f89a90c865ce7f466d36cdfb83bc",
+    "poses/candidate_053_site_01_stereo_01__baseline__core_02.sdf": "fb6bb9416e9bdbd4c6da9482394e6d739a92e6513fd8e3a0cc729314fe0935bd",
+    "poses/candidate_053_site_01_stereo_01__baseline__pooled.sdf": "2114fdefbe6eedbcf0f728fb8eebc2bd1c1d7052a2c67553779ee7255f2fc548",
+    "poses/candidate_053_site_01_stereo_01__mm_30__core_01.sdf": "8e7015c9b371176f56f8e984199b4b16c45ab70dd55e97ce0355fd451b5dda18",
+    "poses/candidate_053_site_01_stereo_01__mm_30__core_02.sdf": "5a667de98d782f0ddd67de2a5c2763a5f8c87648acf4ce3acc829762870b012f",
+    "poses/candidate_053_site_01_stereo_01__mm_30__pooled.sdf": "c4ade75a3a381122b32da1dc077a7f0b35c7831be26b8239ae9d381f84cc1ed5",
+    "poses/candidate_053_site_01_stereo_01__mp0__core_01.sdf": "f67452f758b4b379dcf88b6d255c2b16efde2ac62756bdf613d43c2460415831",
+    "poses/candidate_053_site_01_stereo_01__mp0__core_02.sdf": "16f74f37d42d610f476a7290859407c3ed78577b5381c3e41d0a9a8fbec80af6",
+    "poses/candidate_053_site_01_stereo_01__mp0__pooled.sdf": "d6a46515023486b0a8ee792627e35c7cf8418c899ac949f48713d9b71e0647b4",
+    "poses/candidate_053_site_01_stereo_02__baseline__core_01.sdf": "f4bd2e526165251bc0aabe621347c8be0b56adb4fcc6011ebb9884c0548cc41b",
+    "poses/candidate_053_site_01_stereo_02__baseline__core_02.sdf": "b2de5adab953817b3ebe7b2ad75c4cb7f7eef91ab7c2fa9638001c2729ad534d",
+    "poses/candidate_053_site_01_stereo_02__baseline__pooled.sdf": "6c5126afbe0c50896002b429d04a0163c4d555dac573ec3acb102447a3aec418",
+    "poses/candidate_053_site_01_stereo_02__mm_30__core_01.sdf": "df1e01fa1fe75c4bdf3a962d59bd331bc561951b557e3d9e035e8a8d8bcba7a3",
+    "poses/candidate_053_site_01_stereo_02__mm_30__core_02.sdf": "fdd1d7d3b69093bd1bdd11eabe9e0a0dce4447a32d41f1699f9d9b5479e4ee5c",
+    "poses/candidate_053_site_01_stereo_02__mm_30__pooled.sdf": "4c16b4e3b27f87c4da85fd5a53e789bab3139b9e447f15a8651ab79591237e1b",
+    "poses/candidate_053_site_01_stereo_02__mp0__core_01.sdf": "aa47d7231b677b8e5133da66434afa8564a3e1ce6df993a34cabfeb0188b87a6",
+    "poses/candidate_053_site_01_stereo_02__mp0__core_02.sdf": "a1fda631cba3b9ff5c87392525c7e8eca6f248615f595d537fa15feec00d0520",
+    "poses/candidate_053_site_01_stereo_02__mp0__pooled.sdf": "4039aeb2a6c46d00a05a523bc92b17889b9ea86f0a047dca0c046dc9ccfc5848",
+    "variants/mp0/9BC2_native_control/seed_metrics.csv": "b2d9e0ffd1f35f3359219443a5f549c039f0b8a5cf7c464d435257f6e845c8da",
+    "variants/mp0/9BC2_native_control/pose_metrics.csv": "1ab58a0dc0112df802161df8c860ec4795d7fdb140db54af06fe99040f1f7502",
+    "variants/mp0/9BC2_native_control/poses/seed_1213_top5.sdf": "26992bc65c87e85f5f4c6b2a0c379f855e3ec8dc8383d993d5a07e0ca3834341",
+    "variants/mp0/9BC2_native_control/poses/seed_1301_top5.sdf": "0a555b5cc22f6da01bec425093da659853e20e32c4663222a73909f72963f32e",
+    "variants/mp0/9BC2_native_control/poses/seed_1601_top5.sdf": "7d86a62725f8cb57674cf39eaa4ab79befa61d38af4665e991e1e889bd76b08f",
+    "variants/mp0/9BC2_native_control/poses/seed_1409_top5.sdf": "ccbe102a615877b086832cc0b2ee978f7b35f2618ff2488a86617f3da678b563",
+    "variants/mp0/9BC2_native_control/poses/seed_1511_top5.sdf": "604f7b6b75a00059867043aa52f1c86a4c1e379875a0e50275b75fc121567ee3",
+    "variants/baseline/9BC2_native_control/seed_metrics.csv": "d9c2b89d39fe205c2633fe48ed34703856ef969ccbc83de61a0ed391443576c9",
+    "variants/baseline/9BC2_native_control/pose_metrics.csv": "44e13bd05b22eedab63c979957038ff3b5755501e43cd2d88839eb87d3142568",
+    "variants/baseline/9BC2_native_control/poses/seed_1213_top5.sdf": "63553837e10ab41890518d960207f1c14c735d80a5ad9f530d594251d5c39b79",
+    "variants/baseline/9BC2_native_control/poses/seed_1301_top5.sdf": "9b2798f3a1502fbc10001414d7565c2deb215461a3e2bc85c414fa4018e2c3bc",
+    "variants/baseline/9BC2_native_control/poses/seed_1601_top5.sdf": "46ea8b1ce28db73beeda737acb4e5f5ee460d91187119dfd0b85ea05e45ea165",
+    "variants/baseline/9BC2_native_control/poses/seed_1409_top5.sdf": "a386c652375dfebcfa80ea564f014045e9970b00c56cefcaffc23031c70fa511",
+    "variants/baseline/9BC2_native_control/poses/seed_1511_top5.sdf": "9f24c4bf359e7fc8a8b587bd2ffd3841b26599b5a9552d8a7f2f6dd72ae9dc0e",
+    "variants/mm_30/9BC2_native_control/seed_metrics.csv": "0fc7dbd3bd4916393c0bd4a971ed54b90df8d615032c6420e3f2256124e9b5eb",
+    "variants/mm_30/9BC2_native_control/pose_metrics.csv": "2fe9b21755fb62c74b20a43589e68bf8c08f4831237039e76cdf55df0f8d5047",
+    "variants/mm_30/9BC2_native_control/poses/seed_1213_top5.sdf": "eb027e1afac748709111debbcc83252c52f1f3ee5f341ad39f9ce5aa009a3c5f",
+    "variants/mm_30/9BC2_native_control/poses/seed_1301_top5.sdf": "9a158d2d92f3ba17c7f13b4f4d9b3898470bc128479f44fcc016adbdc673ce92",
+    "variants/mm_30/9BC2_native_control/poses/seed_1601_top5.sdf": "a8cbbce144d993a943fdf80af5982a79978f26220c8c6fbc9c647433702a7fe2",
+    "variants/mm_30/9BC2_native_control/poses/seed_1409_top5.sdf": "e95a07ef645adbb28be9a88edfea461d53406bded104986141adda443d1912ca",
+    "variants/mm_30/9BC2_native_control/poses/seed_1511_top5.sdf": "734660247c1d2cd33afb173f573f11414effadeaa458dca97399bb75bd0d44a4"
+  },
+  "execution_input_sha256": {
+    "runs/glu329_sensitivity.toml": "c6575ecfd81a698452a80d355af637d8d86026d38cf22ab18e56f3007afc153a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/docking.json": "99124b5fa43e4bbb6e2b02774018d1c03e7072ae5883679ec362f61d47a6d481",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/analysis.json": "45b3a08e4e49db6ae6df314d07fc120b9e4492c9aaac030766d583b48d7a883f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/ensemble.json": "240d59b4ee4e85679b3f876b4ac7123d24073a91107bb95ace671b036696d4ac",
+    "scripts/docking/glu329_sensitivity.py": "cb8ead261175d45bc83d924085e1a74fb729500622c6b4e69cf64448150bcc70",
+    "scripts/docking/dock_candidates.py": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+    "scripts/docking/run_redocking.py": "9258977d84600ae767f224a990b303ee769565c71854f93f7b21170f68330387",
+    "scripts/docking/validate_ranking.py": "8984fd0d430b288d706c87e12391b215a3e7d793f4409c5d8ab913c9ba66b930",
+    "runs/redocking.toml": "7bf5393a6bc9f95adf50c75c17f136de518924dae645bd06ad2fb25363300b6a",
+    "runs/candidate_docking.toml": "1617ac577190ae6ee3d2609a93930e77871f98eec813faa647af6cbba9be8def",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "runs/ensemble_docking.toml": "5967a2c6fa02c687093b9f7ad8134c7507613cdd20b72c68a4aaefc7561dfb0d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/docking_plan.csv": "cb2ae17274046bc9d94d36aacdafb052950c5403e7e642916041a09f0d1d173d",
+    "scripts/docking/dock_ligand_ensemble.py": "b3c5ffd53c150c87a3d106bec80e7896ce38fbace188f7f1a4c1f4fd11206776",
+    "scripts/docking/report_ligand_ensemble.py": "734469ad329b77f2b490959b088db25e4cfdc306dcf8951ac10c010d4812ba3e",
+    "runs/ligand_ensemble.toml": "d02d1241ad4c256c7fc01c4a6809995ce6793b04559dd931386c34ab0bf0582a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/followup.json": "68a158e2283b80db84b40f3c9e01a1417eb8e0f44d179b8316c468b2c4081a06",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/comparison.json": "d2b5cbfea67aee563b0e8f3e831a48c0b9f2f0b60d565a7eac066e032121d635",
+    "tools/9BC2/redocking/protein_H.pdb": "ce90fa178a709043b3f81455d24a9d88fd64f0873bfb343fbd4187775046af43",
+    "scripts/docking/prepare_ligand_ensemble.py": "d3379610e78e4b3c8e1f26be3bbc3842d0e9796b0b515ae0d155b39f47fc3a5a",
+    "scripts/docking/report_shortlist_followup.py": "22b7158ee1aa8a204d9536a7512139187c9accc0d7fbf4bc5a0f39e16c5b9a36",
+    "scripts/docking/prepare_candidate_adducts.py": "0edbe9649943e5f926ca672493fc799bdc0659da9c01fcebd8d4fe73d4d29d2b",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "801f2df474c7bb85193dac2b07e58d6003da9681af027cdce99018b906ce7ea6",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "a675cc225e941fc208d8e990429a003b5c88a0d8d77f3f875f37c89817700294",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_01__core_02/adduct_start.sdf": "4a9ab79c6c679cd1ca898c55561c2fa2949f4c44245a917109158684d5e72ab9",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_01__core_02/adduct_flex.pdbqt": "6cbb424cb4642f1ede45a7a240aa0e589c94c7b0c3a22b0429a8bad65bfb57ee",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_02__core_01/adduct_start.sdf": "fb25dd69d7733fbee590ca1b78148f7111473cd053b9a636e2b9e83ce28368af",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_02__core_01/adduct_flex.pdbqt": "4b68b02bf109ef06e2ded642b5bb33e822668ecc8814901717020f6d85988dda",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_02__core_02/adduct_start.sdf": "6174812f475254453bd6416dbbb02d3d53f62ba327757a2a5d1f4a071e445f4c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_01__assignment_02__core_02/adduct_flex.pdbqt": "793feb75ecb6e3a123a5e46f66870e675281064907f8bc9bf8f5da6ded1db07e",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_start.sdf": "5576846c7b9c1d55ea5eead2c2d4dd9d849640b135e71822ff30a53a787cb43a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "e2520e72a7c42ee16677cfd78dae4965826169fc3e23bcfabccc4a85d4929275",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_start.sdf": "0a9b2acf8e3a2b77c8eb048f79b14119218422155d861cf94e47d301c977691c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "90624ac52da7ccf88bfbc3a05a0c5d42918f03cba4b0c19e4e47f1cac21d9d9c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_01__core_01/adduct_start.sdf": "39711529b1a034dcd292175ee7b52088fceb5d26e664aae02741e21015547017",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_01__core_01/adduct_flex.pdbqt": "9c9bab67116ec164f34e39bcc501b8ade86137bbb8686daf45fdc80bbe152e50",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_01__core_02/adduct_start.sdf": "6fa02019d0f2d2c00b4b660a6389215028791062281495b5dd7c206577831def",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_01__core_02/adduct_flex.pdbqt": "c89af182eb4111205726d38e05fed30e6fceefb8cfdc6393231da855558599e7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_02__core_01/adduct_start.sdf": "4df1854130d069c02d39b4464ac2f09f0d9a474aadfb5bf3a4fbc17688519079",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_02__core_01/adduct_flex.pdbqt": "478dfc58e995d08fe54f67f55f121b89c8c87c57e4cb2f06aa197ac4dc062fe9",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_02__core_02/adduct_start.sdf": "89dd6462dc3a0476918914c55bb066a49a4ab8e0c3fa476145763a06a64ac18b",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_006_site_01_stereo_02__assignment_02__core_02/adduct_flex.pdbqt": "4033bb3e5b944ab78160a173e0bf6c98554a8cbdb23216abba29651b72dbaa59",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_start.sdf": "f734890e6ad7e161942180efd4e0c64f1b8f21ee65e718500ee8ba001933400d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "a96ff5666c80d7298b9581df8603e24213f4c59038c5e8f8edc555079a5fab8f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_start.sdf": "d0f4eb8d4aac7783e094f3b9969aa099451e1e656a5e933549b03fc9aadda762",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_006_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "9005db18e692d3d5c88084f6a0b41402e2c4373ac646ce95604240eab73d049a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "24ebcf6892901f1a600a3861d15da23f8b8f44e0568dd66be941157debd3dbf6",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "90db6821fb36ad60a4390328f86b0b9d88ff2af855f45747a7e5a8c2a805dfe2",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_01__core_02/adduct_start.sdf": "e1a447464c5173f3cc3c9c87a2634c36136f8bac7848e64a6917fd0aa4a16041",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_01__core_02/adduct_flex.pdbqt": "c70811b7056a6b7e2ff1604eef7bad3003a361fafcb2f7def2ac6b22eb8292d7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_02__core_01/adduct_start.sdf": "74fc069daca362ec2337542702f686a0eac12a3e52af6ddbc226eb21f492bf81",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_02__core_01/adduct_flex.pdbqt": "9835d4271401b7a86a20f3a4560936b2778f81d52828161a901aebd388bb5d31",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_02__core_02/adduct_start.sdf": "ad5e043e1bbad6c7c0fc94b29658e88cf7def1efa62bd96d0e90d4ce8150c446",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_01__assignment_02__core_02/adduct_flex.pdbqt": "e6d232617ba6e00d17eda3fbd6169f80f3ccd142760f5a45acbcf8323f6ebff0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_start.sdf": "610d8b503f8fc93b9ae4fb91b49fc33f5701510523dacf1436eb201c2f47100c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "1e4a1056b8e00a729e73c69b1817c4f34731438ae7f1714a1d995cab0c973d0a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_start.sdf": "d875944fc97cedec45b79d82e59933e3a19cf40138e7357441a1a48ddbaac726",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "e9ba40b7be6509f855584ff65ae8aea98d22ec7846bb420a9e516e7d20d69561",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_01__core_01/adduct_start.sdf": "53997bba4398a88c3d4de001af615b662e9aea26c54991c08de4b178b6ad5391",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_01__core_01/adduct_flex.pdbqt": "8d42eaed7aee842a8d233472052415226775cf5385cf61ca768a00df955c68cc",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_01__core_02/adduct_start.sdf": "027934d0d76618b1ca6a9bfaef341cfe4b539bb34c1cb908b7caad624adc3b80",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_01__core_02/adduct_flex.pdbqt": "3c9bcf1d38cccb94f1b634cd96374b7c7ee297c0ab73f22c8f0664f5c775fde6",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_02__core_01/adduct_start.sdf": "961e4bbe2e0bbf1c065422d12f3695e846b83aee2a8b351f2a3e57d3cc874ee7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_02__core_01/adduct_flex.pdbqt": "dbf60f84b2b05d267e3d945daad9826b8090979c0f60330c20b84fa6154c6969",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_02__core_02/adduct_start.sdf": "9d642ebc756a7e786b96279fbf9e06262bba2fb187802d8489f2f80bf8d772de",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_012_site_01_stereo_02__assignment_02__core_02/adduct_flex.pdbqt": "0c1bcc170a2ae0a861d01bfe533afa54e6921a38bbceb09fb5186b53d8b0d3ab",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_start.sdf": "f9a6f42a5093b722fbffc4427f9c9bb480325567ff21b80691122cb2c05c390d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "ed991b5278e96bdd426f325a5d0448b6fe8dd3705a026088b6a970d75c7063c5",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_start.sdf": "00874477139bfcb523caa48e8ab4b4c05503fa2bf223186add5017183ba4b83d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_012_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "6f823069dadd9e605bfe8f088f2c4f3701e648627f5d3a4d0e7a84a26b0fd6f0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_start.sdf": "2127bc89673f367ef4310ff3b60e7cd4171799b6b8a6113f844f456bfd2fe434",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_01/adduct_flex.pdbqt": "8e4015a3b82fd40a99f8c234bd55083e091898d08cbc45d31d02990f44c1594b",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_02/adduct_start.sdf": "61cc3eb3481b9975bbbc906eba9ea371c468b4441ec08583dd03002c634bf16d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_01__core_02/adduct_flex.pdbqt": "95689db36ef925a681afcf4ccae982b8a82436550761707c4c0b3826a65c1100",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_02__core_01/adduct_start.sdf": "369eff605ade309c1d8477880856615c6c3283122baa0fea55cd43e31affb6db",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_02__core_01/adduct_flex.pdbqt": "b562f51fb628bd29d07606cd5ad7b44fc1aa2009dff3aa7b5987061534c5c91e",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_02__core_02/adduct_start.sdf": "9f0b8f9246f0e5c87cc9d96d8fcf6c7c897bad2d5c5143249d2cd93579715d55",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_02__core_02/adduct_flex.pdbqt": "071c52d76c87808aa811e7aa8f86f5776215157f34a7d3c5024df670b5db1e5a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_03__core_01/adduct_start.sdf": "69edc4132b53847d46c8ab651ffac6c5701d0590c813142c18c6aa906ed88a7d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_03__core_01/adduct_flex.pdbqt": "0664f39b59d9dca6449607ca204166a21273724ac6d50359ee76de65d1368e63",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_03__core_02/adduct_start.sdf": "cbc8b1e2123dbf2d2fd9c079cbdb1ec2efdb822ea625d2e03130c89640446df7",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_03__core_02/adduct_flex.pdbqt": "b9139a564bf9909584675701a3fac58c2a79f626a967dc376077657a7f9b2144",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_04__core_01/adduct_start.sdf": "c99613f28502814c581de84d1f98464222dc6a086cbf4ae97ab784c4632a4373",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_04__core_01/adduct_flex.pdbqt": "b840928ffb42aa61dfd4f5e7fdf508d34649667b942d624e4fab55262f92cf52",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_04__core_02/adduct_start.sdf": "f7f2cf2f917f3a6c663cf7b2a5204538b40a48113af0300e0096461a795a2843",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_01__assignment_04__core_02/adduct_flex.pdbqt": "bb2e24a0a374618e507cdec52965bde19278850112665e43d11ba51d32756fe5",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_start.sdf": "899eb74cfdf507d84fd8eed35cce5cc14fcb507b3d376434c27b998bd0b1b79a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "f8521ceca1e02e0d0d2db8134d613d3d3dd58989f24ac85fe84537e15a5b44c0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_start.sdf": "c6c4c0e5596b0b36e4853087bf5078bfb274f5c9df4125b6ac33a7b6591cb009",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_01/attempt_1/adduct_flex.pdbqt": "fcbf8e81e27e80b901ca3421a85f067d77643ce033dd949f0b79bb6d48b96201",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_01__core_01/adduct_start.sdf": "51a31a15893b3775fab9242d29af2c79749707368a5d697ba2d082028ab9014f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_01__core_01/adduct_flex.pdbqt": "f4589bbedaf5020ef181d96765fe56cda19e36e429aa7f961540eb6b63c9cbb1",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_01__core_02/adduct_start.sdf": "68308c6ef63fe3ea41fd1b3f9847b157b72dc04a86ee3696ab9395b143895fa9",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_01__core_02/adduct_flex.pdbqt": "8dae65f1f0ebec5a08fb74f79b9656b3d0e7b0f61e311b8836c8e0f7c5146f81",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_02__core_01/adduct_start.sdf": "d00129c3d5a287a97aab790877ecc9c9d95eddb428f7ed55ab9adf7002ef0792",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_02__core_01/adduct_flex.pdbqt": "41105c05445079545639d4cd60b7aa1f25b3f981851ea74d7d0aa866af28bf03",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_02__core_02/adduct_start.sdf": "b16d0bc1c53c6e646ce1ed589f586e1f91dea5f969f9b5246e2780ccbcba5216",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_02__core_02/adduct_flex.pdbqt": "d6bd1276b0bd7b077d7527d85065c4559a20709871573008e11e212407ff4c74",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_03__core_01/adduct_start.sdf": "0015336a9b8f72d4f5c039bbe53ed8a4da4739fd9df9dd681dce12f8db16184c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_03__core_01/adduct_flex.pdbqt": "c4af0ef2925e63dba0271e41f0e6c48c605707e038fc9a48e1f5e70ea13ca211",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_03__core_02/adduct_start.sdf": "18a9f01366b8c9afb54f4f20b2250a9db4a78cc34f1ec507e776e458b249035f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_03__core_02/adduct_flex.pdbqt": "6b2605f40ba1d1e731be3e5ece157f84fe232f59b6ce1535ad95fa865eb01576",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_04__core_01/adduct_start.sdf": "d0884158067ec760be2285e5d9f6bc27f8f40e2539df686e9655e7676446fe89",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_04__core_01/adduct_flex.pdbqt": "0ac3d58efe360d9e81848fc3a021a61dff3d51fd2aec71615216f2b227e1577a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_04__core_02/adduct_start.sdf": "17c85cb549617b9f4a5efc03965e202d9b766e9893fa58a02813ac706ebe031f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/members/candidate_053_site_01_stereo_02__assignment_04__core_02/adduct_flex.pdbqt": "4d837dc966241c86a5a1af9e4c9429978a48d1de17a728c83c8dedd2b0b8749b",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_start.sdf": "17f46aa22827577c738b642503f32f1f8d2c3f8bb8128b456058edc662430634",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "5e793c10bc30086974b3732b443fd1129488c4b03c19755de20e5ec0184afabd",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_start.sdf": "a980c06b48007a53ae2b40b5d2c5851d4b234256fc124b17d4c023605448c605",
+    "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/inputs/candidate_053_site_01_stereo_02/attempt_1/adduct_flex.pdbqt": "8aedf3502dfcb3e553f83e6c9400ae81497554a2eafc24c2770948ca78dbcc2c",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "tools/9BC2/redocking/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "tools/9BC2/redocking/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "tools/9BC2/redocking/grids/receptor_rigid.A.map": "7b0874ae9b32047db8560ea845ed3ac876760241d9039ed651682735aa4be332",
+    "tools/9BC2/redocking/grids/receptor_rigid.B.map": "4cc8c99bad74d53f412097b60f79a3ba6eb55e21c0d89048eb4cb344cc06b1f0",
+    "tools/9BC2/redocking/grids/receptor_rigid.Br.map": "d9b95e1018f1dbcb960ed8438f1ab0cffead18f5ab85fd520ff3fa2fe791212f",
+    "tools/9BC2/redocking/grids/receptor_rigid.C.map": "92f1c0d6d4bb987daff4229795005b4a81a6f8b34de6d60109676bd84c953233",
+    "tools/9BC2/redocking/grids/receptor_rigid.Cl.map": "b6d8bbf02929cdd79c2dd37f5648ca4ce0afc87d5386ff1c4fe227f9e806375d",
+    "tools/9BC2/redocking/grids/receptor_rigid.F.map": "3d0e4dbb9d73a6e4e4164c80d9164687f714067bee92b03729d0a38ecea79a6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.HD.map": "c4cabdba0951f160a4f6d11415bcdb4b1dabf560fa0825d9f89a8b4bce4407fc",
+    "tools/9BC2/redocking/grids/receptor_rigid.I.map": "953a9aaae835a0a2340aacfd338479964f42be2cf6873ff9e7623a0b8900e796",
+    "tools/9BC2/redocking/grids/receptor_rigid.N.map": "13cf1c850e342788a98562a6801dc042ab476b0928259c08906256ff6417c02e",
+    "tools/9BC2/redocking/grids/receptor_rigid.NA.map": "4be064ec2f487e9544db23c0a9c0d38105149ad0435588bc99d51fc4b737ca39",
+    "tools/9BC2/redocking/grids/receptor_rigid.OA.map": "8c754f9fad63ac363ec28d0d29b20dfbc1cdbb7146a610968ad89b9763542f19",
+    "tools/9BC2/redocking/grids/receptor_rigid.P.map": "8ae7a6fda1aff511401ada8a22c6c184618a73cbe035216daa41dc0db8a2b7dc",
+    "tools/9BC2/redocking/grids/receptor_rigid.S.map": "bf2d79b4d08384fca2e8ef1aca34058589326d4f0b56755a9ed48a0184da6743",
+    "tools/9BC2/redocking/grids/receptor_rigid.SA.map": "0e0f603bab0e026fe262bee34201a91bfec174318aeffc4383b8189cd966f21e",
+    "tools/9BC2/redocking/grids/receptor_rigid.Si.map": "68ec0049d1ba7e1bd89171c7e06aeeaf3a67aa4fbd7b837979078d450bcacfe3",
+    "tools/9BC2/redocking/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "tools/9BC2/redocking/grids/receptor_rigid.e.map": "ee1e978d860abcc9500f2a3c2a95ed3a77910d649c77ffbc939a5346de670b6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "tools/AutoDock-GPU/bin/autodock_gpu": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519",
+    "tools/9BC2/redocking/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "tools/9BC2/redocking/grids/autogrid.glg": "1477c954df6cba2bec26083f88c27e67d71b657fbe40a69c0e7ad0623ca1b3d0",
+    "tools/9BC2/redocking/grids/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "tools/9BC2/redocking/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/protein_H.pdb": "5102205eac3e0f1aa3acc0e7f84ebde399470ce01048fb72dac7d5d3d1d51a61",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/receptor_rigid.pdbqt": "143f07d4fae00f72568ce485557b845f454ca67596cb7b73bafd8b5ca3e25bcf",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/repair_atoms.csv": "32d0c0b72e1c595034d1bc7f11f4c0a5f6d63d929f6f4477530753eb54d9f176",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.B.map": "80cc75491c885ab3ce7772f476076483eb26972bd8f02b5a4798cc9d527d371b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.C.map": "09e44db704872a8bffa50803c1cae9faf734e413c8d42b11960ed18c85b7b6d1",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.A.map": "627bcacf20756f572eb88d5896dbaf23509c99258354929f780712f1d5f94bea",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.SA.map": "0133ad29cbd567c7fe6983090fe1b4a8ccc52c9cb73b4e3c1091f0021bd1ab92",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.d.map": "3d3e3be2235c2a137bb370703c53d05d112e085534dc489140f57a110a6e0ef7",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.S.map": "d1b22fd8c8df1a0c2c87a1f933d204e4e77e028f34db0870bba99a83b14fbe5d",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.e.map": "8692ac9046b564af7feaa7751633fb493ceeec6c37df97688b76f4c8c98ca256",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.P.map": "f20bb934f0b5c31059d3c078fad08cf3b6d65ca6101b9d59d59f65053c25679b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.F.map": "75bed19f1b109f0c57a83fdf5dc41ecc905132ff47f566b038cae1d69ccbd39c",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.Cl.map": "805ad453cd9ba629b78514be1e4252a419a43e852c3a7578031f6fe0ea308b3e",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/autogrid.glg": "fc385bc9df01420c74d2340a9655c00f98e78834002c47790cab6cf01d2a6c3a",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.Br.map": "639c6e1219dc3141e8e23514577157bb6e0884fb178049a607c33b14347b4130",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.pdbqt": "143f07d4fae00f72568ce485557b845f454ca67596cb7b73bafd8b5ca3e25bcf",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.OA.map": "8f8fe0cb11ea1a5ad0f2f0982d23aec57e2c492cee9ed2767759d8495de01180",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.NA.map": "ddf23c5c10d9cb93871f0fa8048fae7026e30225b4896fea4dba0723e22b919d",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.HD.map": "ad06f41cd3b02ee49956670868541fc9173330f7b298d65b308145d109b560fb",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.I.map": "87e3114d1c2678482e38f3fe765a20a9d23346785f4e14b57ab0d8f43d17ae1b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.Si.map": "1a08ca8bd439f6fb153c4aa78d6ca5f65368d4f012de0e92daf468c423de8c2c",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mm_30/grids/receptor_rigid.N.map": "f871b8501aba353425a618eba0b0c34d5ab22eac9c03b2dc8ffc8219340b58b8",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/protein_H.pdb": "fb9c64ba1ffdf136bd0acdc88bfea5c6249983d4c3ed04181567e4320c3e0275",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/receptor_rigid.pdbqt": "82171a1eb939d7b07e574f1b9806b28b0026af89131f9747f8e2ea39da3dea52",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/repair_atoms.csv": "9f4c3e172424cfb11890d598386f5bbcf59b6c2585416efc3f44e8a4532e2a89",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.B.map": "d832510e0fe3cb25b91455d294115ba93c626a8a5b71b2cdcd41a2642f03c0aa",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.C.map": "8775785ef38fa282356b03b28c80e4a19281d918b136a8bae14db19c9fd9a5ea",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.A.map": "56f255366dbf423bb7af13f0dc3ac446020c4d396b7cd9388dcfd23c6005c715",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.SA.map": "4e5342e079510c904c4761198840a6a7014914d8ef98e0b1e7ae8db1932db441",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.d.map": "f031187770428167b0b064e641895acbb8be0b27cb6eae885d3695b1be723314",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.S.map": "da3c1cc0e809f46ab0c470590a42357efe19a87845339cbde74bdc98cf3cbf5b",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.e.map": "72dc37c8b3142875a007e08d2deafd77229bc63db450ac11ce38ebfb5e0f44e8",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.P.map": "372a072aecf1e64e313abd4dfd2cf5807341656b1944cdd85fb60f9805b4b1f7",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.F.map": "a42ee64661092d2af448d56737deb33d3f61ba6feac9858a6becec406f479f37",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.Cl.map": "38ce3b15e54b9045fe781cf51bf20e28c568ef2753ea9cb48d6bfcb7322b31b8",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/autogrid.glg": "eea07c282e22011099f7d651f760dc31205cd10dcda39d78f24febb24942f295",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.Br.map": "eb89fcd53f5594840380a6721e7af202827e921f2735ca8af630ff3d57a5c34c",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.pdbqt": "82171a1eb939d7b07e574f1b9806b28b0026af89131f9747f8e2ea39da3dea52",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.OA.map": "93168203c3afb429405352b72db9b409a4e5c7135c420a228bbf049b1ff527a0",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.NA.map": "4e9671e2e6c81fe7a467dc482da5c21efcbc393640361d2c8f99d257c15f2798",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.HD.map": "44ecfe6b172249ae891862f4dc823e48e9b13a2545de23a28da5c52712fbea2c",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.I.map": "f33748f74fec4c6ed6d948eed91cfa0a698cf47ea7dbaf3b8aeabcae16c35db7",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.Si.map": "7d28cc486509a61c663025595b8422f8de4817ed2d8784dfadb22bfbe708c088",
+    "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/receptors/mp0/grids/receptor_rigid.N.map": "c4827b7eda834792812a95c8512ac9b6ee44ba22b4f402ea5d76dcf7756a8ef8"
+  }
+}

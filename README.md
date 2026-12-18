@@ -188,6 +188,12 @@ candidate/native comparison is complete: the fresh native control passes 5/5
 and all 3,000 candidate poses pass chemistry/geometry QC and the severe-overlap
 screen. Only candidate 53 stereo 01 retains the shared leading family across
 both new geometry panels; the other five remain geometry/sampling sensitive.
+A subsequent 2,550-search Glu329 tip comparison retains native recovery 5/5
+under all three receptors. Both flagged original candidate families disappear
+from the tested alternate-tip searches, while matched alternative-input
+families remain reproducible. Candidate 53 stereo 01 retains its original
+family across all receptors. The next step is ligand-strain and observed-contact
+review of those receptor-stable alternatives.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -1016,11 +1022,60 @@ remain geometry/sampling sensitive. Individual amide states can have recurring
 families even when their pooled score ranking changes.
 
 Candidate 6/39 stereo 01 and candidate 53 stereo 02 have pooled winners contacting
-rebuilt Glu329 atoms in 5/5 seeds. The next step is a Glu329 side-chain sensitivity
-comparison for those families, retaining families without rebuilt-atom contacts
-as comparisons and rechecking native recovery for every receptor variant.
+rebuilt Glu329 atoms in 5/5 seeds. The completed Glu329 sensitivity comparison below tests those families against
+two alternate distal tips, with fresh native controls and identical ligand inputs.
 Candidate 53 remains the bulkier comparison group; its score does not establish
 higher affinity. Raw engine logs are ignored by Git; checked poses, QC tables,
 figures and provenance manifests are retained.
 
 [Ensemble docking results and contact audit](runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/report.md)
+
+
+## Glu329 distal-tip sensitivity
+
+```sh
+Rscript scripts/docking/glu329_sensitivity.r
+```
+
+`runs/glu329_sensitivity.toml` defines the original receptor and two constrained
+Glu329 tip alternatives. Observed atoms through CG stay fixed; only rebuilt
+CD/OE1/OE2 coordinates change in each docking receptor. Charges and types remain
+identical. Protein-H HG2/HG3 rotate with the missing tip. The alternatives use
+CCTBX library chi2/chi3 targets from the family nearest the observed chi1, with
+protein-only clash screening. Neither native nor candidate poses select them.
+This tests missing-tip uncertainty without changing protonation or other residues.
+
+The completed **2,550-search** experiment includes **750 native searches** and
+**1,800 candidate searches**, all on the Apple M3 Pro GPU. Each receptor passes
+the original native top-five recovery gate **5/5**, including first-ranked
+recovery 5/5. Each of three products has a matched pair of unchanged input
+geometries within its previously winning amide assignment; every input receives
+20 searches for each of five fresh, paired seeds under every qualified receptor.
+All 1,800 candidate poses pass chemistry/geometry QC and the severe-overlap screen.
+
+The original families for **6/39 stereo 01** and **53 stereo 02** recover in
+5/5 and 4/5 first-ranked baseline seeds, respectively, but are absent from all
+clean raw outputs under both alternate tips (0/5 seeds each). The **53 stereo 01**
+comparison retains its original leading family in 5/5 first-ranked seeds under
+all receptors. These are sensitivity results for modeled pose families rather
+than compound activity measurements.
+
+Other input geometries retain different families in 5/5 seeds under all three
+receptors: **6/39 stereo 01 core 02**, **53 stereo 02 core 01**, and both tested
+cores of **53 stereo 01**. Each core-panel comparison uses its own baseline
+reference; entries need not denote the same family across cores. These alternatives
+remain conditional hypotheses for strain and contact review, with smaller per-input
+budgets than the earlier paired study. The full amide ensemble was not rerun.
+
+Resume interrupted docking with `--resume <run-directory>`. Reanalyze completed
+results without launching docking:
+
+```sh
+Rscript scripts/docking/report_glu329_sensitivity.r runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z
+```
+
+[Native gates, paired family recovery, raw-pose score gaps and contact audit](runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity/2026-12-18_16-53-07.740123Z/report.md)
+
+The next step is to assess ligand strain and persistent observed-atom contacts
+for the receptor-stable alternative-input families before selecting a small
+confirmation shortlist.

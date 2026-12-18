@@ -44,3 +44,7 @@ runs/*/docking_followup/*/inputs/*/*/raw/
 runs/*/docking_ensembles/*/members/*/raw/
 
 runs/*/docking_ensemble_runs/*/*/raw/
+
+runs/*/receptor_sensitivity/*/receptors/*/grids/
+runs/*/receptor_sensitivity/*/receptors/*/raw/
+runs/*/receptor_sensitivity/*/variants/*/*/raw/

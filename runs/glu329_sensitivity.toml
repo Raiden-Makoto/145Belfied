@@ -1,0 +1,10 @@
+source_run = "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z"
+output_base = "runs/2026-12-12_03-20-53.983620Z/receptor_sensitivity"
+search_config = "runs/redocking.toml"
+evaluation_config = "runs/candidate_docking.toml"
+seeds = [1213, 1301, 1409, 1511, 1601]
+candidate_runs_per_seed = 20
+native_runs_per_seed = 50
+per_job_timeout_seconds = 1200
+alternate_tip_rotamers = ["mm-30", "mp0"]
+products = ["candidate_006_site_01_stereo_01", "candidate_053_site_01_stereo_02", "candidate_053_site_01_stereo_01"]
