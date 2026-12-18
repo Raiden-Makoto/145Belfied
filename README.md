@@ -192,9 +192,10 @@ A subsequent 2,550-search Glu329 tip comparison retains native recovery 5/5
 under all three receptors. Both flagged original candidate families disappear
 from the tested alternate-tip searches, while matched alternative-input
 families remain reproducible. Candidate 53 stereo 01 retains its original
-family across all receptors. The strain/contact audit below now prioritizes 6/39 stereo 01 core 02 for
-a restrained geometry-feasibility test; its observed Gln276 contact persists
-but its capped-adduct deformation penalty remains material.
+family across all receptors. The subsequent restrained test lowers 6/39 stereo 01 core 02’s median
+capped-adduct penalty from 18.6 to 9.9 kcal/mol while retaining its geometric
+Gln276 contact in all 15 primary endpoints. This is bounded local feasibility;
+independent redocking of the checked refined/control pair is next.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -1136,7 +1137,67 @@ source-pose provenance and observed-contact persistence.
 
 [Strain/contact findings, reference pool, energy components and figures](runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z/report.md)
 
-Next, run a restrained geometry-feasibility check on **6/39 stereo 01 core 02**
-to test whether deformation can fall while its observed Gln276 contact survives.
+The completed restrained geometry-feasibility test below checks whether
+**6/39 stereo 01 core 02** can lower deformation while retaining the observed
+Gln276 contact.
 Keep 53 stereo 01 core 01 as the bulkier packing comparison; hold the other 53
 panels for refinement rather than promoting their raw docking scores.
+
+
+## Restrained local refinement of 6/39 core 02
+
+```sh
+Rscript scripts/docking/refine_core02.r
+```
+
+`runs/restrained_refinement.toml` fixes the primary movement window at 0.5 Å,
+with 0.25 and 1.0 Å sensitivity windows. Fifteen existing candidate poses
+(five paired seeds under three receptors) receive position-only, pocket/no-contact,
+contact-steered and contact-then-release tests. Fifteen already-recovered native
+poses receive two local-control arms at the primary window: **210 refinements**,
+all converged. No docking search or protein movement was performed.
+
+The **primary pocket/no-contact arm passes 5/5 seeds under every receptor**.
+The observed-position N5→Gln276 OE1 geometric contact survives without a direct
+contact restraint. Median capped-adduct MMFF sampled-reference penalty falls
+from **18.6 to 9.9 kcal/mol**; the median decrease is **8.6 kcal/mol**, with a
+4.5–9.1 kcal/mol range. Remaining penalties span 9.5–14.3 kcal/mol. Primary
+heavy-atom RMSD from the original is 0.370–0.441 Å without fitting; maximum
+individual movement is 0.546 Å, within the preset 0.55 Å evaluation allowance.
+All primary geometries preserve covalent/chiral/amide checks, have no severe
+pocket or intra-adduct overlap, and introduce no contacts to rebuilt or
+repositioned observed atoms. Native local geometry controls retain 5/5 under
+each receptor, with observed-pose RMSD 1.340–1.374 Å.
+
+The movement bounds are soft flat-bottom restraints. Nine position-only 0.5 Å
+endpoints exceed the evaluation allowance by up to about 0.002 Å and remain
+failures. One contact-steered 0.25 Å endpoint increases intrinsic energy and
+is not jointly feasible. At 1 Å, only 5/15 unsteered pocket endpoints retain the
+contact, compared with 15/15 steered endpoints and 11/15 after contact release.
+The positive result therefore concerns bounded local compatibility, not a
+preferred unrestricted minimum or binding affinity.
+
+Cys CA/CB/SG and the ligand beta carbon stay fixed; the adjacent covalent angle
+and amide conformation are constrained and independently checked. Fixed-pocket
+virtual points provide steric bumpers, without attractive protein forces,
+solvation or entropy. Fresh unconstrained MMFF evaluations exclude restraint
+objectives from the reported intrinsic energy. The native local controls begin
+near the observed pose and are position-restrained; they are not a new docking
+benchmark. Native amides retain their existing input angles, including initial
+nonplanarity, rather than being forced to candidate planar targets.
+
+```sh
+Rscript scripts/docking/report_core02_refinement.r runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z
+```
+
+[Refinement findings, all preset arms, controls and figures](runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/report.md)
+
+The paired exports contain the median eligible baseline primary endpoint
+(seed 1511), selected without a contact restraint, and its matched unrefined
+heavy geometry. Both preserve candidate-6/39 provenance and the fixed covalent
+frame. They still need Meeko preparation and independent graph/frame/contact
+checks; no docking score has been assigned to the refined geometry.
+
+Next, re-prepare and redock the refined representative alongside the matched
+unrefined geometry and native controls to test independent recovery of the
+lower-deformation Gln276 family.

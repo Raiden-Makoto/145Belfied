@@ -1,0 +1,352 @@
+{
+  "source_manifest_sha256": "408934e7f3068d7032a49079fe68e94cd55a75effc945e72ab407f7c02ca9647",
+  "report_script_sha256": "53d3e242be596a3a2dd8d90cf767f76184ceed3ebc2d89ab04158491ff61727d",
+  "input_sha256": {
+    "scripts/docking/report_core02_refinement.py": "53d3e242be596a3a2dd8d90cf767f76184ceed3ebc2d89ab04158491ff61727d",
+    "scripts/docking/refine_core02.py": "87eebb3c0e11c2b154f8237863b93573ef64e2eb5f8684792d3da78666085b8a",
+    "scripts/docking/inspect_candidate_poses.py": "c48db7ebd7873ce2ef1a9758fc86f084064ed645bcb128099b29669fe68f94dd"
+  },
+  "primary_passed": true,
+  "primary_stats": {
+    "before_penalty_kcal_mol": {
+      "minimum": 18.26543405311915,
+      "median": 18.577414559440292,
+      "maximum": 19.30031212177971
+    },
+    "after_penalty_kcal_mol": {
+      "minimum": 9.541260524607793,
+      "median": 9.871694537922295,
+      "maximum": 14.32918447515609
+    },
+    "energy_drop_kcal_mol": {
+      "minimum": 4.5094010369139,
+      "median": 8.64396550167892,
+      "maximum": 9.131844189303209
+    },
+    "movement_A": {
+      "minimum": 0.5178467139118114,
+      "median": 0.5393282605717531,
+      "maximum": 0.5460462366641117
+    },
+    "pose_rmsd_A": {
+      "minimum": 0.3697301629297675,
+      "median": 0.4302065231373639,
+      "maximum": 0.4406675546580206
+    },
+    "pocket_overlap_A": {
+      "minimum": 0.5024873536931005,
+      "median": 0.5031128531088775,
+      "maximum": 0.5057975649335207
+    },
+    "Gln_DA_A": {
+      "minimum": 2.6503226086746583,
+      "median": 3.339146217706386,
+      "maximum": 3.367460668538871
+    },
+    "Gln_HA_A": {
+      "minimum": 1.648443854685609,
+      "median": 2.3405522236655605,
+      "maximum": 2.3686973634483595
+    },
+    "Gln_angle_degrees": {
+      "minimum": 166.1872769009122,
+      "median": 167.12130276640195,
+      "maximum": 169.20250242459926
+    }
+  },
+  "primary_success_by_receptor": {
+    "baseline": 5,
+    "mm_30": 5,
+    "mp0": 5
+  },
+  "native_geometry_controls": [
+    {
+      "variant_id": "baseline",
+      "poses": 5,
+      "retained": 5,
+      "reference_rmsd_A": {
+        "minimum": 1.3497812242905693,
+        "median": 1.3514493387539037,
+        "maximum": 1.3740882083745725
+      }
+    },
+    {
+      "variant_id": "mm_30",
+      "poses": 5,
+      "retained": 5,
+      "reference_rmsd_A": {
+        "minimum": 1.3467352798996974,
+        "median": 1.3477152693867567,
+        "maximum": 1.3514201117182822
+      }
+    },
+    {
+      "variant_id": "mp0",
+      "poses": 5,
+      "retained": 5,
+      "reference_rmsd_A": {
+        "minimum": 1.3398872007550309,
+        "median": 1.3468396353721472,
+        "maximum": 1.3591187775651408
+      }
+    }
+  ],
+  "window_arm_summary": [
+    {
+      "window_A": 0.25,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 6.054895233737852,
+        "median": 7.587717595953684,
+        "maximum": 7.967314486230379
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 10.658595484858267,
+        "median": 11.029521436029789,
+        "maximum": 12.380320692879913
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.25,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 0.9101430841868989,
+        "median": 7.010323488557233,
+        "maximum": 7.482629950270592
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 11.19047476364041,
+        "median": 11.491646990285389,
+        "maximum": 17.72963413091575
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.25,
+      "arm": "pocket_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 14,
+      "energy_drop_kcal_mol": {
+        "minimum": -0.3818143548217634,
+        "median": 6.930058801457385,
+        "maximum": 7.330186264824107
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 11.312659855888732,
+        "median": 11.605580769440436,
+        "maximum": 19.220399866891754
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.25,
+      "arm": "contact_then_release",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 6.726002235397296,
+        "median": 7.155265623637668,
+        "maximum": 7.4815173843011
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 11.191587329609902,
+        "median": 11.460186217264685,
+        "maximum": 11.940231504205627
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.5,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 6,
+      "contact_retained": 15,
+      "joint_feasible": 6,
+      "energy_drop_kcal_mol": {
+        "minimum": 8.604552143957285,
+        "median": 9.174360393965799,
+        "maximum": 9.49692812865927
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 9.176176585251731,
+        "median": 9.426459185351142,
+        "maximum": 10.096944393924147
+      },
+      "geometry_failure_reasons": {
+        "movement_window_exceeded": 9
+      }
+    },
+    {
+      "window_A": 0.5,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 4.5094010369139,
+        "median": 8.64396550167892,
+        "maximum": 9.131844189303209
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 9.541260524607793,
+        "median": 9.871694537922295,
+        "maximum": 14.32918447515609
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.5,
+      "arm": "pocket_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 8.408147753178909,
+        "median": 8.716267407785566,
+        "maximum": 9.118782031667664
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 9.554322682243338,
+        "median": 9.86606395966718,
+        "maximum": 10.505462240465896
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.5,
+      "arm": "contact_then_release",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 8.408147753178909,
+        "median": 8.773713255435467,
+        "maximum": 9.118782031667664
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 9.554322682243338,
+        "median": 9.817726270210436,
+        "maximum": 10.365754084193007
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 1.0,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 1,
+      "joint_feasible": 1,
+      "energy_drop_kcal_mol": {
+        "minimum": 5.7011357578159405,
+        "median": 10.814242703920385,
+        "maximum": 11.443430010582894
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 7.553012347869483,
+        "median": 7.641070601318376,
+        "maximum": 12.676778456674917
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 1.0,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 5,
+      "joint_feasible": 5,
+      "energy_drop_kcal_mol": {
+        "minimum": 0.5828029695928052,
+        "median": 10.205819520943969,
+        "maximum": 10.706156212401417
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 8.146326625482843,
+        "median": 8.303450399873967,
+        "maximum": 17.92552870879058
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 1.0,
+      "arm": "pocket_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 0.583037519592942,
+        "median": 10.23716391343008,
+        "maximum": 10.413460217181019
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 8.29416413849843,
+        "median": 8.45646380641189,
+        "maximum": 17.794876694897916
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 1.0,
+      "arm": "contact_then_release",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "contact_retained": 11,
+      "joint_feasible": 11,
+      "energy_drop_kcal_mol": {
+        "minimum": 9.39710067821268,
+        "median": 10.242315082148487,
+        "maximum": 10.5989007938757
+      },
+      "residual_reference_penalty_kcal_mol": {
+        "minimum": 8.1528285330184,
+        "median": 8.331472372003155,
+        "maximum": 9.05893842528181
+      },
+      "geometry_failure_reasons": {}
+    }
+  ],
+  "representative_refinement_id": "candidate_006_site_01_stereo_01__core_02__baseline__seed_1511__window_0.5__pocket_no_contact",
+  "representative_selection": "Median intrinsic energy among eligible baseline primary endpoints; no contact restraint",
+  "new_docking_performed": false,
+  "output_sha256": {
+    "refined_representative.sdf": "b652d3b97842e30779f65d874eec11213bdb191204c842480b1a94d6a1df2bfb",
+    "unrefined_matched_control.sdf": "e0c891f621a1b02ef453fddb4d3bb447d321628078a938e68e4cd87ada21d21b",
+    "window_arm_summary.csv": "23bd358de69ba2cafc2335f4f89f5eb895f6bcd2adfce96d1b3c2dabf483b424",
+    "paired_receptor_summary.csv": "7ba9973da2ffc975f8c4774b911a03f38b0645eedc3793ab285096e98c9cb4e6",
+    "native_geometry_controls.csv": "5ba73c8ad65edc0a115a585501c488ceacf5d512994639b7a5ed4a6f8d1e75a1",
+    "restrained_refinement.pdf": "8f244afaff2b1d132fbc1d7d343f5fbc4288d2a73bd6133f4a7dc587b3588342",
+    "refinement_summary.png": "ec1b2f3e5c25425e3a20e631076e2fec474beb5e2fdd4d96c8b2d3880f65a8a6",
+    "report.md": "12db3fe59c21ae48970f67453e4d7ce742c89000ef5b2bc18d8fe1d755ff0ff3",
+    "representative_overlay.png": "f0208b56c602373f3af91ee5d1c779230380dadd36d9a130689db2203449f118"
+  }
+}
