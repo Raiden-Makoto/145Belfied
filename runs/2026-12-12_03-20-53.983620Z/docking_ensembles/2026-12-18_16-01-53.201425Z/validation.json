@@ -1,0 +1,232 @@
+{
+  "passed": true,
+  "source_ensemble_sha256": "240d59b4ee4e85679b3f876b4ac7123d24073a91107bb95ace671b036696d4ac",
+  "validator_sha256": "734469ad329b77f2b490959b088db25e4cfdc306dcf8951ac10c010d4812ba3e",
+  "checked_members": [
+    {
+      "member_id": "candidate_006_site_01_stereo_01__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_01__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_01__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_01__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_01__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_01__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_006_site_01_stereo_02__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_01__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_012_site_01_stereo_02__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_03__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_03__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_04__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__assignment_04__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_01__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_01__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_01__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_02__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_02__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_03__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_03__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_04__core_01",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__assignment_04__core_02",
+      "role": "new_ensemble_member",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__original__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    },
+    {
+      "member_id": "candidate_053_site_01_stereo_02__independent__reference_control",
+      "role": "historical_reference_control",
+      "anchor_error_angstrom": 0.0
+    }
+  ],
+  "checked_jobs": 225,
+  "ensemble_searches": 3000,
+  "native_searches": 250,
+  "docking_performed": false,
+  "report_sha256": "782d16fadb397beee93418623619514bc61fe28b1659a3045fd5867789bdb9d9"
+}

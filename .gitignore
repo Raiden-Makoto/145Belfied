@@ -41,3 +41,4 @@ runs/*/docking_readiness/adducts/*/*/docking_input/raw/
 runs/*/docking/*/*/raw/
 runs/*/docking_followup/*/*/raw/
 runs/*/docking_followup/*/inputs/*/*/raw/
+runs/*/docking_ensembles/*/members/*/raw/

@@ -1,0 +1,17 @@
+followup = "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/followup.json"
+comparison = "runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/comparison.json"
+output_base = "runs/2026-12-12_03-20-53.983620Z/docking_ensembles"
+embedding_seeds = [3101, 3109, 3121, 3137, 3151, 3163, 3181, 3191]
+embedding_max_iterations = 100
+minimization_iterations = 5000
+amide_window_degrees = 5.0
+amide_force_constant = 100.0
+core_rmsd_cutoff_angstrom = 0.15
+max_new_members_per_assignment = 2
+mmff_energy_window_within_assignment_kcal_mol = 10.0
+
+[planned_docking]
+# Plan only: no docking is launched by ensemble preparation.
+seeds = [607, 709, 809, 907, 1009]
+searches_per_product_per_seed = 100
+native_control_runs_per_seed = 50

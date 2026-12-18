@@ -182,7 +182,9 @@ The six-product shortlist follow-up has completed 3,000 additional searches.
 It exposes preparation, ranking, and sampling sensitivity; candidate 12's first
 adduct shows the closest agreement across preparations, with a cutoff-sensitive
 relationship to the pilot. The results do not support selecting compounds by
-raw docking score.
+raw docking score. A checked ensemble now contains 32 new conformations and
+12 historical controls across the six products. Its balanced 3,250-search
+candidate/native comparison is prepared but has not been executed.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -958,3 +960,24 @@ corrective step before further score-based prioritization. The study still
 does not establish candidate affinity, reaction kinetics, or drug efficacy.
 
 [Paired-preparation results, contact persistence, and pose overlays](runs/2026-12-12_03-20-53.983620Z/docking_followup/2026-12-18_04-29-53.507005Z/report.md)
+
+
+## Shortlist ligand ensemble
+
+```sh
+Rscript scripts/docking/prepare_ligand_ensemble.r
+```
+
+`runs/ligand_ensemble.toml` defines the finite amide/ring-core preparation panel
+and a planned sampling budget. The completed panel covers 16 symmetry-distinct
+amide assignments with 32 new inputs, retaining all 12 historical preparations
+as controls. Independent artifact validation checks all 44 inputs, their source
+hashes, stereochemistry, amide assignments, anchors and rigid-amide exports.
+Four focused tests verify symmetry reduction, core comparison and budget allocation.
+
+The next step is to execute the balanced 9BC2 comparison: 3,000 candidate
+searches plus a 250-search native control. Preparation has not launched docking.
+The panel truncates additional sampled core clusters and does not establish
+complete conformer coverage, binding affinity or causal isolation of one geometry variable.
+
+[Ensemble preparation, validation and docking plan](runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/report.md)
