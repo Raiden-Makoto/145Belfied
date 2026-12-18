@@ -45,19 +45,30 @@ def analysis_context(preparation_dir, settings):
     matches = native.GetSubstructMatches(native, uniquify=False, useChirality=True, maxMatches=10001)
     if not matches or len(matches) == 10001: raise ValueError("Ambiguous/truncated symmetry mapping")
     indices = {(row["chain"],int(row["resno"]),row["atom_name"]):int(row["rdkit_index"]) for row in mapping}
-    peptide_ids = [[indices[("X", r, "CH3" if r == 1 else "CA")], indices[("X", r, "C")],
-                    indices[("X", r+1, "N")], indices[("X", r+1, "CA")]] for r in range(1,6)]
     from rdkit.Chem.rdMolTransforms import GetDihedralDeg
-    return {"peptide_ids":peptide_ids,
-        "fixed_amides":not rotatable_amides(preparation_dir / "adduct_flex.pdbqt"),
-        "start_omega":[GetDihedralDeg(start.GetConformer(), *ids) for ids in peptide_ids],
-        "native":native, "reference":native.GetConformer().GetPositions(),
-        "ligand_indices":ligand_indices, "permutations":np.array(matches,dtype=int),
-        "anchors":[indices[("A",277,"CA")],indices[("A",277,"CB")]],
-        "sg":indices[("A",277,"SG")], "ce":indices[("X",3,"CE")],
-        "chiral_centers":[indices[("X",r,"CA")] for r in (2,3,4,5,6)],
-        "start_bond_length":float(np.linalg.norm(start.GetConformer().GetPositions()[indices[("A",277,"SG")]]-
-                                                   start.GetConformer().GetPositions()[indices[("X",3,"CE")]]))}
+    peptide_ids=[]
+    for carbon,oxygen,nitrogen in native.GetSubstructMatches(Chem.MolFromSmarts('[#6](=[#8])-[#7]')):
+        left=next((a.GetIdx() for a in native.GetAtomWithIdx(carbon).GetNeighbors() if a.GetIdx() not in (oxygen,nitrogen)),None)
+        right=next((a.GetIdx() for a in native.GetAtomWithIdx(nitrogen).GetNeighbors() if a.GetIdx()!=carbon),None)
+        if left is not None and right is not None:peptide_ids.append([left,carbon,nitrogen,right])
+    anchor_indices={row['atom_name']:int(row['rdkit_index']) for row in mapping if row['role']!='ligand'}
+    sulfur=anchor_indices['SG'];ligand_set=set(ligand_indices)
+    linked=[a.GetIdx() for a in native.GetAtomWithIdx(sulfur).GetNeighbors() if a.GetIdx() in ligand_set]
+    if len(linked)!=1:raise ValueError('Expected exactly one covalent sulfur-to-ligand bond')
+    stereocenters=Chem.FindMolChiralCenters(native,includeUnassigned=True)
+    if any(code=='?' for _,code in stereocenters):raise ValueError('Native product stereochemistry is unspecified')
+    manifest_path=preparation_dir/'preparation.json'
+    target=json.loads(manifest_path.read_text()).get('target',preparation_dir.name) if manifest_path.exists() else preparation_dir.name
+    return {'target':target,'peptide_ids':peptide_ids,
+        'fixed_amides':not rotatable_amides(preparation_dir/'adduct_flex.pdbqt'),
+        'start_omega':[GetDihedralDeg(start.GetConformer(),*ids) for ids in peptide_ids],
+        'native':native,'reference':native.GetConformer().GetPositions(),
+        'ligand_indices':ligand_indices,'permutations':np.array(matches,dtype=int),
+        'anchors':[anchor_indices['CA'],anchor_indices['CB']],
+        'sg':sulfur,'ce':linked[0],
+        'chiral_centers':[i for i,code in stereocenters],
+        'chiral_expected':{i:code for i,code in stereocenters},
+        'start_bond_length':float(np.linalg.norm(start.GetConformer().GetPositions()[sulfur]-start.GetConformer().GetPositions()[linked[0]]))}
 
 
 
@@ -107,7 +118,7 @@ def analyze_seed(seed, dlg_path, context, settings, pose_dir):
             raise ValueError("Docking changed the covalent thioether bond geometry")
         geometry = Chem.Mol(molecule)
         Chem.AssignStereochemistryFrom3D(geometry, confId=conformer.GetId(), replaceExistingTags=True)
-        if any(geometry.GetAtomWithIdx(match[index]).GetProp("_CIPCode") != "S"
+        if any(geometry.GetAtomWithIdx(match[index]).GetProp("_CIPCode") != context["chiral_expected"][index]
                for index in context["chiral_centers"]):
             raise ValueError("Docking changed native inhibitor stereochemistry")
         if context["fixed_amides"]:
@@ -130,7 +141,7 @@ def analyze_seed(seed, dlg_path, context, settings, pose_dir):
         conf = Chem.Conformer(pose.GetNumAtoms())
         for index,position in enumerate(coordinates[i]): conf.SetAtomPosition(index,position)
         pose.AddConformer(conf)
-        pose.SetProp("_Name",f"2Q3Z seed {seed} distinct rank {rank}")
+        pose.SetProp("_Name",f"{context['target']} seed {seed} distinct rank {rank}")
         for key,value in rows[i].items(): pose.SetProp(key,str(value))
         writer.write(pose)
     writer.close()
@@ -174,7 +185,7 @@ def evaluate(directory, state):
     state.update({"status":"complete" if not any(row["error"] for row in summaries) else "execution_or_analysis_error",
         "successful_seeds":success,"passed":success >= config["evaluation"]["minimum_successful_seeds"],
         "seed_results":summaries,"symmetry_mappings":len(context["permutations"]),
-        "metric":"Symmetry-corrected 46-inhibitor-heavy-atom RMSD in the fixed receptor frame; no pose superposition",
+        "metric":f"Symmetry-corrected {config['evaluation']['ligand_heavy_atoms']}-inhibitor-heavy-atom RMSD in the fixed receptor frame; no pose superposition",
         "ranking":"Ascending AutoDock-GPU reported estimated docking energy, greedy ligand-only 2-A distinct-pose clustering",
         "limitations":"Native tethered pose recovery only; not reaction kinetics, candidate potency, or a warhead-transfer validation"})
     save_json(directory/"benchmark.json",state)
@@ -202,6 +213,7 @@ def main():
     prep=ROOT/config["preparation_dir"]
     prepared=json.loads((prep/"preparation.json").read_text())
     if not prepared["ready"]: raise ValueError("Native preparation is not ready")
+    config["evaluation"]["ligand_heavy_atoms"]=prepared["adduct"]["ligand_heavy_atoms"]
     if rotatable_amides(prep/"adduct_flex.pdbqt"):
         raise ValueError("Prepared adduct contains rotatable amides; regenerate inputs with explicit amide rigidification")
     directory=ROOT/config["output_base"]/datetime.now(timezone.utc).strftime("%Y-%m-%d_%H-%M-%S.%fZ")

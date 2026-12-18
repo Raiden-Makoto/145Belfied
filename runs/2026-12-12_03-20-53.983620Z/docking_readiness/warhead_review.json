@@ -1,0 +1,25 @@
+{
+  "candidate_count": 54,
+  "motif_counts": {
+    "acrylamide_like": 38,
+    "michael_acceptor_carbonyl": 39,
+    "vinyl_sulfonyl": 1,
+    "diazoketone_DON_like": 0,
+    "epoxide": 0,
+    "nitrile": 1,
+    "free_thiol": 2
+  },
+  "source": "runs/2026-12-12_03-20-53.983620Z/screening_candidates.csv",
+  "source_sha256": "f129981491b6e0483877e913bf8b84e5f2d27270bc8ecfd80dfc8ef244eaea16",
+  "script_sha256": "7a0031776f13e09897783d034223c28ea9739a34a7c417b97ae77a858ec7fee0",
+  "patterns": {
+    "acrylamide_like": "[#6]=[#6]-[#6](=[#8])-[#7]",
+    "michael_acceptor_carbonyl": "[#6]=[#6]-[#6](=[#8])",
+    "vinyl_sulfonyl": "[#6]=[#6]-[#16](=[#8])(=[#8])",
+    "diazoketone_DON_like": "[#6](=[#8])-[#6]=[N+]=[N-]",
+    "epoxide": "[O;r3]1[C;r3][C;r3]1",
+    "nitrile": "[#6]#[#7]",
+    "free_thiol": "[#16;H1]"
+  },
+  "interpretation": "Motif membership does not establish reactivity, TG2 binding, or efficacy; labels overlap; no candidates are docked or excluded."
+}

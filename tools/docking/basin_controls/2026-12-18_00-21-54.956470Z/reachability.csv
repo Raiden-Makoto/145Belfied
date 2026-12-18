@@ -1,0 +1,11 @@
+entry,seed,source_pose_index,source_rmsd_angstrom,best_fit_rmsd_angstrom,fit_converged,function_evaluations,path
+2Q3Z,11,45,1.4455149926262914,0.5163817877642858,True,19,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_11_reference_fit.pdbqt
+2Q3Z,23,14,1.5943957636306223,0.5558762259772244,True,27,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_23_reference_fit.pdbqt
+2Q3Z,37,45,1.789852174760194,0.6915581115915856,True,40,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_37_reference_fit.pdbqt
+2Q3Z,53,44,1.7993214923480823,0.8829966481424059,True,29,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_53_reference_fit.pdbqt
+2Q3Z,71,10,1.6800007022448595,0.5479590153337489,True,26,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_71_reference_fit.pdbqt
+3S3J,11,25,2.7835009320124984,0.6012400564272591,True,25,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_11_reference_fit.pdbqt
+3S3J,23,21,2.1809358966484917,0.39802542695515214,True,38,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_23_reference_fit.pdbqt
+3S3J,37,34,2.7899557563253987,0.6011850795392175,True,25,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_37_reference_fit.pdbqt
+3S3J,53,44,2.661818901177958,0.6542438996555421,True,38,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_53_reference_fit.pdbqt
+3S3J,71,44,1.045159566540048,0.4542876257964962,True,16,tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_71_reference_fit.pdbqt

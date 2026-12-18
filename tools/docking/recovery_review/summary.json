@@ -1,0 +1,103 @@
+{
+  "active_reference": "9BC2",
+  "selection": "Class-matched native Michael-adduct recovery passes; no claim that class mismatch alone caused previous failures",
+  "candidate_motifs": {
+    "acrylamide_like": 38,
+    "michael_acceptor_carbonyl": 39,
+    "vinyl_sulfonyl": 1,
+    "diazoketone_DON_like": 0,
+    "epoxide": 0,
+    "nitrile": 1,
+    "free_thiol": 2
+  },
+  "native_benchmarks": [
+    {
+      "entry": "2Q3Z",
+      "class": "DON",
+      "top1": 1,
+      "top5": 4
+    },
+    {
+      "entry": "3S3J",
+      "class": "DON",
+      "top1": 0,
+      "top5": 1
+    },
+    {
+      "entry": "9BC2",
+      "class": "Michael",
+      "top1": 5,
+      "top5": 5
+    }
+  ],
+  "development_trials": [
+    {
+      "method": "Full MMFF + receptor maps",
+      "entry": "2Q3Z",
+      "top1_successes": 0,
+      "top5_successes": 0,
+      "source": "tools/docking/hybrid_search/2026-12-18_00-28-25.793373Z/hybrid.json"
+    },
+    {
+      "method": "Full MMFF + receptor maps",
+      "entry": "3S3J",
+      "top1_successes": 0,
+      "top5_successes": 0,
+      "source": "tools/docking/hybrid_search/2026-12-18_00-28-25.793373Z/hybrid.json"
+    },
+    {
+      "method": "Soft DON contact restraints",
+      "entry": "2Q3Z",
+      "top1_successes": 0,
+      "top5_successes": 0,
+      "source": "tools/docking/mechanistic_search/2026-12-18_00-34-44.563095Z/mechanistic.json"
+    },
+    {
+      "method": "Soft DON contact restraints",
+      "entry": "3S3J",
+      "top1_successes": 0,
+      "top5_successes": 0,
+      "source": "tools/docking/mechanistic_search/2026-12-18_00-34-44.563095Z/mechanistic.json"
+    },
+    {
+      "method": "Staged DON heads + GPU peptide sampling",
+      "entry": "2Q3Z",
+      "top1_successes": 5,
+      "top5_successes": 5,
+      "source": "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/anchored.json"
+    },
+    {
+      "method": "Staged DON heads + GPU peptide sampling",
+      "entry": "3S3J",
+      "top1_successes": 0,
+      "top5_successes": 1,
+      "source": "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/anchored.json"
+    }
+  ],
+  "native_basin_controls": [
+    {
+      "entry": "2Q3Z",
+      "reference_fit_rmsd": 0.5163817877642858,
+      "refined_rmsd": 0.8491541037609912,
+      "converged": true
+    },
+    {
+      "entry": "3S3J",
+      "reference_fit_rmsd": 0.39802542695515214,
+      "refined_rmsd": 0.8155976176800059,
+      "converged": true
+    }
+  ],
+  "scope": "Native pose recovery for one Michael-adduct peptide reference with a template-repaired receptor; no validated general candidate-affinity ranking",
+  "source_sha256": {
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "tools/2Q3Z/redocking/diagnostics/benchmarks/2026-12-17_20-31-29.332281Z/benchmark.json": "c30c3ab0da1064e575f862aae6da21d760283d49393de324327f6973381f50ae",
+    "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/validation.json": "d5e153ba9372eb3a974ceeb8e7f8c08419c4965625bf49d1d9ae4898e4046394",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/warhead_review.json": "976be058dc667bf420d37c92c3085ed881fea1f68f79d49554a7f82a4d66261b",
+    "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/basin.json": "42165bb22bd5015f546e4cd1540473466b332236ce4eacb49dfc0649188f09cc",
+    "tools/docking/hybrid_search/2026-12-18_00-28-25.793373Z/hybrid.json": "8285aa8781073b39ed166134f9e0ffca2f0524ce2cf5105dfb9531cde91c5677",
+    "tools/docking/mechanistic_search/2026-12-18_00-34-44.563095Z/mechanistic.json": "3da382aaf2e5161364e8a2a6f84b6d18bf2a7819fddb6da72dd88bffe5e09156",
+    "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/anchored.json": "a1a01b5e1faec2e20ebae383d24829b34539afb9019cbe4b98d97d171c257fe2"
+  },
+  "report_script_sha256": "357bc899bf1776f5ae06fa9e078c7c8c62670339d02c6c379d0051a90220c48b"
+}

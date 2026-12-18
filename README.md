@@ -30,7 +30,7 @@ chooses the chemical changes.
 | Component | Use | Source |
 | --- | --- | --- |
 | Reference compounds | Start with six of the 17 assay hits in one BindingDB study. Retain each compound's SMILES, measured inhibition constant, assay, and source. For expansion, query human TG2 by UniProt ID `P21980`. | [Study data](https://bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?entryid=50023280&tag=entry) · [BindingDB API](https://www.bindingdb.org/rwd/bind/BindingDBRESTfulAPI.jsp) |
-| Target structure | Use the experimentally determined human TG2–inhibitor complex, PDB `2Q3Z`, as the active reference. Retain `3S3P` for structural comparison. | [RCSB PDB 2Q3Z](https://www.rcsb.org/structure/2Q3Z) · [Comparison reference 3S3P](https://www.rcsb.org/structure/3S3P) |
+| Target structure | Use human TG2 Michael-adduct complex `9BC2` for the carbonyl-Michael candidate branch. Retain `2Q3Z`/`3S3J` as DON controls and `3S3P` for comparison. | [RCSB PDB 9BC2](https://www.rcsb.org/structure/9BC2) · [Primary study](https://doi.org/10.1073/pnas.2407066121) |
 | Generator | Use **REINVENT4 Mol2Mol**, with the pretrained PubChem checkpoint `pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior`. **The first version requires no training or fine-tuning.** | [REINVENT4](https://github.com/MolecularAI/REINVENT4) · [Weights](https://zenodo.org/records/20701824) · [Sampling docs](https://github.com/MolecularAI/REINVENT4/blob/main/contrib/reinvent-doc/tutorials/sampling.md) |
 
 ## How the parts fit together
@@ -172,6 +172,13 @@ folder overwrites that folder's `generated.csv`.
 
 ## Current status
 
+The class-matched **9BC2 Michael-adduct benchmark passes 5/5 seeds**, including
+first-ranked recovery at 1.34–1.35 Å. Shared preparation/redocking defaults now
+select 9BC2. Candidate motif review finds 39 carbonyl-Michael matches (38
+acrylamide-like) and no DON-like structures; all 54 candidates remain undocked.
+See [the recovery investigation](tools/docking/recovery_review/report.md) for
+results, rejected experiments, and model limitations.
+
 The DuckDB import and R seed selection are working. From the project root, run:
 
 ```sh
@@ -245,14 +252,17 @@ The run folder receives:
 - `screening_candidates.smi`: eligible canonical SMILES in the same order as the CSV.
 
 The first run retains 54 of 55 structures, excluding one seed match; 47 retained
-structures have review flags. Next, review these flags and prepare the TG2 `2Q3Z`
-structure and ligands for a validated, covalent-compatible docking workflow.
+structures have review flags. Warhead review now routes 39 carbonyl-Michael
+motif matches toward the class-matched 9BC2 reference; the remaining 15 need
+separate binding-mode/reactivity review. Motif matches do not establish activity.
+The original review flags remain in force.
 
-The active target is **2Q3Z**. Original coordinates are in `tools/2Q3Z/` as PDB
+The historical DON control is **2Q3Z**; the active carbonyl-Michael reference is
+now **9BC2**. Original 2Q3Z coordinates are in `tools/2Q3Z/` as PDB
 and mmCIF files; `source.txt` records URLs and SHA-256 checksums. Author chain A
 is TG2 and author chain X is its seven-residue inhibitor. The deposited covalent
 link joins Cys277 SG to atom CE of ONL residue X3. The native inhibitor in this
-structure is the reference for redocking validation.
+structure remains the reference for historical DON redocking controls.
 
 Inspect and extract working coordinate files using base R (no new packages):
 
@@ -321,7 +331,7 @@ The comparison found 606 identical paired C-alpha positions with global RMSD
 residues have complete standard heavy-atom sets in 2Q3Z, compared with 22 in 3S3P.
 2Q3Z also resolves all ten residues 267–276. Five observed residue identities
 differ between the structures; none are in the defined reference pocket.
-These results supported the switch to 2Q3Z as the active reference. They do not
+These results supported the earlier switch to 2Q3Z for the DON controls. They do not
 verify electron-density quality, assign protonation, or validate docking. The
 comparison script only compares structures; it does not transplant atoms or
 change original coordinates. Preparation uses the original 2Q3Z coordinate frame
@@ -331,14 +341,15 @@ and its own bound inhibitor (author chain X), rather than the aligned visualizat
 
 The selected starting method is **Meeko preparation + AutoDock-GPU tethered
 covalent docking**, following the [Meeko tethered-docking workflow](https://meeko.readthedocs.io/en/develop/tutorial3.html).
-Installation and local compatibility checks are complete. The initial native TG2
-redocking benchmark failed (1/5). Diagnosing and explicitly rigidifying two
-proline amides produced a corrective control that passes the unchanged criterion
-(4/5); both runs are retained below.
+Installation and compatibility checks are complete. The current 9BC2
+Michael-adduct benchmark passes 5/5 seeds with the original engine score; every
+first-ranked pose is within 1.35 Å of native. Earlier DON controls and rejected
+method-development trials remain recorded below and in the recovery report.
 
-- Use the original 2Q3Z coordinate frame: TG2 author chain A and its native
-  inhibitor author chain X. Prepare the chemically correct inhibitor–Cys277
-  adduct, accounting for the deposited SG–ONL CE attachment.
+- Use the original 9BC2 coordinate frame: protein author chain A and inhibitor
+  author chain E. Preserve the five-character CCD component A1ALE and its
+  deposited Cys277 SG–A1ALE E3 CD Michael-product bond. Historical DON targets
+  retain their own atom mappings and chemistry.
 - Test the Apple Silicon OpenCL build from the [official AutoDock-GPU releases](https://github.com/forlilab/AutoDock-GPU/releases)
   before preparing a production batch. This backend is separate from Mol2Mol's MPS backend.
 - Keep docking dependencies in the dedicated project-local Conda environment, `.conda/docking`.
@@ -346,14 +357,14 @@ proline amides produced a corrective control that passes the unchanged criterion
   `scripts/docking/`. Record versions, checksums, settings, and random seeds;
   keep local user paths redacted.
 
-The first benchmark redocks only the native 2Q3Z inhibitor. Use five fixed
+The current benchmark redocks the native 9BC2 Michael adduct. Use five fixed
 random seeds (11, 23, 37, 53, 71), randomizing ligand torsions while retaining
 only the attachment constraints required by the tethered method. Do not use the
 observed ligand pose as the sole starting conformation.
 
 The initial project acceptance criterion is a symmetry-aware ligand heavy-atom
 RMSD of **2.0 Å or less among the five highest-ranked distinct poses in at least
-four of the five seed runs**. Use a verified atom mapping to the observed chain-X
+four of the five seed runs**. Use a verified atom mapping to the observed native
 inhibitor, evaluate in the fixed receptor coordinate frame, and exclude added
 cysteine anchor/dummy atoms from the ligand RMSD. Do not independently superpose
 the predicted ligand onto the reference. Report top-ranked and best-of-five
@@ -368,15 +379,12 @@ reactive groups and define supported Cys277 adduct chemistry. Route candidates
 without a supported covalent reaction to a separate assessment rather than
 forcing an attachment. Keep docking scores separate from generation NLL.
 
-**Current status:** a 250-search corrective control with explicitly rigidified
-amides passes native pose recovery (4/5), improving on the initial run (1/5).
-The corrected preparation is preserved separately under `diagnostics/amide_rigidified/`.
-The default preparation directory still holds the initial archived inputs; new
-runs reject their rotatable amides until inputs are regenerated with the fixed
-preparation script or the corrected variant is selected explicitly. The 54
-generated candidates remain unscreened. Candidate reaction/adduct classification
-and review of the initial protonation model remain necessary; the control
-validates this native-complex top-five criterion, not general score ranking.
+**Current status:** the 250-search class-matched 9BC2 test passes 5/5 for both
+first-ranked and top-five recovery. `runs/redocking.toml` and
+`tools/docking/active_reference.json` select this reference. The 2Q3Z/3S3J DON
+experiments are controls, not a basis for forcing DON chemistry onto generated
+molecules. Candidate-specific adduct sites and stereochemistry must still be
+prepared and reviewed; no candidate-affinity ranking or efficacy is established.
 
 ## Installed docking toolchain
 
@@ -430,7 +438,7 @@ native-inhibitor pose-recovery benchmark or candidate efficacy.
 Run the preparation workflow from R:
 
 ```sh
-Rscript scripts/docking/prepare_redocking.r
+Rscript scripts/docking/prepare_redocking.r --target 2Q3Z
 ```
 
 The R entry point calls the installed tools through `prepare_redocking.py`.
@@ -479,12 +487,12 @@ bash scripts/docking/run.sh python tests/test_redocking_preparation.py
 ```
 
 
-## Native redocking benchmark results
+## Historical native 2Q3Z benchmark results
 
 Run the five-seed benchmark through its R entry point:
 
 ```sh
-Rscript scripts/docking/run_redocking.r
+Rscript scripts/docking/run_redocking.r --preparation-dir tools/2Q3Z/redocking/diagnostics/amide_rigidified --output-base tools/2Q3Z/redocking/benchmarks
 ```
 
 The shared settings live in `runs/redocking.toml`. Each seed runs 50 independent
@@ -755,3 +763,47 @@ The next experimental question is whether the fixed geometry, repaired receptor,
 and original search objective prevent sampling the native-like basin. A change
 in score ranking alone has not solved the external pose-recovery problem. The
 54 generated candidates remain unscreened.
+
+
+## Class-matched Michael branch: selected and tested
+
+The generated batch has 39 carbonyl-Michael structural motifs, including 38
+acrylamide-like structures, and zero DON-like motifs. The published TG2
+Michael-adduct structure [9BC2](https://www.rcsb.org/structure/9BC2) therefore
+provides a more relevant native benchmark for this branch than DON-specific
+controls. This is a reference-selection rationale, not proof that warhead class
+alone caused the different outcomes across crystal complexes.
+
+The 9BC2 run completed 250 GPU searches with unchanged seeds, search limits,
+ranking, and the original 2 Å/top-five/4-of-5 criterion. All five **first-ranked**
+poses recover the native ligand at 1.34–1.35 Å. Exact reanalysis reproduces all
+250 pose records. No DON head/contact restraints, reference-fitted starts, or
+experimental replacement score were used in this successful test.
+
+[Results and complete investigation](tools/docking/recovery_review/report.md)
+record successful and rejected trials, source hashes, the recovery figure,
+chemical-class review, and limitations. The receptor required 52 missing
+sidechain atoms across 16 residues. Repairs preserve observed atoms and use
+identity-matched reference residues, including Val224 from 3S3J rather than the
+Gly224 sequence conflict in 2Q3Z. Missing whole residues, dry-receptor treatment,
+and the initial His335 HIP assignment remain model assumptions. One native
+complex does not validate general affinity ranking or drug efficacy.
+
+The shared entry points now use the selected reference:
+
+```sh
+Rscript scripts/docking/prepare_redocking.r
+Rscript scripts/docking/run_redocking.r
+Rscript scripts/screening/classify_warheads.r
+```
+
+The authoritative ligand chemistry comes from mmCIF because A1ALE has a
+five-character CCD identifier. Preparation is implemented in
+`prepare_michael_reference.py`; the common evaluator derives ligand counts,
+link atoms, and stereocenters from its atom mapping. The shared TOML retains
+one configuration rather than a separate copy for each run.
+
+The 39 structural motif matches still require reaction-site/adduct review,
+including any new stereocenters, before docking. The other 15 candidates need
+separate binding-mode/reactivity assessment. Existing review flags are retained;
+this step neither docks nor excludes generated structures.

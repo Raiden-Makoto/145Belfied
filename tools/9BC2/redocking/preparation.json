@@ -1,0 +1,88 @@
+{
+  "ready": true,
+  "target": "9BC2",
+  "readiness_scope": "Michael-class native benchmark inputs only",
+  "redocking_performed": true,
+  "adduct": {
+    "ligand_heavy_atoms": 50,
+    "heavy_atoms": 53,
+    "formal_charge": 0,
+    "link": "CYS A277 SG--A1ALE E3 CD",
+    "product": "Deposited saturated Michael thioether; full five-character CCD identity preserved",
+    "chiral_centers": [
+      {
+        "index": 4,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      },
+      {
+        "index": 10,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      },
+      {
+        "index": 16,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      },
+      {
+        "index": 24,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      },
+      {
+        "index": 32,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      },
+      {
+        "index": 39,
+        "CIP": "S",
+        "source": "deposited product coordinates"
+      }
+    ]
+  },
+  "initial_ligand_rmsd_angstrom": 11.253156506226205,
+  "repaired_heavy_atoms": 52,
+  "repaired_residues": 16,
+  "repair_sources": {
+    "28": "2Q3Z",
+    "29": "2Q3Z",
+    "30": "2Q3Z",
+    "70": "2Q3Z",
+    "97": "2Q3Z",
+    "224": "3S3J",
+    "243": "2Q3Z",
+    "317": "2Q3Z",
+    "329": "2Q3Z",
+    "433": "2Q3Z",
+    "590": "2Q3Z",
+    "600": "2Q3Z",
+    "634": "2Q3Z",
+    "652": "2Q3Z",
+    "672": "2Q3Z",
+    "674": "2Q3Z"
+  },
+  "source_sha256": "38c70c4829ac3a5e9cf9ea803e218481c8ddc66f6ce241d53edfc1f416cf9051",
+  "protonation_model": {
+    "His335": "HIP",
+    "waters_and_sulfates": "excluded",
+    "unresolved_loops": "not built",
+    "missing_sidechains": "Identity-matched 2Q3Z/3S3J local attachment frames; protein-only rotamers; observed heavy coordinates retained during repair"
+  },
+  "geometry_checks": {
+    "chemical_graph_roundtrip": true,
+    "all_amides_rigid": true,
+    "observed_protein_backbone_preserved_during_repair": true,
+    "independent_start_trans_amides": [
+      -174.56553784865753,
+      171.30194438485415,
+      -169.9998158082249,
+      173.40822223505592,
+      -169.99976402097113
+    ]
+  },
+  "reference": "https://doi.org/10.1073/pnas.2407066121",
+  "latest_benchmark": "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json",
+  "native_pose_recovery_passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "preparation_error",
+  "script_sha256": "c288157f75f378d2cc3c3a9274e39fdd2de698415535f5635ea86e24e0ab03ee",
+  "hypothesis": "Can frozen-geometry inputs approach the reference, and does the original objective retain that pose?",
+  "settings": {
+    "fit": "least_squares reference-coordinate residual; 300 evaluations per start; 5 existing best-sampled starts per target",
+    "refinement": {
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "max_passes": 6,
+      "score_tolerance_kcal_mol": 0.01,
+      "movement_tolerance_angstrom": 0.02,
+      "seed": [
+        101,
+        1101,
+        2101
+      ]
+    }
+  },
+  "cases": [],
+  "scope": "Reference-informed diagnostic controls only; fitted poses must never become blind benchmark inputs",
+  "interpretation": "A fit below 2 A proves reachability; a failed local fit does not prove impossibility. Stability is local, not a global optimality claim.",
+  "error": "Terminal amide lacks a fourth heavy atom for the generic omega audit; corrected before controls ran."
+}

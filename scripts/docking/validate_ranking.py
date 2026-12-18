@@ -68,16 +68,33 @@ def repair_protein(protein,donor_lines,block):
     radii={'C':1.70,'N':1.55,'O':1.52,'S':1.80}
     all_bonds=list(block.find('_chem_comp_bond.',['comp_id','atom_id_1','atom_id_2','value_order']))
     for resno,names in missing.items():
-        common=[(resno,name) for name in ('N','CA','CB') if (resno,name) in observed and (resno,name) in donor]
+        added_names=sorted(set(names));comp=observed[(resno,'CA')][17:20].strip()
+        local_names=list(dict.fromkeys([key[1] for key in observed if key[0]==resno]+added_names))
+        adjacency={name:set() for name in local_names}
+        for row in all_bonds:
+            if row[0]==comp and row[1] in adjacency and row[2] in adjacency:
+                adjacency[row[1]].add(row[2]);adjacency[row[2]].add(row[1])
+        available={name for name in local_names if (resno,name) in observed}
+        boundary={name for name in available if adjacency[name]&set(added_names)}
+        if len(boundary)!=1:raise ValueError(f'Repair requires one connected attachment for residue {resno}')
+        pin_name=next(iter(boundary));neighbors=sorted(adjacency[pin_name]&available)
+        if len(neighbors)>=2:
+            attachment=(neighbors[0],pin_name,neighbors[1])
+        else:
+            parent=neighbors[0];grandparents=sorted((adjacency[parent]&available)-{pin_name})
+            if not grandparents:raise ValueError(f'Incomplete attachment frame for residue {resno}')
+            # Prefer the chain leading back to CA over terminal O atoms.
+            grandparent=min(grandparents,key=lambda name:(name not in ('N','CA','CB','CG'),name))
+            attachment=(grandparent,parent,pin_name)
+        common=[(resno,name) for name in attachment if (resno,name) in observed and (resno,name) in donor]
         if len(common)!=3:raise ValueError(f'Incomplete sidechain attachment frame for residue {resno}')
         if any(observed[key][17:20]!=donor[key][17:20] for key in common):raise ValueError('Repair reference residue identity differs')
         moving=np.array([coordinates(donor[key]) for key in common]);reference=np.array([coordinates(observed[key]) for key in common])
         rotation,translation,residual=fit(moving,reference)
         if residual>.6:raise ValueError(f'Repair fit too poor for residue {resno}: {residual:.3f} A')
-        cb=(resno,'CB');translation+=coordinates(observed[cb])-(coordinates(donor[cb])@rotation+translation)
-        added_names=sorted(set(names));comp=observed[cb][17:20].strip()
-        local_names=[key[1] for key in observed if key[0]==resno]+added_names
-        local_names=list(dict.fromkeys(local_names));index={name:i for i,name in enumerate(local_names)}
+        pin=(resno,pin_name)
+        translation+=coordinates(observed[pin])-(coordinates(donor[pin])@rotation+translation)
+        index={name:i for i,name in enumerate(local_names)}
         xyz=[]
         for name in local_names:
             key=(resno,name)
@@ -91,7 +108,7 @@ def repair_protein(protein,donor_lines,block):
             i,j=index[row[1]],index[row[2]];graph[i].add(j);graph[j].add(i);edges.append((i,j,row[3]))
         rotations=[]
         for first,second,order in edges:
-            if order!='sing':continue
+            if order!='sing' or comp=='ARG' and {local_names[first],local_names[second]}=={'NE','CZ'}:continue
             for a,b in [(first,second),(second,first)]:
                 pending=[b];component=set()
                 while pending:
@@ -100,10 +117,10 @@ def repair_protein(protein,donor_lines,block):
                     component.add(node)
                     pending.extend(n for n in graph[node] if {node,n}!={a,b} and n not in component)
                 if a in component or index['CB'] in component:continue
-                names_in={local_names[i] for i in component}
+                names_in={local_names[i] for i in component-{b}}
                 if names_in<=set(added_names) and len(component)>1:
                     rotations.append((a,b,sorted(component)))
-            if {first,second}=={index['CA'],index['CB']}:
+            if {first,second}=={index['CA'],index['CB']} and not ((adjacency['CB']&available)-{'CA'}):
                 rotations.append((index['CA'],index['CB'],[index[n] for n in added_names]))
         # Stable upstream-to-downstream order; sample three torsional offsets.
         rotations.sort(key=lambda item:-len(item[2]));rotations=rotations[:4]
@@ -127,7 +144,7 @@ def repair_protein(protein,donor_lines,block):
             original=donor[(resno,name)];position=xyz[index[name]];serial+=1
             line=f'ATOM  {serial:5d}'+original[11:30]+''.join(f'{v:8.3f}' for v in position)+original[54:]
             repaired.append(line);audit.append({'residue':resno,'atom':name,'source':'2Q3Z','fit_rmsd_angstrom':residual,
-                'rotamer_offsets_degrees':str(best[0][1]),'minimum_other_residue_distance_angstrom':float(distances.min()),
+                'attachment_atoms':'/'.join(attachment),'rotamer_offsets_degrees':str(best[0][1]),'minimum_other_residue_distance_angstrom':float(distances.min()),
                 'x':position[0],'y':position[1],'z':position[2]})
     repaired.sort(key=lambda line:(int(line[22:26]),int(line[6:11])))
     return repaired,audit

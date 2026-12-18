@@ -1,0 +1,50 @@
+[
+  {
+    "entry": "2Q3Z",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/best_search_score.pdbqt",
+    "mmff94s_internal": 159.27300754400144,
+    "receptor_map": -13.38614620507327,
+    "hybrid_sum": 145.88686133892818,
+    "h_optimization_converged": true
+  },
+  {
+    "entry": "2Q3Z",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/reference_fit_refined_continued.pdbqt",
+    "mmff94s_internal": 138.7427679549296,
+    "receptor_map": -16.99651764619207,
+    "hybrid_sum": 121.74625030873753,
+    "h_optimization_converged": true
+  },
+  {
+    "entry": "2Q3Z",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_11_reference_fit.pdbqt",
+    "mmff94s_internal": 144.35381228861374,
+    "receptor_map": -15.483442666163217,
+    "hybrid_sum": 128.8703696224505,
+    "h_optimization_converged": true
+  },
+  {
+    "entry": "3S3J",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/best_search_score.pdbqt",
+    "mmff94s_internal": 124.60792901162903,
+    "receptor_map": -14.935655011553852,
+    "hybrid_sum": 109.67227400007518,
+    "h_optimization_converged": true
+  },
+  {
+    "entry": "3S3J",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/reference_fit_refined_continued.pdbqt",
+    "mmff94s_internal": 122.61734437950321,
+    "receptor_map": -16.289331866778873,
+    "hybrid_sum": 106.32801251272434,
+    "h_optimization_converged": true
+  },
+  {
+    "entry": "3S3J",
+    "pose": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_23_reference_fit.pdbqt",
+    "mmff94s_internal": 124.5893838227766,
+    "receptor_map": -11.902909866008216,
+    "hybrid_sum": 112.68647395676838,
+    "h_optimization_converged": true
+  }
+]

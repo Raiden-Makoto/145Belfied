@@ -1,0 +1,280 @@
+{
+  "status": "complete",
+  "configuration": {
+    "output_base": "tools/docking/anchored_search",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "head_library_starts": 160,
+    "head_library_size": 12,
+    "head_distinct_rmsd_angstrom": 0.25,
+    "runs_per_head": 5,
+    "max_evaluations": 2500000,
+    "max_generations": 42000,
+    "population_size": 150,
+    "local_search_iterations": 300,
+    "evaluation": {
+      "rmsd_threshold_angstrom": 2.0,
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "minimum_successful_seeds": 4
+    }
+  },
+  "script_sha256": "ea7fe388c6d18fbf875f1d262de34f43f7b7b7cafce8621c5e5bd8f02f1d8e46",
+  "method": "Place DON head from protein sulfur and donor contacts, freeze head per library frame, GPU-sample remaining torsions, rank receptor maps plus steric repulsion",
+  "scope": "Mechanism-conditioned method development, not a fresh untouched validation; no native ligand coordinate in head placement or searches",
+  "cases": [
+    {
+      "entry": "2Q3Z",
+      "head_count": 12,
+      "protein_constraints": {
+        "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050327",
+        "donor_atoms": [
+          "TRP A241 NE1",
+          "CYS A277 N"
+        ],
+        "donor_positions": [
+          [
+            -0.079,
+            -7.916,
+            24.274
+          ],
+          [
+            0.692,
+            -5.115,
+            27.728
+          ]
+        ],
+        "protein_sulfur_position": [
+          1.575,
+          -2.47,
+          26.204
+        ],
+        "oxygen_distance_sampling_flat_bottom_angstrom": [
+          2.5,
+          3.2
+        ],
+        "oxygen_distance_valid_range_angstrom": [
+          2.4,
+          3.5
+        ],
+        "sulfur_sampling_flat_bottom_angstrom": 0.15,
+        "sulfur_valid_distance_angstrom": 0.3,
+        "sampling_force_constant_kcal_mol_A2": 20,
+        "scope": "DON-derived thioether ketone only; source protein coordinates and prior mechanism, not native ligand coordinates"
+      },
+      "seed_results": [
+        {
+          "seed": 11,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 1.8167349225280212,
+          "best_top5_rmsd_angstrom": 1.5629665336439504,
+          "best_sampled_rmsd_angstrom": 1.5629665336439504,
+          "top5_passed": true
+        },
+        {
+          "seed": 23,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 1.9257550623594004,
+          "best_top5_rmsd_angstrom": 1.8383284648135616,
+          "best_sampled_rmsd_angstrom": 1.4651151184636442,
+          "top5_passed": true
+        },
+        {
+          "seed": 37,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 1.498643608702815,
+          "best_top5_rmsd_angstrom": 1.498643608702815,
+          "best_sampled_rmsd_angstrom": 1.4547251264648802,
+          "top5_passed": true
+        },
+        {
+          "seed": 53,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 1.7830317804257474,
+          "best_top5_rmsd_angstrom": 1.7830317804257474,
+          "best_sampled_rmsd_angstrom": 1.651322702369601,
+          "top5_passed": true
+        },
+        {
+          "seed": 71,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 1.5163800323831067,
+          "best_top5_rmsd_angstrom": 1.5163800323831067,
+          "best_sampled_rmsd_angstrom": 1.0533760835796924,
+          "top5_passed": true
+        }
+      ],
+      "successful_seeds": 5,
+      "passed": true,
+      "out_of_grid_poses": 0,
+      "input_sha256": {
+        "tools/2Q3Z/redocking/diagnostics/amide_rigidified/native_adduct_start.sdf": "0ae95ba8957943d1eabcd79bec8ec42fab24226b9cb5b720d76ecf2df2e74ae9",
+        "tools/2Q3Z/redocking/diagnostics/amide_rigidified/adduct_flex.pdbqt": "f4a9162ddf8ec25f696771236eb41a1b7597e1623cf0ddb06202cb39e3974b30",
+        "tools/2Q3Z/2Q3Z.pdb": "bfa2cfddd9cc5fa0864d1e8e046d94e61f2384e219fca3ecf4fd9ccbb21b3a20",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_1/head_flex.pdbqt": "bf55dcaa45d2af4e10949dfc3837721db99818e260c178852a89b67501c0e0f8",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_2/head_flex.pdbqt": "04c427317d036a1789ca16ff0883f52b71786605b4daa30c5a3b0acadc820114",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_3/head_flex.pdbqt": "42694563c2fea85a49f30086c952e329519b5d0bf8bf372bf9ddb8f10e169ec6",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_4/head_flex.pdbqt": "94ab1fd82a6ee1e94429d19cd9c4e70913bf31c19a06aa9c7cc8e47e159b03ca",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_5/head_flex.pdbqt": "d4024badf760b87fa96842be9b03f208c8acc49fbe3dfe50ccf4f937434e44bd",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_6/head_flex.pdbqt": "4675196d4337bbe352ae697c5bba7ddb8b08db1ff9039197a517ee2c0c2ffc1b",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_7/head_flex.pdbqt": "838cd3143953db38bb2122aebffbef3f4fd603a86ec90a0c933bd840788021e8",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_8/head_flex.pdbqt": "342ecdeb4c30c41b6235ea9a1534679684a17776ab5c2f5bc32388199db1dd99",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_9/head_flex.pdbqt": "7501860f0a5f3ac9469a3be69a9f18c5e911515cf783088eb735630deca0b6cd",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_10/head_flex.pdbqt": "1ba1bde401b2be26ac919e134f37946a7df5d5a108455f8e6caa6b4411390992",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_11/head_flex.pdbqt": "7c6089bfdc3163f8811c542041303671b64f6d40209d9598cee2f9c3384c5572",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/2Q3Z/raw/head_12/head_flex.pdbqt": "b3292ece6cac9ead27443fd6f63ea128a987347c1212a6b857ea5931f685c7cf",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.A.map": "bf3ade0618a715abc4e8c5dc4f2efb2a54c7e30227d22b2f36dda8cb5ba99b3e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.B.map": "d102b300073e9ebe2610eaebce1dd7579826091e9a15c33fb23e474ec01d7c5e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Br.map": "f1b0d221938dfc4c79db9ff44eb915550973ad71b82232b32014995b915948c2",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.C.map": "dea1889d46723b78ddc41484708a05b3d6a6feb0c4e993cc8675aa9cd230ab75",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Cl.map": "a91e81efe70a513f9089f4b70f19209bfc4351a9fb96d7a02d9e5b8f859197fe",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.F.map": "9b3aba40f65bbc8b63f2298e5696cddb8338f5cd6d44ab9d192349d82bb1b22b",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.HD.map": "5b1cc15e3ea389597d65db445bb7faa286f48b6b564629336be0b8692732f9e8",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.I.map": "e10f1b569f6e148be57f7b8fa3befd534154e8160f2f4afac088a1ddeb30e534",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.N.map": "e74a584c5e6d6cb868c351675b26d3785c6248650e9de05ed09ee84f52c91c03",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.NA.map": "c4de73de59fbfe24957202dc70bb5eb17468db4d40a198fae47b09d4ef50c6da",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.OA.map": "933c88b076b5a1dee3427d6ae16dfd0f4ee459d4617bc6103b1b372374ddafce",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.P.map": "d842734734f01b55338dbf0f494d1adf0631dd50b42fc39cbfb1f5dc19702664",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.S.map": "26c49071c18fa77d91e9b6992f7e5f8321d4cd53c0e438539123d812832b9f62",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.SA.map": "f14b2d688918ec7c5242d3d812edbeffe1a2f27e71fd480b5e26ef1f8cde275e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Si.map": "84f42aba44d99041270c5e94fc4e7b96dc58efc44891fa1456fd43d898ad02fd",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.e.map": "07f272218bf43aea5d2701c97f0a605300f5765ecca4ffc62c1d2905b16a71a4"
+      }
+    },
+    {
+      "entry": "3S3J",
+      "head_count": 12,
+      "protein_constraints": {
+        "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050327",
+        "donor_atoms": [
+          "TRP A241 NE1",
+          "CYS A277 N"
+        ],
+        "donor_positions": [
+          [
+            5.084,
+            -0.381,
+            -24.617
+          ],
+          [
+            2.596,
+            -1.142,
+            -28.412
+          ]
+        ],
+        "protein_sulfur_position": [
+          0.006,
+          -2.245,
+          -26.685
+        ],
+        "oxygen_distance_sampling_flat_bottom_angstrom": [
+          2.5,
+          3.2
+        ],
+        "oxygen_distance_valid_range_angstrom": [
+          2.4,
+          3.5
+        ],
+        "sulfur_sampling_flat_bottom_angstrom": 0.15,
+        "sulfur_valid_distance_angstrom": 0.3,
+        "sampling_force_constant_kcal_mol_A2": 20,
+        "scope": "DON-derived thioether ketone only; source protein coordinates and prior mechanism, not native ligand coordinates"
+      },
+      "seed_results": [
+        {
+          "seed": 11,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 2.7847291505504552,
+          "best_top5_rmsd_angstrom": 2.7847291505504552,
+          "best_sampled_rmsd_angstrom": 2.7246703383253914,
+          "top5_passed": false
+        },
+        {
+          "seed": 23,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 2.788485853949318,
+          "best_top5_rmsd_angstrom": 2.788485853949318,
+          "best_sampled_rmsd_angstrom": 1.9265288555731481,
+          "top5_passed": false
+        },
+        {
+          "seed": 37,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 2.79778228108162,
+          "best_top5_rmsd_angstrom": 1.530572346335455,
+          "best_sampled_rmsd_angstrom": 1.530572346335455,
+          "top5_passed": true
+        },
+        {
+          "seed": 53,
+          "poses": 60,
+          "inside_grid": 60,
+          "top1_rmsd_angstrom": 2.795965772223712,
+          "best_top5_rmsd_angstrom": 2.795965772223712,
+          "best_sampled_rmsd_angstrom": 2.7140552267539677,
+          "top5_passed": false
+        },
+        {
+          "seed": 71,
+          "poses": 60,
+          "inside_grid": 59,
+          "top1_rmsd_angstrom": 2.8004118660130866,
+          "best_top5_rmsd_angstrom": 2.8004118660130866,
+          "best_sampled_rmsd_angstrom": 1.9936316261998932,
+          "top5_passed": false
+        }
+      ],
+      "out_of_grid_poses": 1,
+      "successful_seeds": 1,
+      "passed": false,
+      "input_sha256": {
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/native_adduct_start.sdf": "e3da06d77cb31812adb9fa5c933d0b76ed91be80f9bf7443f2ea4b0446bdb73f",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/adduct_flex.pdbqt": "f56c6492740ca31836545864d00fbbca14ed1810322f2640ff54f7ba8b3aab88",
+        "tools/3S3J/3S3J.pdb": "0e14e451faa63f10d6b9f4c2f8671c3adfc627b85159a29eebd998b19bc89388",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_1/head_flex.pdbqt": "30d3a6d6330b743d4b91365ae9becc4f39708c8a1a3297ee06a83c715d0756d8",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_2/head_flex.pdbqt": "346757a2baf18acd2bc7ce2d0b7d7b3d2f1c24ce5f38b9b6e59ffe4cf6246ba1",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_3/head_flex.pdbqt": "4038bf8808c4593209a07ce71650862a42d7b618a68814769c99421ade978dc1",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_4/head_flex.pdbqt": "0404f768e21ed71fd325ff3039e24235478eeaea88ca30ff2fcb9e2c343df50e",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_5/head_flex.pdbqt": "c14fa96237cebfa42e9464edd423bef0405df298764cd3aebbf4b8be7f033115",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_6/head_flex.pdbqt": "dc5c633117641d9acbfbffcb7c5d7df426e0ff98218ba66df62c4ebd37b78e12",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_7/head_flex.pdbqt": "3201b913b4a256f1834140256fbcd0f5ccc8c9075f106161b36fdf588ddfbca8",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_8/head_flex.pdbqt": "ecd17ae94112373a26bff59ce24012b90354567728ab2beefb32eea0d4825f60",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_9/head_flex.pdbqt": "da8bded982095c3b298fce28297ea914219c28d6b1b855fcca48d1108d8c5f1c",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_10/head_flex.pdbqt": "601d399c43e2948e8edd437dc0efbd5e44fcb44523c439bda58282f20cc3a113",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_11/head_flex.pdbqt": "1c4fbc4edac8ca2e06c6218fd03c6030183259a9051a68e57190e24f287c6317",
+        "tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/3S3J/raw/head_12/head_flex.pdbqt": "24d7d872e1e6068dfac93b313010f944b0b0c1bc0fd4593fd87c97788c804ee7",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.A.map": "22d9b3623ec16c095db7abba9f4915084ad852210f10b8644b524c4833ee2d1e",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.B.map": "91d31ce63e682a96eef76291732973b085b38a55e64ce6f7d4bbfbbbc3f512fc",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Br.map": "d1251680922c25d530001b03be65835c88135117c5e378353371c2dfe98b313f",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.C.map": "f4b55e1b1d7ed1c6a833d8054c3aa95f4cfb9feb732e2adc2107b0aeb4db9129",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Cl.map": "404957a39b7383b9a8e8cd1c8dc11d6cd7175ddf09d01704c4c686e8edf5cada",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.F.map": "26de39f8435a23c3a4acc4da4c3995c95773496ed10c6653b2b0cea386d370bd",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.HD.map": "b6074d83f04ef3df41fa8ef80126da459ee7caab404fd472096c6242ea2235f8",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.I.map": "9f6a67bd4111ce3a8bbb813361f563a978e072e72cb93c1fe980cc9dfafc2927",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.N.map": "bb4fdff95107c40ea3fdcd3684d00c53e2a4f6f2e9d475c1e129161832d415a9",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.NA.map": "3148a6f5e89dbd2a8d4e9ebf248c9d08e546c9c243b7ca59a62f1b91b4b67ed2",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.OA.map": "d2c8712b9902f2a1fabf00fff21848a3d53fed51fe662a31d0d6538b5c419401",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.P.map": "4318ec34fa4161d432feec3967f031eb99fa7b601ce2309e1e339b500ddc0115",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.S.map": "8bc0fbf336a38a4cbe5a8eb75587f7502fa3c715832eb143a621eccfa10127c7",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.SA.map": "2988d2dce9b4275357c81060c1a6bf3d40dfe0f930a225441207f834ec2c2b45",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Si.map": "e1ba4e5346935b4ec2ebb1a4dd1450b91f831486744d8a739473243c6cbdda1d",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.d.map": "4fe02eb1caa53c5ef9d26288245d2a1a3b94c4f9a424c5c1f26b162c4bc28497",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.e.map": "4039702eea2c460bb7bcfa30852c2eefc66a00ad9caf2cad24f2c5db8097ff05"
+      }
+    }
+  ],
+  "analysis_script_sha256": "a3ea14eee5b117559a674dda3d015950648ec92261f7e53d0e221e8d79bb2579"
+}

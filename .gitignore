@@ -25,3 +25,14 @@ tools/2Q3Z/redocking/diagnostics/ranking/*/raw/
 tools/2Q3Z/redocking/diagnostics/protonation/*/raw/
 
 tools/3S3J/validation/*/raw/
+
+tools/docking/basin_controls/*/raw/
+tools/docking/basin_controls/*/*/raw/
+
+tools/docking/anchored_search/*/raw/
+tools/docking/anchored_search/*/*/raw/
+
+tools/docking/anchored_preflight/
+tools/9BC2/redocking/raw/
+tools/9BC2/redocking/grids/
+tools/9BC2/validation/*/raw/

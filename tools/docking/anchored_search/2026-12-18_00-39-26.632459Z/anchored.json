@@ -1,0 +1,116 @@
+{
+  "status": "invalid_preparation",
+  "configuration": {
+    "output_base": "tools/docking/anchored_search",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "head_library_starts": 160,
+    "head_library_size": 12,
+    "head_distinct_rmsd_angstrom": 0.25,
+    "runs_per_head": 5,
+    "max_evaluations": 2500000,
+    "max_generations": 42000,
+    "population_size": 150,
+    "local_search_iterations": 300,
+    "evaluation": {
+      "rmsd_threshold_angstrom": 2.0,
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "minimum_successful_seeds": 4
+    }
+  },
+  "script_sha256": "35ac32ac154699ba3ae7e957dccbd0300473d50dafbc17d2592629c83a33d853",
+  "method": "Place DON head from protein sulfur and donor contacts, freeze head per library frame, GPU-sample remaining torsions, rank receptor maps plus steric repulsion",
+  "scope": "Mechanism-conditioned method development, not a fresh untouched validation; no native ligand coordinate in head placement or searches",
+  "cases": [
+    {
+      "entry": "2Q3Z",
+      "head_count": 12,
+      "protein_constraints": {
+        "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050327",
+        "donor_atoms": [
+          "TRP A241 NE1",
+          "CYS A277 N"
+        ],
+        "donor_positions": [
+          [
+            -0.079,
+            -7.916,
+            24.274
+          ],
+          [
+            0.692,
+            -5.115,
+            27.728
+          ]
+        ],
+        "protein_sulfur_position": [
+          1.575,
+          -2.47,
+          26.204
+        ],
+        "oxygen_distance_sampling_flat_bottom_angstrom": [
+          2.5,
+          3.2
+        ],
+        "oxygen_distance_valid_range_angstrom": [
+          2.4,
+          3.5
+        ],
+        "sulfur_sampling_flat_bottom_angstrom": 0.15,
+        "sulfur_valid_distance_angstrom": 0.3,
+        "sampling_force_constant_kcal_mol_A2": 20,
+        "scope": "DON-derived thioether ketone only; source protein coordinates and prior mechanism, not native ligand coordinates"
+      },
+      "seed_results": [
+        {
+          "seed": 11,
+          "poses": 60,
+          "top1_rmsd_angstrom": 2.1821456747221024,
+          "best_top5_rmsd_angstrom": 1.739655123444536,
+          "best_sampled_rmsd_angstrom": 1.5177213336862954,
+          "top5_passed": true
+        },
+        {
+          "seed": 23,
+          "poses": 60,
+          "top1_rmsd_angstrom": 8.268919594475317,
+          "best_top5_rmsd_angstrom": 1.3416388306852127,
+          "best_sampled_rmsd_angstrom": 1.3416388306852127,
+          "top5_passed": true
+        },
+        {
+          "seed": 37,
+          "poses": 60,
+          "top1_rmsd_angstrom": 1.7883543219520153,
+          "best_top5_rmsd_angstrom": 1.7883543219520153,
+          "best_sampled_rmsd_angstrom": 1.5227617229802781,
+          "top5_passed": true
+        },
+        {
+          "seed": 53,
+          "poses": 60,
+          "top1_rmsd_angstrom": 2.0220083563927442,
+          "best_top5_rmsd_angstrom": 1.7798639437424153,
+          "best_sampled_rmsd_angstrom": 1.487477491062732,
+          "top5_passed": true
+        },
+        {
+          "seed": 71,
+          "poses": 60,
+          "top1_rmsd_angstrom": 2.2592675504239694,
+          "best_top5_rmsd_angstrom": 1.640725953328736,
+          "best_sampled_rmsd_angstrom": 1.5978700181945162,
+          "top5_passed": true
+        }
+      ],
+      "successful_seeds": 5,
+      "passed": true
+    }
+  ],
+  "error": "CLI configuration uses one-based bond-pattern indices; zero-based inputs left two proline amides mobile and froze only three of four head bonds. Trial stopped after torsion-tree regression failed and is not evidence of validation."
+}

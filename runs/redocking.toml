@@ -1,6 +1,6 @@
-# Native 2Q3Z pose-recovery benchmark; run through scripts/docking/run_redocking.r.
-preparation_dir = "tools/2Q3Z/redocking"
-output_base = "tools/2Q3Z/redocking/benchmarks"
+# Class-matched 9BC2 Michael-adduct benchmark; previous targets remain recorded in their manifests.
+preparation_dir = "tools/9BC2/redocking"
+output_base = "tools/9BC2/validation"
 seeds = [11, 23, 37, 53, 71]
 
 [search]
@@ -13,7 +13,7 @@ heuristics = false
 autostop = false
 
 [evaluation]
-ligand_heavy_atoms = 46
+ligand_heavy_atoms = 50
 rmsd_threshold_angstrom = 2.0
 distinct_pose_rmsd_angstrom = 2.0
 top_poses = 5

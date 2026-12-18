@@ -1,0 +1,180 @@
+{
+  "status": "complete",
+  "configuration": {
+    "output_base": "tools/docking/hybrid_search",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "search": {
+      "random_starts": 50,
+      "hops": 30,
+      "max_iterations": 350,
+      "max_evaluations": 600
+    },
+    "evaluation": {
+      "rmsd_threshold_angstrom": 2.0,
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "minimum_successful_seeds": 4
+    }
+  },
+  "script_sha256": "c2931dec976ebfcf9def04f673472a096ab86048e21fe12d5cf448fe10099bba",
+  "objective": "AD4 receptor-map terms plus MMFF94s complete intramolecular potential, both coefficient 1; default MMFF dielectric; no RMSD term",
+  "scope": "Method development on two previously examined complexes; no claim of fresh independent validation",
+  "initialization": "Uniform random heavy torsions and methyl-H rotations of the independently embedded starting conformer; no reference-fitted poses",
+  "cases": [
+    {
+      "entry": "2Q3Z",
+      "heavy_torsions": 19,
+      "methyl_h_torsions": 4,
+      "input_sha256": {
+        "tools/2Q3Z/redocking/diagnostics/amide_rigidified/native_adduct_start.sdf": "0ae95ba8957943d1eabcd79bec8ec42fab24226b9cb5b720d76ecf2df2e74ae9",
+        "tools/2Q3Z/redocking/diagnostics/amide_rigidified/adduct_flex.pdbqt": "f4a9162ddf8ec25f696771236eb41a1b7597e1623cf0ddb06202cb39e3974b30",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.A.map": "bf3ade0618a715abc4e8c5dc4f2efb2a54c7e30227d22b2f36dda8cb5ba99b3e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.B.map": "d102b300073e9ebe2610eaebce1dd7579826091e9a15c33fb23e474ec01d7c5e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Br.map": "f1b0d221938dfc4c79db9ff44eb915550973ad71b82232b32014995b915948c2",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.C.map": "dea1889d46723b78ddc41484708a05b3d6a6feb0c4e993cc8675aa9cd230ab75",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Cl.map": "a91e81efe70a513f9089f4b70f19209bfc4351a9fb96d7a02d9e5b8f859197fe",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.F.map": "9b3aba40f65bbc8b63f2298e5696cddb8338f5cd6d44ab9d192349d82bb1b22b",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.HD.map": "5b1cc15e3ea389597d65db445bb7faa286f48b6b564629336be0b8692732f9e8",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.I.map": "e10f1b569f6e148be57f7b8fa3befd534154e8160f2f4afac088a1ddeb30e534",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.N.map": "e74a584c5e6d6cb868c351675b26d3785c6248650e9de05ed09ee84f52c91c03",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.NA.map": "c4de73de59fbfe24957202dc70bb5eb17468db4d40a198fae47b09d4ef50c6da",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.OA.map": "933c88b076b5a1dee3427d6ae16dfd0f4ee459d4617bc6103b1b372374ddafce",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.P.map": "d842734734f01b55338dbf0f494d1adf0631dd50b42fc39cbfb1f5dc19702664",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.S.map": "26c49071c18fa77d91e9b6992f7e5f8321d4cd53c0e438539123d812832b9f62",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.SA.map": "f14b2d688918ec7c5242d3d812edbeffe1a2f27e71fd480b5e26ef1f8cde275e",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.Si.map": "84f42aba44d99041270c5e94fc4e7b96dc58efc44891fa1456fd43d898ad02fd",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.d.map": "aababa9e7735c88a4243d7dba5f348ff0c5e7885d259ee8ee7f59ea88d72c94f",
+        "tools/2Q3Z/redocking/grids/receptor_rigid.e.map": "07f272218bf43aea5d2701c97f0a605300f5765ecca4ffc62c1d2905b16a71a4"
+      },
+      "seed_results": [
+        {
+          "seed": 11,
+          "top1_rmsd_angstrom": 5.300430097242203,
+          "best_top5_rmsd_angstrom": 5.300430097242203,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 5.300430097242203,
+          "converged_minima": 79,
+          "minima": 80
+        },
+        {
+          "seed": 23,
+          "top1_rmsd_angstrom": 11.458912890735123,
+          "best_top5_rmsd_angstrom": 2.281691829921196,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 2.281691829921196,
+          "converged_minima": 80,
+          "minima": 80
+        },
+        {
+          "seed": 37,
+          "top1_rmsd_angstrom": 7.089559529128569,
+          "best_top5_rmsd_angstrom": 6.360983532818914,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 4.754999823002687,
+          "converged_minima": 80,
+          "minima": 80
+        },
+        {
+          "seed": 53,
+          "top1_rmsd_angstrom": 9.71106270119923,
+          "best_top5_rmsd_angstrom": 9.71106270119923,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 6.441706838126858,
+          "converged_minima": 78,
+          "minima": 80
+        },
+        {
+          "seed": 71,
+          "top1_rmsd_angstrom": 7.531937815250386,
+          "best_top5_rmsd_angstrom": 3.60984015927034,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 3.3481295977766505,
+          "converged_minima": 77,
+          "minima": 80
+        }
+      ],
+      "successful_seeds": 0,
+      "passed": false
+    },
+    {
+      "entry": "3S3J",
+      "heavy_torsions": 20,
+      "methyl_h_torsions": 5,
+      "input_sha256": {
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/native_adduct_start.sdf": "e3da06d77cb31812adb9fa5c933d0b76ed91be80f9bf7443f2ea4b0446bdb73f",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/adduct_flex.pdbqt": "f56c6492740ca31836545864d00fbbca14ed1810322f2640ff54f7ba8b3aab88",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.A.map": "22d9b3623ec16c095db7abba9f4915084ad852210f10b8644b524c4833ee2d1e",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.B.map": "91d31ce63e682a96eef76291732973b085b38a55e64ce6f7d4bbfbbbc3f512fc",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Br.map": "d1251680922c25d530001b03be65835c88135117c5e378353371c2dfe98b313f",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.C.map": "f4b55e1b1d7ed1c6a833d8054c3aa95f4cfb9feb732e2adc2107b0aeb4db9129",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Cl.map": "404957a39b7383b9a8e8cd1c8dc11d6cd7175ddf09d01704c4c686e8edf5cada",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.F.map": "26de39f8435a23c3a4acc4da4c3995c95773496ed10c6653b2b0cea386d370bd",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.HD.map": "b6074d83f04ef3df41fa8ef80126da459ee7caab404fd472096c6242ea2235f8",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.I.map": "9f6a67bd4111ce3a8bbb813361f563a978e072e72cb93c1fe980cc9dfafc2927",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.N.map": "bb4fdff95107c40ea3fdcd3684d00c53e2a4f6f2e9d475c1e129161832d415a9",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.NA.map": "3148a6f5e89dbd2a8d4e9ebf248c9d08e546c9c243b7ca59a62f1b91b4b67ed2",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.OA.map": "d2c8712b9902f2a1fabf00fff21848a3d53fed51fe662a31d0d6538b5c419401",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.P.map": "4318ec34fa4161d432feec3967f031eb99fa7b601ce2309e1e339b500ddc0115",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.S.map": "8bc0fbf336a38a4cbe5a8eb75587f7502fa3c715832eb143a621eccfa10127c7",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.SA.map": "2988d2dce9b4275357c81060c1a6bf3d40dfe0f930a225441207f834ec2c2b45",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.Si.map": "e1ba4e5346935b4ec2ebb1a4dd1450b91f831486744d8a739473243c6cbdda1d",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.d.map": "4fe02eb1caa53c5ef9d26288245d2a1a3b94c4f9a424c5c1f26b162c4bc28497",
+        "tools/3S3J/validation/2026-12-17_22-08-29.276006Z/raw/receptor_rigid.e.map": "4039702eea2c460bb7bcfa30852c2eefc66a00ad9caf2cad24f2c5db8097ff05"
+      },
+      "seed_results": [
+        {
+          "seed": 11,
+          "top1_rmsd_angstrom": 8.177467775793367,
+          "best_top5_rmsd_angstrom": 5.299937400226883,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 5.215288661037212,
+          "converged_minima": 80,
+          "minima": 80
+        },
+        {
+          "seed": 23,
+          "top1_rmsd_angstrom": 7.631558388217128,
+          "best_top5_rmsd_angstrom": 3.9820867672290525,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 3.9820867672290525,
+          "converged_minima": 78,
+          "minima": 80
+        },
+        {
+          "seed": 37,
+          "top1_rmsd_angstrom": 6.795896033431823,
+          "best_top5_rmsd_angstrom": 6.795896033431823,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 5.003550064164954,
+          "converged_minima": 76,
+          "minima": 80
+        },
+        {
+          "seed": 53,
+          "top1_rmsd_angstrom": 11.210204042233295,
+          "best_top5_rmsd_angstrom": 10.553769276514116,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 4.23602254199685,
+          "converged_minima": 77,
+          "minima": 80
+        },
+        {
+          "seed": 71,
+          "top1_rmsd_angstrom": 12.793346725207112,
+          "best_top5_rmsd_angstrom": 12.011361871101311,
+          "top5_passed": false,
+          "best_sampled_rmsd_angstrom": 6.8515992254630325,
+          "converged_minima": 78,
+          "minima": 80
+        }
+      ],
+      "successful_seeds": 0,
+      "passed": false
+    }
+  ]
+}

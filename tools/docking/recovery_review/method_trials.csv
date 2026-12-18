@@ -1,0 +1,7 @@
+method,entry,top1_successes,top5_successes,source
+Full MMFF + receptor maps,2Q3Z,0,0,tools/docking/hybrid_search/2026-12-18_00-28-25.793373Z/hybrid.json
+Full MMFF + receptor maps,3S3J,0,0,tools/docking/hybrid_search/2026-12-18_00-28-25.793373Z/hybrid.json
+Soft DON contact restraints,2Q3Z,0,0,tools/docking/mechanistic_search/2026-12-18_00-34-44.563095Z/mechanistic.json
+Soft DON contact restraints,3S3J,0,0,tools/docking/mechanistic_search/2026-12-18_00-34-44.563095Z/mechanistic.json
+Staged DON heads + GPU peptide sampling,2Q3Z,5,5,tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/anchored.json
+Staged DON heads + GPU peptide sampling,3S3J,0,1,tools/docking/anchored_search/2026-12-18_00-47-11.523290Z/anchored.json

@@ -1,0 +1,12 @@
+{
+  "entry": "9BC2",
+  "retrieved_at_utc": "2026-12-18T00:49:21.464797+00:00",
+  "files": {
+    "cif": {
+      "url": "https://files.rcsb.org/download/9BC2.cif",
+      "bytes": 620611,
+      "sha256": "38c70c4829ac3a5e9cf9ea803e218481c8ddc66f6ce241d53edfc1f416cf9051"
+    }
+  },
+  "pdb_download": "Not provided by RCSB (HTTP 404); mmCIF is authoritative"
+}

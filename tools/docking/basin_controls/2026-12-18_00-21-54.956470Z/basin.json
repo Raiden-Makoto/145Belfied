@@ -1,0 +1,366 @@
+{
+  "status": "complete",
+  "script_sha256": "93f4369b157b872932af13a08500dac319342ec0621c89d150373c44fdc9c68b",
+  "hypothesis": "Can frozen-geometry inputs approach the reference, and does the original objective retain that pose?",
+  "settings": {
+    "fit": "least_squares reference-coordinate residual; 300 evaluations per start; 5 existing best-sampled starts per target",
+    "refinement": {
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "max_passes": 6,
+      "score_tolerance_kcal_mol": 0.01,
+      "movement_tolerance_angstrom": 0.02,
+      "seed": [
+        101,
+        1101,
+        2101
+      ]
+    }
+  },
+  "cases": [
+    {
+      "entry": "2Q3Z",
+      "fits": [
+        {
+          "entry": "2Q3Z",
+          "seed": 11,
+          "source_pose_index": 45,
+          "source_rmsd_angstrom": 1.4455149926262914,
+          "best_fit_rmsd_angstrom": 0.5163817877642858,
+          "fit_converged": true,
+          "function_evaluations": 19,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_11_reference_fit.pdbqt"
+        },
+        {
+          "entry": "2Q3Z",
+          "seed": 23,
+          "source_pose_index": 14,
+          "source_rmsd_angstrom": 1.5943957636306223,
+          "best_fit_rmsd_angstrom": 0.5558762259772244,
+          "fit_converged": true,
+          "function_evaluations": 27,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_23_reference_fit.pdbqt"
+        },
+        {
+          "entry": "2Q3Z",
+          "seed": 37,
+          "source_pose_index": 45,
+          "source_rmsd_angstrom": 1.789852174760194,
+          "best_fit_rmsd_angstrom": 0.6915581115915856,
+          "fit_converged": true,
+          "function_evaluations": 40,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_37_reference_fit.pdbqt"
+        },
+        {
+          "entry": "2Q3Z",
+          "seed": 53,
+          "source_pose_index": 44,
+          "source_rmsd_angstrom": 1.7993214923480823,
+          "best_fit_rmsd_angstrom": 0.8829966481424059,
+          "fit_converged": true,
+          "function_evaluations": 29,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_53_reference_fit.pdbqt"
+        },
+        {
+          "entry": "2Q3Z",
+          "seed": 71,
+          "source_pose_index": 10,
+          "source_rmsd_angstrom": 1.6800007022448595,
+          "best_fit_rmsd_angstrom": 0.5479590153337489,
+          "fit_converged": true,
+          "function_evaluations": 26,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_71_reference_fit.pdbqt"
+        }
+      ],
+      "best_fit_rmsd_angstrom": 0.5163817877642858,
+      "refined_rmsd_angstrom": 0.8228672816566783,
+      "refinement_converged": true,
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -19.08,
+          "output_score": -20.26,
+          "ligand_movement_angstrom": 0.46746911412494613,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/seed_11_reference_fit.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -20.26,
+          "output_score": -20.73,
+          "ligand_movement_angstrom": 0.26391854551720856,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/refined_1.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -20.73,
+          "output_score": -20.87,
+          "ligand_movement_angstrom": 0.09038501452972938,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/refined_2.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_3"
+        },
+        {
+          "pass": 4,
+          "input_score": -20.88,
+          "output_score": -20.92,
+          "ligand_movement_angstrom": 0.056569709733885254,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/refined_3.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_4"
+        },
+        {
+          "pass": 5,
+          "input_score": -20.92,
+          "output_score": -20.99,
+          "ligand_movement_angstrom": 0.05586460397755717,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/refined_4.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_5"
+        },
+        {
+          "pass": 6,
+          "input_score": -20.99,
+          "output_score": -21.01,
+          "ligand_movement_angstrom": 0.033307622373166056,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/refined_5.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/refinement/pass_6"
+        }
+      ],
+      "best_existing_total_score_kcal_mol": -23.46,
+      "continued_history": [
+        {
+          "pass": 1,
+          "input_score": -21.01,
+          "output_score": -21.1,
+          "ligand_movement_angstrom": 0.07619990723721413,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/poses/reference_fit_refined.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -21.1,
+          "output_score": -21.11,
+          "ligand_movement_angstrom": 0.041895332155326266,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/refined_1.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -21.11,
+          "output_score": -21.12,
+          "ligand_movement_angstrom": 0.03982810135436678,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/refined_2.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_3"
+        },
+        {
+          "pass": 4,
+          "input_score": -21.12,
+          "output_score": -21.13,
+          "ligand_movement_angstrom": 0.07110421527018387,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/refined_3.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_4"
+        },
+        {
+          "pass": 5,
+          "input_score": -21.13,
+          "output_score": -21.15,
+          "ligand_movement_angstrom": 0.05123074140276746,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/refined_4.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_5"
+        },
+        {
+          "pass": 6,
+          "input_score": -21.15,
+          "output_score": -21.15,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/refined_5.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/2Q3Z/raw/continued/pass_6"
+        }
+      ],
+      "continued_max_passes": 24,
+      "final_rmsd_angstrom": 0.8491541037609912,
+      "final_score_kcal_mol": -21.15
+    },
+    {
+      "entry": "3S3J",
+      "fits": [
+        {
+          "entry": "3S3J",
+          "seed": 11,
+          "source_pose_index": 25,
+          "source_rmsd_angstrom": 2.7835009320124984,
+          "best_fit_rmsd_angstrom": 0.6012400564272591,
+          "fit_converged": true,
+          "function_evaluations": 25,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_11_reference_fit.pdbqt"
+        },
+        {
+          "entry": "3S3J",
+          "seed": 23,
+          "source_pose_index": 21,
+          "source_rmsd_angstrom": 2.1809358966484917,
+          "best_fit_rmsd_angstrom": 0.39802542695515214,
+          "fit_converged": true,
+          "function_evaluations": 38,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_23_reference_fit.pdbqt"
+        },
+        {
+          "entry": "3S3J",
+          "seed": 37,
+          "source_pose_index": 34,
+          "source_rmsd_angstrom": 2.7899557563253987,
+          "best_fit_rmsd_angstrom": 0.6011850795392175,
+          "fit_converged": true,
+          "function_evaluations": 25,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_37_reference_fit.pdbqt"
+        },
+        {
+          "entry": "3S3J",
+          "seed": 53,
+          "source_pose_index": 44,
+          "source_rmsd_angstrom": 2.661818901177958,
+          "best_fit_rmsd_angstrom": 0.6542438996555421,
+          "fit_converged": true,
+          "function_evaluations": 38,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_53_reference_fit.pdbqt"
+        },
+        {
+          "entry": "3S3J",
+          "seed": 71,
+          "source_pose_index": 44,
+          "source_rmsd_angstrom": 1.045159566540048,
+          "best_fit_rmsd_angstrom": 0.4542876257964962,
+          "fit_converged": true,
+          "function_evaluations": 16,
+          "path": "tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_71_reference_fit.pdbqt"
+        }
+      ],
+      "best_fit_rmsd_angstrom": 0.39802542695515214,
+      "refined_rmsd_angstrom": 0.74214317955809,
+      "refinement_converged": true,
+      "history": [
+        {
+          "pass": 1,
+          "input_score": -15.86,
+          "output_score": -19.74,
+          "ligand_movement_angstrom": 0.5428136939760498,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/seed_23_reference_fit.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -19.74,
+          "output_score": -19.75,
+          "ligand_movement_angstrom": 0.04341249853784555,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/refined_1.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -19.75,
+          "output_score": -19.85,
+          "ligand_movement_angstrom": 0.05707949164491932,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/refined_2.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_3"
+        },
+        {
+          "pass": 4,
+          "input_score": -19.85,
+          "output_score": -19.89,
+          "ligand_movement_angstrom": 0.03223721281101767,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/refined_3.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_4"
+        },
+        {
+          "pass": 5,
+          "input_score": -19.89,
+          "output_score": -19.93,
+          "ligand_movement_angstrom": 0.06892714296071613,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/refined_4.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_5"
+        },
+        {
+          "pass": 6,
+          "input_score": -19.93,
+          "output_score": -20.1,
+          "ligand_movement_angstrom": 0.17665475613140919,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/refined_5.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/refinement/pass_6"
+        }
+      ],
+      "best_existing_total_score_kcal_mol": -21.72,
+      "continued_history": [
+        {
+          "pass": 1,
+          "input_score": -20.1,
+          "output_score": -20.36,
+          "ligand_movement_angstrom": 0.20390976255660864,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/poses/reference_fit_refined.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_1"
+        },
+        {
+          "pass": 2,
+          "input_score": -20.36,
+          "output_score": -20.43,
+          "ligand_movement_angstrom": 0.056518817325308876,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_1.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_2"
+        },
+        {
+          "pass": 3,
+          "input_score": -20.43,
+          "output_score": -20.44,
+          "ligand_movement_angstrom": 0.05541335677915508,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_2.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_3"
+        },
+        {
+          "pass": 4,
+          "input_score": -20.44,
+          "output_score": -20.51,
+          "ligand_movement_angstrom": 0.0746450635429427,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_3.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_4"
+        },
+        {
+          "pass": 5,
+          "input_score": -20.51,
+          "output_score": -20.52,
+          "ligand_movement_angstrom": 0.02216449648441088,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_4.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_5"
+        },
+        {
+          "pass": 6,
+          "input_score": -20.52,
+          "output_score": -20.55,
+          "ligand_movement_angstrom": 0.02680438175037383,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_5.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_6"
+        },
+        {
+          "pass": 7,
+          "input_score": -20.55,
+          "output_score": -20.56,
+          "ligand_movement_angstrom": 0.031567013983640674,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_6.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_7"
+        },
+        {
+          "pass": 8,
+          "input_score": -20.56,
+          "output_score": -20.56,
+          "ligand_movement_angstrom": 0.0345774423291542,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_7.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_8"
+        },
+        {
+          "pass": 9,
+          "input_score": -20.56,
+          "output_score": -20.58,
+          "ligand_movement_angstrom": 0.025839326354969976,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_8.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_9"
+        },
+        {
+          "pass": 10,
+          "input_score": -20.58,
+          "output_score": -20.58,
+          "ligand_movement_angstrom": 0.03071492310717047,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_9.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_10"
+        },
+        {
+          "pass": 11,
+          "input_score": -20.58,
+          "output_score": -20.61,
+          "ligand_movement_angstrom": 0.016095676481817065,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_10.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_11"
+        },
+        {
+          "pass": 12,
+          "input_score": -20.61,
+          "output_score": -20.61,
+          "ligand_movement_angstrom": 0.0,
+          "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/refined_11.pdbqt --ffile tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/engine_inputs/grids/receptor_rigid.maps.fld --loadxml tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/zero.xml --nrun 1 --psize 150 --ngen 1 --nev 2500000 --lsit 300 --mrat 0 --crat 0 --lsrat 100 --heuristics 0 --autostop 0 --seed 101,1101,2101 --rlige 1 --resnam tools/docking/basin_controls/2026-12-18_00-21-54.956470Z/3S3J/raw/continued/pass_12"
+        }
+      ],
+      "continued_max_passes": 24,
+      "final_rmsd_angstrom": 0.8155976176800059,
+      "final_score_kcal_mol": -20.61
+    }
+  ],
+  "scope": "Reference-informed diagnostic controls only; fitted poses must never become blind benchmark inputs",
+  "interpretation": "A fit below 2 A proves reachability; a failed local fit does not prove impossibility. Stability is local, not a global optimality claim."
+}

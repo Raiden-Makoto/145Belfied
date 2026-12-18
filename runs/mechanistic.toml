@@ -1,0 +1,15 @@
+# DON-specific hypothesis fixed before its first search.
+# Receptor/steric ranking plus protein-derived catalytic-contact eligibility.
+output_base = "tools/docking/mechanistic_search"
+seeds = [11, 23, 37, 53, 71]
+
+[search]
+random_starts = 50
+hops = 30
+max_iterations = 350
+max_evaluations = 600
+
+[evaluation]
+rmsd_threshold_angstrom = 2.0
+distinct_pose_rmsd_angstrom = 2.0
+minimum_successful_seeds = 4

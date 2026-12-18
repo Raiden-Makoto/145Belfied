@@ -300,6 +300,20 @@ def main():
 
 
 if __name__ == "__main__":
+    import argparse
+    active_path=ROOT/'tools/docking/active_reference.json'
+    active=json.loads(active_path.read_text())['entry'] if active_path.exists() else '2Q3Z'
+    parser=argparse.ArgumentParser(description='Prepare the selected validated reference; historical DON preparation remains selectable.')
+    parser.add_argument('--target',choices=['2Q3Z','9BC2'],default=active)
+    args=parser.parse_args()
+    if args.target=='9BC2':
+        from prepare_michael_reference import main as prepare_selected
+        try:
+            prepare_selected()
+        except Exception as error:
+            print(redact_paths(type(error).__name__+': '+str(error)))
+            sys.exit(1)
+        sys.exit(0)
     try:
         main()
     except Exception as error:

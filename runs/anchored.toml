@@ -1,0 +1,16 @@
+# DON-specific staged docking. Reactive-head poses are derived from protein contacts.
+output_base = "tools/docking/anchored_search"
+seeds = [11, 23, 37, 53, 71]
+head_library_starts = 160
+head_library_size = 12
+head_distinct_rmsd_angstrom = 0.25
+runs_per_head = 5
+max_evaluations = 2500000
+max_generations = 42000
+population_size = 150
+local_search_iterations = 300
+
+[evaluation]
+rmsd_threshold_angstrom = 2.0
+distinct_pose_rmsd_angstrom = 2.0
+minimum_successful_seeds = 4
