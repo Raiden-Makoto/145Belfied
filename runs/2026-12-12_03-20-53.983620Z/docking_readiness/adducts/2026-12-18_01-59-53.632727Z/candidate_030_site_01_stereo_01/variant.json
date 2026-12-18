@@ -1,0 +1,21 @@
+{
+  "candidate_index": "30",
+  "parent_smiles": "C=CC(=O)N(CCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+  "screening_review_flags": "brenk",
+  "parent_molecule_chembl_id": "CHEMBL6162972",
+  "parent_activity_id": "29189738",
+  "parent_assay_chembl_id": "CHEMBL6115455",
+  "chemistry_approved": false,
+  "docking_performed": false,
+  "variant_id": "candidate_030_site_01_stereo_01",
+  "site_count": 1,
+  "site_number": 1,
+  "site_atom_indices": "[0, 1, 2, 3]",
+  "new_stereocenter_indices": "[]",
+  "unspecified_parent_indices": "[]",
+  "product_smiles": "CCSCCC(=O)N(CCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+  "mapped_product_smiles": "[CH2:1]([CH2:2][C:3](=[O:4])[N:5]([CH2:6][CH2:7][CH2:8][C:9](=[O:10])[N:11]1[CH2:12][CH2:13][N:14]([C:15](=[O:16])[C:17]23[CH2:18][CH:19]4[CH2:20][CH:21]([CH2:22][CH:23]([CH2:24]4)[CH2:25]2)[CH2:26]3)[CH2:27][CH2:28]1)[CH:29]1[CH2:30][CH2:31]1)[S:34][CH2:33][CH3:32]",
+  "review_reasons": "",
+  "status": "preparation_failed",
+  "error": "No checked independent conformer: minimization_not_converged, 3D_stereochemistry_mismatch, 3D_stereochemistry_mismatch"
+}

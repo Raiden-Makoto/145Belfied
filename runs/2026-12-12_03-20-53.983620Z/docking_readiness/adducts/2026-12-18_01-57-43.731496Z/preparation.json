@@ -1,0 +1,34 @@
+{
+  "status": "invalid_preparation",
+  "created_at_utc": "2026-12-18_01-57-43.731496Z",
+  "reference": "9BC2",
+  "input_sha256": {
+    "runs/2026-12-12_03-20-53.983620Z/screening_candidates.csv": "f129981491b6e0483877e913bf8b84e5f2d27270bc8ecfd80dfc8ef244eaea16",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/warhead_review.json": "976be058dc667bf420d37c92c3085ed881fea1f68f79d49554a7f82a4d66261b",
+    "runs/adducts.toml": "0e8692363d848ff5e7247960f352bfdda7e0c790f583998a35b5f2ebfacf5be6",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/protein_H.pdb": "ce90fa178a709043b3f81455d24a9d88fd64f0873bfb343fbd4187775046af43",
+    "scripts/docking/prepare_candidate_adducts.py": "0abef02dfaeffba42fa00c93a465cf8f975526afc21be19192a40871c96d70ca"
+  },
+  "configuration": {
+    "run_dir": "runs/2026-12-12_03-20-53.983620Z",
+    "geometry": {
+      "random_seed": 11,
+      "embedding_attempts": 3,
+      "minimization_iterations": 3000
+    }
+  },
+  "rdkit_version": "2026.09.3",
+  "method_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308545/",
+  "assumptions": [
+    "Neutral keto thioether product; no reactivity or binding claim",
+    "Input protonation/tautomer retained; no pH-state enumeration",
+    "Cysteine CA/CB/SG cap follows validated tethered model",
+    "Only new stereocenters enumerated; unspecified parent centers held",
+    "Existing screening flags retained; no automatic chemistry approval"
+  ],
+  "docking_performed": false,
+  "candidates_excluded": 0,
+  "reason": "Stopped before any prepared variants: atom maps caused artificial cage stereocenters during enumeration. Corrected by unmapped chemical stereoperception; regression test added."
+}

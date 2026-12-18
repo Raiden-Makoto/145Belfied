@@ -807,3 +807,40 @@ The 39 structural motif matches still require reaction-site/adduct review,
 including any new stereocenters, before docking. The other 15 candidates need
 separate binding-mode/reactivity assessment. Existing review flags are retained;
 this step neither docks nor excludes generated structures.
+
+## Candidate adduct preparation
+
+Run the preparation phase through R, using the existing docking Conda environment:
+
+```sh
+Rscript scripts/docking/prepare_candidate_adducts.r
+```
+
+`runs/adducts.toml` selects the generation run and conformer settings. Each
+invocation writes a timestamped directory under the run's
+`docking_readiness/adducts/`, with `adduct_review.csv`, `product_hypotheses.sdf`,
+and a hashed `preparation.json`. Each product retains the parent candidate,
+assay provenance, original review flags, reaction-site atom indices, and an
+explicit mapping for the three added cysteine anchor atoms. Reference receptor
+and grid files stay shared with 9BC2 rather than being copied per candidate.
+
+The first completed preparation created **49 site/stereoisomer product
+hypotheses for 39 candidates**. Of these, **32 inputs covering 25 candidates**
+have independently embedded, minimized SDF and tethered PDBQT files. These pass
+graph/stereochemistry roundtrip, fixed-amide, and unique reaction-site checks.
+No observed ligand coordinates seed their conformations; only protein CA/CB
+anchors set the coordinate frame.
+
+The other **17 hypotheses covering 14 candidates** are held for unspecified
+parent stereochemistry, multiple possible addition sites, or a non-amide
+acceptor requiring review beyond the validated amide reference. Their 2D
+products are retained without generating docking inputs. The 15 candidates
+without this motif remain in the separate reactivity review. New stereocenters
+are enumerated; unspecified parent stereochemistry is not silently assigned.
+
+These are neutral keto-thioether hypotheses with input protonation/tautomers
+retained. Existing alerts, product chemistry, and protonation still need review;
+`prepared_pending_chemistry_review` is not approval or evidence of binding.
+No candidate docking or affinity ranking has been performed.
+
+[Preparation results and review queue](runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/report.md)

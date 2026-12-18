@@ -1,0 +1,247 @@
+[
+  {
+    "rdkit_index": 0,
+    "atom_map_number": 1,
+    "role": "ligand",
+    "parent_atom_index": 0,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 1,
+    "atom_map_number": 2,
+    "role": "ligand",
+    "parent_atom_index": 1,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 2,
+    "atom_map_number": 3,
+    "role": "ligand",
+    "parent_atom_index": 2,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 3,
+    "atom_map_number": 4,
+    "role": "ligand",
+    "parent_atom_index": 3,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 4,
+    "atom_map_number": 5,
+    "role": "ligand",
+    "parent_atom_index": 4,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 5,
+    "atom_map_number": 6,
+    "role": "ligand",
+    "parent_atom_index": 5,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 6,
+    "atom_map_number": 7,
+    "role": "ligand",
+    "parent_atom_index": 6,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 7,
+    "atom_map_number": 8,
+    "role": "ligand",
+    "parent_atom_index": 7,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 8,
+    "atom_map_number": 9,
+    "role": "ligand",
+    "parent_atom_index": 8,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 9,
+    "atom_map_number": 10,
+    "role": "ligand",
+    "parent_atom_index": 9,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 10,
+    "atom_map_number": 11,
+    "role": "ligand",
+    "parent_atom_index": 10,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 11,
+    "atom_map_number": 12,
+    "role": "ligand",
+    "parent_atom_index": 11,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 12,
+    "atom_map_number": 13,
+    "role": "ligand",
+    "parent_atom_index": 12,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 13,
+    "atom_map_number": 14,
+    "role": "ligand",
+    "parent_atom_index": 13,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 14,
+    "atom_map_number": 15,
+    "role": "ligand",
+    "parent_atom_index": 14,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 15,
+    "atom_map_number": 16,
+    "role": "ligand",
+    "parent_atom_index": 15,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 16,
+    "atom_map_number": 17,
+    "role": "ligand",
+    "parent_atom_index": 16,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 17,
+    "atom_map_number": 18,
+    "role": "ligand",
+    "parent_atom_index": 17,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 18,
+    "atom_map_number": 19,
+    "role": "ligand",
+    "parent_atom_index": 18,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 19,
+    "atom_map_number": 20,
+    "role": "ligand",
+    "parent_atom_index": 19,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 20,
+    "atom_map_number": 21,
+    "role": "ligand",
+    "parent_atom_index": 20,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 21,
+    "atom_map_number": 22,
+    "role": "ligand",
+    "parent_atom_index": 21,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 22,
+    "atom_map_number": 23,
+    "role": "ligand",
+    "parent_atom_index": 22,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 23,
+    "atom_map_number": 24,
+    "role": "ligand",
+    "parent_atom_index": 23,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 24,
+    "atom_map_number": 25,
+    "role": "ligand",
+    "parent_atom_index": 24,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 25,
+    "atom_map_number": 26,
+    "role": "ligand",
+    "parent_atom_index": 25,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 26,
+    "atom_map_number": 27,
+    "role": "ligand",
+    "parent_atom_index": 26,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 27,
+    "atom_map_number": 28,
+    "role": "ligand",
+    "parent_atom_index": 27,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 28,
+    "atom_map_number": 29,
+    "role": "ligand",
+    "parent_atom_index": 28,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 29,
+    "atom_map_number": 30,
+    "role": "ligand",
+    "parent_atom_index": 29,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 30,
+    "atom_map_number": 31,
+    "role": "ligand",
+    "parent_atom_index": 30,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 31,
+    "atom_map_number": 32,
+    "role": "ligand",
+    "parent_atom_index": 31,
+    "anchor_name": ""
+  },
+  {
+    "rdkit_index": 32,
+    "atom_map_number": 33,
+    "role": "cysteine_anchor",
+    "parent_atom_index": null,
+    "anchor_name": "CA"
+  },
+  {
+    "rdkit_index": 33,
+    "atom_map_number": 34,
+    "role": "cysteine_anchor",
+    "parent_atom_index": null,
+    "anchor_name": "CB"
+  },
+  {
+    "rdkit_index": 34,
+    "atom_map_number": 35,
+    "role": "cysteine_anchor",
+    "parent_atom_index": null,
+    "anchor_name": "SG"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "candidate_index": "9",
+  "parent_smiles": "CCN(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C(=O)C=CC(C)=CC(=O)O",
+  "screening_review_flags": "brenk",
+  "parent_molecule_chembl_id": "CHEMBL6160356",
+  "parent_activity_id": "29189737",
+  "parent_assay_chembl_id": "CHEMBL6115455",
+  "chemistry_approved": false,
+  "docking_performed": false,
+  "variant_id": "candidate_009_site_02_stereo_02",
+  "site_count": 2,
+  "site_number": 2,
+  "site_atom_indices": "[28, 30, 31, 32]",
+  "new_stereocenter_indices": "[28]",
+  "unspecified_parent_indices": "[]",
+  "product_smiles": "CCS[C@](C)(C=CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CC(=O)O",
+  "mapped_product_smiles": "[CH3:1][CH2:2][N:3]([CH2:4][C:5](=[O:6])[N:7]1[CH2:8][CH2:9][N:10]([C:11](=[O:12])[C:13]23[CH2:14][CH:15]4[CH2:16][CH:17]([CH2:18][CH:19]([CH2:20]4)[CH2:21]2)[CH2:22]3)[CH2:23][CH2:24]1)[C:25](=[O:26])[CH:27]=[CH:28][C@:29]([CH3:30])([CH2:31][C:32](=[O:33])[OH:34])[S:37][CH2:36][CH3:35]",
+  "review_reasons": "multiple_reaction_sites;non_amide_Michael_acceptor",
+  "status": "held_for_review"
+}

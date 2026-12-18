@@ -1,0 +1,35 @@
+{
+  "candidate_index": "52",
+  "parent_smiles": "CCC(=O)N(C/C=C/C(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+  "screening_review_flags": "brenk",
+  "parent_molecule_chembl_id": "CHEMBL6162972",
+  "parent_activity_id": "29189738",
+  "parent_assay_chembl_id": "CHEMBL6115455",
+  "chemistry_approved": false,
+  "docking_performed": false,
+  "variant_id": "candidate_052_site_01_stereo_02",
+  "site_count": 1,
+  "site_number": 1,
+  "site_atom_indices": "[6, 7, 8, 9]",
+  "new_stereocenter_indices": "[6]",
+  "unspecified_parent_indices": "[]",
+  "product_smiles": "CCS[C@@H](CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CN(C(=O)CC)C1CC1",
+  "mapped_product_smiles": "[CH3:1][CH2:2][C:3](=[O:4])[N:5]([CH2:6][C@H:7]([CH2:8][C:9](=[O:10])[N:11]1[CH2:12][CH2:13][N:14]([C:15](=[O:16])[C:17]23[CH2:18][CH:19]4[CH2:20][CH:21]([CH2:22][CH:23]([CH2:24]4)[CH2:25]2)[CH2:26]3)[CH2:27][CH2:28]1)[S:34][CH2:33][CH3:32])[CH:29]1[CH2:30][CH2:31]1",
+  "review_reasons": "",
+  "status": "prepared_pending_chemistry_review",
+  "geometry_checks": {
+    "embedding_seed": 11,
+    "mmff_converged": true,
+    "amide_angles_degrees": [
+      174.99979702009816,
+      1.4994882154842317,
+      0.9250364975698333
+    ],
+    "previous_attempt_failures": [],
+    "graph_and_stereo_roundtrip": true,
+    "all_amides_rigid": true,
+    "unique_tether_site": true,
+    "sdf_sha256": "776b4d243eb1120b357808295a08a5a756200c3a45c97b7c2664cd7a2782f3fc",
+    "pdbqt_sha256": "e4caefdf94221246120af02320454803594ed5590a91c3883172511c381065c4"
+  }
+}

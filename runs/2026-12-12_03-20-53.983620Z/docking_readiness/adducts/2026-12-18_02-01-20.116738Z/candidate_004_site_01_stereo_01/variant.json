@@ -1,0 +1,20 @@
+{
+  "candidate_index": "4",
+  "parent_smiles": "C=CC(=O)NCC(=O)NCCCCNC(=O)C12CC(O)CC(C1)C2",
+  "screening_review_flags": "brenk;unspecified_stereochemistry",
+  "parent_molecule_chembl_id": "CHEMBL6169296",
+  "parent_activity_id": "29189730",
+  "parent_assay_chembl_id": "CHEMBL6115455",
+  "chemistry_approved": false,
+  "docking_performed": false,
+  "variant_id": "candidate_004_site_01_stereo_01",
+  "site_count": 1,
+  "site_number": 1,
+  "site_atom_indices": "[0, 1, 2, 3]",
+  "new_stereocenter_indices": "[]",
+  "unspecified_parent_indices": "[18]",
+  "product_smiles": "CCSCCC(=O)NCC(=O)NCCCCNC(=O)C12CC(O)CC(C1)C2",
+  "mapped_product_smiles": "[CH2:1]([CH2:2][C:3](=[O:4])[NH:5][CH2:6][C:7](=[O:8])[NH:9][CH2:10][CH2:11][CH2:12][CH2:13][NH:14][C:15](=[O:16])[C:17]12[CH2:18][CH:19]([OH:20])[CH2:21][CH:22]([CH2:23]1)[CH2:24]2)[S:27][CH2:26][CH3:25]",
+  "review_reasons": "unspecified_parent_stereochemistry",
+  "status": "held_for_review"
+}

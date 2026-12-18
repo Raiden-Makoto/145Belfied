@@ -1,0 +1,21 @@
+{
+  "candidate_index": "12",
+  "parent_smiles": "O=C(/C=C/C(F)(F)F)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+  "screening_review_flags": "brenk",
+  "parent_molecule_chembl_id": "CHEMBL6149222",
+  "parent_activity_id": "29189731",
+  "parent_assay_chembl_id": "CHEMBL6115455",
+  "chemistry_approved": false,
+  "docking_performed": false,
+  "variant_id": "candidate_012_site_01_stereo_02",
+  "site_count": 1,
+  "site_number": 1,
+  "site_atom_indices": "[3, 2, 1, 0]",
+  "new_stereocenter_indices": "[3]",
+  "unspecified_parent_indices": "[]",
+  "product_smiles": "CCS[C@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+  "mapped_product_smiles": "[O:1]=[C:2]([CH2:3][C@H:4]([C:5]([F:6])([F:7])[F:8])[S:37][CH2:36][CH3:35])[NH:9][CH2:10][C:11](=[O:12])[N:13]1[CH2:14][CH2:15][C:16]2([CH2:17][CH2:18]1)[CH2:19][CH2:20][N:21]([C:22](=[O:23])[C:24]13[CH2:25][CH:26]4[CH2:27][CH:28]([CH2:29][CH:30]([CH2:31]4)[CH2:32]1)[CH2:33]3)[CH2:34]2",
+  "review_reasons": "",
+  "status": "preparation_failed",
+  "error": "No checked independent conformer: 3D_stereochemistry_mismatch, 3D_stereochemistry_mismatch, 3D_stereochemistry_mismatch"
+}

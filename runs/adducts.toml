@@ -1,0 +1,7 @@
+run_dir = "runs/2026-12-12_03-20-53.983620Z"
+
+[geometry]
+random_seed = 11
+embedding_attempts = 3
+embedding_max_iterations = 100
+minimization_iterations = 3000

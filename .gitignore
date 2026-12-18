@@ -36,3 +36,5 @@ tools/docking/anchored_preflight/
 tools/9BC2/redocking/raw/
 tools/9BC2/redocking/grids/
 tools/9BC2/validation/*/raw/
+## Candidate preparation retains products and checks, but not tool logs.
+runs/*/docking_readiness/adducts/*/*/docking_input/raw/
