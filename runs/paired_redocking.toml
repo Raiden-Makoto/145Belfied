@@ -1,0 +1,9 @@
+source_refinement = "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z"
+output_base = "runs/2026-12-12_03-20-53.983620Z/paired_redocking"
+search_config = "runs/redocking.toml"
+evaluation_config = "runs/candidate_docking.toml"
+seeds = [5003, 5101, 5209, 5303, 5413]
+candidate_runs_per_seed = 50
+native_runs_per_seed = 50
+per_job_timeout_seconds = 1200
+max_preparation_frame_error_angstrom = 0.01

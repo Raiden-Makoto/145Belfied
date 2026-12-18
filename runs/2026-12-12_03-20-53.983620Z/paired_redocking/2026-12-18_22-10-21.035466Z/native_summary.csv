@@ -1,0 +1,4 @@
+variant_id,gate,top5_recovered_seeds,first_ranked_recovered_seeds,first_ranked_rmsd_A
+baseline,passed,5,5,"{""minimum"": 1.3455840906420518, ""median"": 1.3489501566786302, ""maximum"": 1.3522632867056363}"
+mm_30,passed,5,5,"{""minimum"": 1.33883590320097, ""median"": 1.3438355125494794, ""maximum"": 1.348520644195819}"
+mp0,passed,5,5,"{""minimum"": 1.3434918110464207, ""median"": 1.3475989398906463, ""maximum"": 1.349993101727384}"

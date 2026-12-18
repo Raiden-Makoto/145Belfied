@@ -48,3 +48,6 @@ runs/*/docking_ensemble_runs/*/*/raw/
 runs/*/receptor_sensitivity/*/receptors/*/grids/
 runs/*/receptor_sensitivity/*/receptors/*/raw/
 runs/*/receptor_sensitivity/*/variants/*/*/raw/
+
+runs/*/paired_redocking/*/inputs/*/raw/
+runs/*/paired_redocking/*/variants/*/*/raw/

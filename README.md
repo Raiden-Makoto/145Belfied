@@ -195,7 +195,12 @@ families remain reproducible. Candidate 53 stereo 01 retains its original
 family across all receptors. The subsequent restrained test lowers 6/39 stereo 01 core 02’s median
 capped-adduct penalty from 18.6 to 9.9 kcal/mol while retaining its geometric
 Gln276 contact in all 15 primary endpoints. This is bounded local feasibility;
-independent redocking of the checked refined/control pair is next.
+fresh-seed redocking of the checked refined/control pair is complete. Native controls
+recover 5/5 under all three receptors. Refined-input family/contact recovery
+is first-ranked in 5/5, 5/5 and 4/5 seeds, and top-five family recovery is 5/5
+throughout. Its post-docking median penalty is about 15.4–15.5 versus 18.0
+kcal/mol for the matched control; the original 9.9 kcal/mol refined penalty
+does not survive fully. One competing winner contacts repaired Glu329 atoms.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -1195,9 +1200,55 @@ Rscript scripts/docking/report_core02_refinement.r runs/2026-12-12_03-20-53.9836
 The paired exports contain the median eligible baseline primary endpoint
 (seed 1511), selected without a contact restraint, and its matched unrefined
 heavy geometry. Both preserve candidate-6/39 provenance and the fixed covalent
-frame. They still need Meeko preparation and independent graph/frame/contact
-checks; no docking score has been assigned to the refined geometry.
+frame. The paired experiment below now checks preparation and fresh-seed
+recovery of those exports.
 
-Next, re-prepare and redock the refined representative alongside the matched
-unrefined geometry and native controls to test independent recovery of the
-lower-deformation Gln276 family.
+## Fresh-seed redocking of the refined/control pair
+
+The matched 6/39 stereo 01 inputs were re-prepared with Meeko and independently
+checked for graph/stereochemistry, covalent tether, rigid amides, original
+receptor frame and actual polar-H Gln276 geometry. Meeko's uniform tether
+rotation was reversed with a proper rigid transform; internal fit errors were
+below 0.001 Å and final frame errors below 0.0013 Å. Atom types, charges and
+torsion definitions are identical between the two prepared inputs.
+
+`runs/paired_redocking.toml` fixes five fresh paired seeds and 50 searches per
+seed/input/receptor. All **2,250 GPU searches** are complete: 750 native controls
+and 1,500 candidate searches under the baseline and two existing Glu329 models.
+All native models recover 5/5; all 1,500 candidate poses pass chemistry/geometry
+QC and the existing severe-overlap screen. Docking uses ordinary stochastic
+torsion search without a prior population or contact/position restraints.
+Frozen ring, amide and bond geometry remains pose-derived, so this is recovery
+conditional on the two input geometries, rather than independent generation of
+the full molecular geometry or experimental pose validation.
+
+| Input | Baseline family/contact top1 | mm_30 top1 | mp0 top1 | Top-five family, all receptors | Median post-docking MMFF penalty |
+|---|---:|---:|---:|---:|---|
+| Refined | 5/5 | 5/5 | 4/5 | 5/5 each | 15.4–15.5 kcal/mol |
+| Matched unrefined | 5/5 | 5/5 | 5/5 | 5/5 each | about 18.0 kcal/mol |
+
+The refined pair meets the predeclared 4/5 recovery requirement. Its one `mp0`
+first-ranked exception (seed 5101) contacts repaired Glu329 atoms, loses the
+Gln276 contact and has a 32.5 kcal/mol intrinsic penalty. The target family is
+ranked second, just 0.06 kcal/mol behind, with its contact retained and a
+15.4 kcal/mol penalty. This is a local ranking sensitivity; it remains reported.
+
+The median paired winner penalty difference is −2.63 kcal/mol (range −3.11 to
++14.45, including the competing winner). Refinement retains a smaller intrinsic
+advantage after docking, but its prepared 9.9 kcal/mol penalty rebounds.
+Hydrogen-only diagnostics fix every docked heavy atom and use the same sampled
+reference; these values are neither binding energies nor added to docking scores.
+
+```sh
+Rscript scripts/docking/redock_refined_pair.r
+Rscript scripts/docking/report_paired_redocking.r runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z
+```
+
+The first command starts a new timestamped experiment; the second only
+regenerates analysis of the completed run.
+
+[Paired recovery findings, provenance, contacts, strain and figures](runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/report.md)
+
+Next, compare the recovered 6/39 family with candidate 53 stereo 01 using the
+completed recovery, observed-contact and strain evidence, then update the
+shortlist with an explicit priority and remaining limitations.
