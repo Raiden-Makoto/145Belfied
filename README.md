@@ -184,7 +184,10 @@ adduct shows the closest agreement across preparations, with a cutoff-sensitive
 relationship to the pilot. The results do not support selecting compounds by
 raw docking score. A checked ensemble now contains 32 new conformations and
 12 historical controls across the six products. Its balanced 3,250-search
-candidate/native comparison is prepared but has not been executed.
+candidate/native comparison is complete: the fresh native control passes 5/5
+and all 3,000 candidate poses pass chemistry/geometry QC and the severe-overlap
+screen. Only candidate 53 stereo 01 retains the shared leading family across
+both new geometry panels; the other five remain geometry/sampling sensitive.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -975,9 +978,49 @@ as controls. Independent artifact validation checks all 44 inputs, their source
 hashes, stereochemistry, amide assignments, anchors and rigid-amide exports.
 Four focused tests verify symmetry reduction, core comparison and budget allocation.
 
-The next step is to execute the balanced 9BC2 comparison: 3,000 candidate
-searches plus a 250-search native control. Preparation has not launched docking.
+The balanced 9BC2 comparison has now completed 3,000 candidate searches plus a
+250-search native control. The preparation script itself does not launch docking.
 The panel truncates additional sampled core clusters and does not establish
 complete conformer coverage, binding affinity or causal isolation of one geometry variable.
 
 [Ensemble preparation, validation and docking plan](runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/report.md)
+
+
+## Balanced ensemble docking
+
+```sh
+Rscript scripts/docking/dock_ligand_ensemble.r
+```
+
+`runs/ensemble_docking.toml` selects the frozen ensemble plan and shared search
+settings. The runner executes the five fresh native-control jobs first and
+requires the original 4/5 top-five, 2 Å recovery gate before starting candidates.
+It uses the existing Conda environment and Apple M3 Pro OpenCL GPU. Each unique
+adduct receives 100 searches per seed across five seeds, balanced by amide
+assignment and then input member. Native controls add 250 searches: **225 jobs,
+3,250 searches total**. Resume an interrupted batch with `--resume <run-directory>`.
+
+Analyze a completed run without launching docking:
+
+```sh
+Rscript scripts/docking/report_ensemble_docking.r runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z
+```
+
+The completed run passes native recovery 5/5, with first-ranked RMSD
+1.34–1.35 Å. All 3,000 candidate poses pass the existing chemistry, geometry and
+severe-overlap checks. Pooled leading-family support reaches at least 4/5 seeds
+for five products, but only **candidate 53 stereo 01** retains a shared leading
+family in both new geometry panels (5/5 seeds each). This is finite-panel pose
+consistency, not affinity or pose-accuracy validation. The other five products
+remain geometry/sampling sensitive. Individual amide states can have recurring
+families even when their pooled score ranking changes.
+
+Candidate 6/39 stereo 01 and candidate 53 stereo 02 have pooled winners contacting
+rebuilt Glu329 atoms in 5/5 seeds. The next step is a Glu329 side-chain sensitivity
+comparison for those families, retaining families without rebuilt-atom contacts
+as comparisons and rechecking native recovery for every receptor variant.
+Candidate 53 remains the bulkier comparison group; its score does not establish
+higher affinity. Raw engine logs are ignored by Git; checked poses, QC tables,
+figures and provenance manifests are retained.
+
+[Ensemble docking results and contact audit](runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs/2026-12-18_16-16-16.689977Z/report.md)

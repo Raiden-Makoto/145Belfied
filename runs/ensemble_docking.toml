@@ -1,0 +1,5 @@
+ensemble = "runs/2026-12-12_03-20-53.983620Z/docking_ensembles/2026-12-18_16-01-53.201425Z/ensemble.json"
+search_config = "runs/redocking.toml"
+evaluation_config = "runs/candidate_docking.toml"
+output_base = "runs/2026-12-12_03-20-53.983620Z/docking_ensemble_runs"
+per_job_timeout_seconds = 1200
