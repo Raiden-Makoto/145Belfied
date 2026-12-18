@@ -1,0 +1,4 @@
+cluster,representative_seed,representative_pose_index,best_score_kcal_mol,seed_support_top5,seed_support_top1,top5_members,no_severe_overlap_members
+1,11,10,-12.93,3,3,3,3
+2,11,1,-11.29,5,2,5,5
+3,11,5,-11.09,2,0,2,2

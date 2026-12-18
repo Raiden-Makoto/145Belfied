@@ -1,0 +1,14 @@
+review = "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/reviews/2026-12-18_02-19-32.377243Z/summary.json"
+search_config = "runs/redocking.toml"
+output_base = "runs/2026-12-12_03-20-53.983620Z/docking"
+# Explicit exploratory budget; all other search settings come from the native benchmark.
+runs_per_seed = 10
+per_seed_timeout_seconds = 1200
+
+[evaluation]
+distinct_pose_rmsd_angstrom = 2.0
+top_poses_per_seed = 5
+severe_vdw_overlap_angstrom = 1.0
+max_anchor_movement_angstrom = 0.01
+max_covalent_bond_change_angstrom = 0.03
+max_rigid_amide_change_degrees = 1.0

@@ -175,7 +175,9 @@ folder overwrites that folder's `generated.csv`.
 The class-matched **9BC2 Michael-adduct benchmark passes 5/5 seeds**, including
 first-ranked recovery at 1.34–1.35 Å. Shared preparation/redocking defaults now
 select 9BC2. Candidate motif review finds 39 carbonyl-Michael matches (38
-acrylamide-like) and no DON-like structures; all 54 candidates remain undocked.
+acrylamide-like) and no DON-like structures. The reviewed exploratory pilot has
+docked 16 candidates represented by 21 variants / 19 unique adduct products;
+the other 38 candidates remain deferred or on a separate-method route.
 See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
@@ -841,14 +843,14 @@ are enumerated; unspecified parent stereochemistry is not silently assigned.
 These are neutral keto-thioether hypotheses with input protonation/tautomers
 retained. Existing alerts, product chemistry, and protonation still need review;
 `prepared_pending_chemistry_review` is not approval or evidence of binding.
-No candidate docking or affinity ranking has been performed.
+The preparation phase itself performs no candidate docking or affinity ranking.
 
 [Preparation results and review queue](runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/report.md)
 
 The subsequent chemistry review recommends **16 candidates / 21 variants for
 consideration in a first pilot**, defers 23 candidates for preparation/chemistry
-work, and retains 15 on the separate-method route. This recommendation does not
-authorize docking. The review catches additional protonation, relative ring
+work, and retains 15 on the separate-method route. The subsequent exploratory
+pilot uses this reviewed set. The review catches additional protonation, relative ring
 stereochemistry, frozen-amide rotamer, and ring-closure issues beyond the initial
 file-validity checks. Original prepared inputs remain unchanged.
 
@@ -857,3 +859,34 @@ Rscript scripts/docking/review_candidate_adducts.r
 ```
 
 [Chemistry review, candidate decisions, and structure sheets](runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/reviews/2026-12-18_02-19-32.377243Z/report.md)
+
+## Exploratory candidate docking against 9BC2
+
+The first pilot completed **950 searches: 19 unique adduct products × five
+seeds × ten searches**, using AutoDock-GPU v1.6 on the Apple M3 Pro OpenCL
+device. These products represent all **21 reviewed variants / 16 candidates**.
+Candidates 6 and 39 produce identical saturated products after reaction removes
+their alkene geometry, so each shared product was docked once while retaining
+both provenance links. The 23 deferred and 15 separate-method candidates were
+not included.
+
+```sh
+Rscript scripts/docking/dock_candidates.r
+```
+
+`runs/candidate_docking.toml` selects the chemistry review and explicitly sets
+the ten-search exploratory budget; other search settings and seeds come from
+the shared `runs/redocking.toml`. Receptor/grid files remain shared with the
+passed 9BC2 native benchmark. The runner verifies hashes before execution and
+saves each completed job under a timestamped `docking/` directory in the
+generation run. Use `--resume <run-directory>` for interrupted execution or
+`--analyze-only <run-directory>` to reanalyze existing engine results.
+
+All 950 reconstructed poses passed graph, stereochemistry, anchor, covalent
+bond, rigid-amide, and map-boundary checks. None exceeded the configured severe
+heavy-atom overlap cutoff. These checks do not establish native pose accuracy:
+candidate crystal poses are unknown. Cross-seed clustering uses fixed-frame,
+symmetry-corrected RMSD within each product, without superposition. Scores and
+pose consistency remain separate from generation NLL and biological potency.
+
+[Exploratory results, seed consistency, pose files, and score-variability figure](runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/report.md)

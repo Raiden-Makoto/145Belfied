@@ -1,0 +1,3364 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-18T02:29:24.738170+00:00",
+  "authorization": "User authorized exploratory docking of the reviewed pilot set; deferred candidates excluded from execution",
+  "configuration": {
+    "review": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/reviews/2026-12-18_02-19-32.377243Z/summary.json",
+    "search_config": "runs/redocking.toml",
+    "output_base": "runs/2026-12-12_03-20-53.983620Z/docking",
+    "runs_per_seed": 10,
+    "per_seed_timeout_seconds": 1200,
+    "evaluation": {
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "top_poses_per_seed": 5,
+      "severe_vdw_overlap_angstrom": 1.0,
+      "max_anchor_movement_angstrom": 0.01,
+      "max_covalent_bond_change_angstrom": 0.03,
+      "max_rigid_amide_change_degrees": 1.0
+    },
+    "reference_preparation": "tools/9BC2/redocking",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "search": {
+      "runs_per_seed": 10,
+      "max_evaluations": 2500000,
+      "max_generations": 42000,
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "heuristics": false,
+      "autostop": false
+    }
+  },
+  "input_sha256": {
+    "runs/candidate_docking.toml": "1617ac577190ae6ee3d2609a93930e77871f98eec813faa647af6cbba9be8def",
+    "runs/redocking.toml": "7bf5393a6bc9f95adf50c75c17f136de518924dae645bd06ad2fb25363300b6a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/reviews/2026-12-18_02-19-32.377243Z/summary.json": "d3c8d5ddc6ee769d64b3d5604e25890feec7a05213bb9faefa540ab076094288",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/preparation.json": "6481e1f4267d84f1fd31ae5d83ab05cc4b49b542b7beb409ea6de291fe151028",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "scripts/docking/dock_candidates.py": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "tools/9BC2/redocking/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "tools/9BC2/redocking/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "tools/9BC2/redocking/grids/receptor_rigid.A.map": "7b0874ae9b32047db8560ea845ed3ac876760241d9039ed651682735aa4be332",
+    "tools/9BC2/redocking/grids/receptor_rigid.B.map": "4cc8c99bad74d53f412097b60f79a3ba6eb55e21c0d89048eb4cb344cc06b1f0",
+    "tools/9BC2/redocking/grids/receptor_rigid.Br.map": "d9b95e1018f1dbcb960ed8438f1ab0cffead18f5ab85fd520ff3fa2fe791212f",
+    "tools/9BC2/redocking/grids/receptor_rigid.C.map": "92f1c0d6d4bb987daff4229795005b4a81a6f8b34de6d60109676bd84c953233",
+    "tools/9BC2/redocking/grids/receptor_rigid.Cl.map": "b6d8bbf02929cdd79c2dd37f5648ca4ce0afc87d5386ff1c4fe227f9e806375d",
+    "tools/9BC2/redocking/grids/receptor_rigid.F.map": "3d0e4dbb9d73a6e4e4164c80d9164687f714067bee92b03729d0a38ecea79a6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.HD.map": "c4cabdba0951f160a4f6d11415bcdb4b1dabf560fa0825d9f89a8b4bce4407fc",
+    "tools/9BC2/redocking/grids/receptor_rigid.I.map": "953a9aaae835a0a2340aacfd338479964f42be2cf6873ff9e7623a0b8900e796",
+    "tools/9BC2/redocking/grids/receptor_rigid.N.map": "13cf1c850e342788a98562a6801dc042ab476b0928259c08906256ff6417c02e",
+    "tools/9BC2/redocking/grids/receptor_rigid.NA.map": "4be064ec2f487e9544db23c0a9c0d38105149ad0435588bc99d51fc4b737ca39",
+    "tools/9BC2/redocking/grids/receptor_rigid.OA.map": "8c754f9fad63ac363ec28d0d29b20dfbc1cdbb7146a610968ad89b9763542f19",
+    "tools/9BC2/redocking/grids/receptor_rigid.P.map": "8ae7a6fda1aff511401ada8a22c6c184618a73cbe035216daa41dc0db8a2b7dc",
+    "tools/9BC2/redocking/grids/receptor_rigid.S.map": "bf2d79b4d08384fca2e8ef1aca34058589326d4f0b56755a9ed48a0184da6743",
+    "tools/9BC2/redocking/grids/receptor_rigid.SA.map": "0e0f603bab0e026fe262bee34201a91bfec174318aeffc4383b8189cd966f21e",
+    "tools/9BC2/redocking/grids/receptor_rigid.Si.map": "68ec0049d1ba7e1bd89171c7e06aeeaf3a67aa4fbd7b837979078d450bcacfe3",
+    "tools/9BC2/redocking/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "tools/9BC2/redocking/grids/receptor_rigid.e.map": "ee1e978d860abcc9500f2a3c2a95ed3a77910d649c77ffbc939a5346de670b6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "tools/AutoDock-GPU/bin/autodock_gpu": "8787489e84f0e6f602cc50b5dfaab19c63744a90400521f8f31cf4d800cd8519",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_start.sdf": "5576846c7b9c1d55ea5eead2c2d4dd9d849640b135e71822ff30a53a787cb43a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "e2520e72a7c42ee16677cfd78dae4965826169fc3e23bcfabccc4a85d4929275",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_start.sdf": "f734890e6ad7e161942180efd4e0c64f1b8f21ee65e718500ee8ba001933400d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "a96ff5666c80d7298b9581df8603e24213f4c59038c5e8f8edc555079a5fab8f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_start.sdf": "610d8b503f8fc93b9ae4fb91b49fc33f5701510523dacf1436eb201c2f47100c",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "1e4a1056b8e00a729e73c69b1817c4f34731438ae7f1714a1d995cab0c973d0a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_start.sdf": "f9a6f42a5093b722fbffc4427f9c9bb480325567ff21b80691122cb2c05c390d",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "ed991b5278e96bdd426f325a5d0448b6fe8dd3705a026088b6a970d75c7063c5",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_start.sdf": "e1e2e63610bcdd0086728dc2647c0013443462080096551210965a68c6ae0d93",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "0007825c301bea9a23f63cfe537b46a5049d1bf3af42b64f6d8bde24cc5630ee",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_start.sdf": "8bf756dbd72cd9760d0e8ded6e5ba482c2ff26765693b69e1179ffdbb5310566",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "2cf1c1d4a43579b7a7a57e00b7c0b1f0e735c6f59f1ec4e4e072b04a2ef70a37",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_start.sdf": "40008d0174f17af011876e20d7fb27bf5a8cb749ba38400606700db7bd527456",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "fa431d5330f2ae0874e7dd0e1d629cb65a51b6ea17b6cef47496251d0c61cf59",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_start.sdf": "43b1aa57ffb8c651e44c5d7a7eba40836240166138100b5aca976b8d42ba3d0f",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "b9e818f9f29f5da80122931b017135fd50f5f71472574fec2cb24cb4fc13fc6a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_start.sdf": "2a11f98ff128f4cb2026c24e901baf3c1d61fac2b49f62b1707ce293087f1801",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "c3196e86d7b100c0925fb6b712106a0349c62681496d589319c894c917167cf1",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_start.sdf": "6b98d45e2f27cb7bb548d5c4ec3768ce843b591b37c43fdd69c2311c5088b9e9",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "8a5d41a09376f40b37cc34faed74d9c379385d93e19a7868f7ab9d5cc7591732",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_start.sdf": "2ee6f9ae689cec8deddda8c9efd1a65a7b95840458fa5696f23ee71279f45ef8",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "d753185abb1d77d537f2c9e410ab5c37e8fe388bb289134b18b20c11df9c5c97",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_start.sdf": "62e5c4404e47404fd08b69cc2a414bb919a20fb9fea32b38a9d97ac0326bc3ab",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "d9f158c52c809a0804b9688ab0b1382b1b19c834cd5ff612d151b0bc112751d4",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_start.sdf": "062bdc01c8698a972c1d8c344a5d735565a84aa0390a6d111dc79ae3e69b84f8",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "1d165198517cfa24cf5492b510bdb6d1923ac414615aedeb22c078d712ec10bb",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_start.sdf": "0f5ce78ee7b46699e8b46b396649910ce654109fef4bdc67c56054de4a68d7ea",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "a63c5ece1b2b0ad8524fe03a352272eec3a6c3785d41e4beb1d580b60332542e",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_start.sdf": "6b7e17ed462bee1b3d8a6fbd9df6c938c35602c24498901e3972e7d20dcffbff",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "ee32b64056310d12e7cd8fb6846d8f0a24add786bb6e78df446b504452a4bddf",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_start.sdf": "776b4d243eb1120b357808295a08a5a756200c3a45c97b7c2664cd7a2782f3fc",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "e4caefdf94221246120af02320454803594ed5590a91c3883172511c381065c4",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_start.sdf": "899eb74cfdf507d84fd8eed35cce5cc14fcb507b3d376434c27b998bd0b1b79a",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "f8521ceca1e02e0d0d2db8134d613d3d3dd58989f24ac85fe84537e15a5b44c0",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_start.sdf": "17f46aa22827577c738b642503f32f1f8d2c3f8bb8128b456058edc662430634",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt": "5e793c10bc30086974b3732b443fd1129488c4b03c19755de20e5ec0184afabd",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_start.sdf": "5f2cfe0e6025628964c9e5b9996adf62db2aa191803a6c85959bdd2448f73b61",
+    "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt": "7285d4b16ec9c07081b8e0072c701224ab957153660d5a89c944ce168b7ebb09"
+  },
+  "execution_script_sha256": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+  "products": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2)C(F)(F)F",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 34,
+      "site_atom_indices": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CC(C)C",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 15,
+          "variant_id": "candidate_015_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 30,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "canonical_product_smiles": "CCCCCN(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C(=O)CCSCC",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 21,
+          "variant_id": "candidate_021_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)NCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 28,
+          "variant_id": "candidate_028_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 27,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)NCC(=O)N1CCC[C@H](C(=O)C23CC4CC(CC(C4)C2)C3)C1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 29,
+          "variant_id": "candidate_029_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 26,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)N(CCCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 30,
+          "variant_id": "candidate_030_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)NCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)C[C@@H]1C",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 32,
+          "variant_id": "candidate_032_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 27,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)C1CCCC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 41,
+          "variant_id": "candidate_041_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)Cc1ccc(C(C)C)cc1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 42,
+          "variant_id": "candidate_042_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 36,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)NCC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)C[C@H]1C",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 44,
+          "variant_id": "candidate_044_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 27,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)N(CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CC1CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 48,
+          "variant_id": "candidate_048_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 30,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CN(C(=O)CC)C1CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)CN(C(=O)CC)C1CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 31,
+      "site_atom_indices": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "canonical_product_smiles": "CCS[C@@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "canonical_product_smiles": "CCS[C@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "ligand_heavy_atoms": 35,
+      "site_atom_indices": [
+        27,
+        26,
+        24,
+        25
+      ]
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "canonical_product_smiles": "CCSCCC(=O)NCC(=O)N1CCN(C(=O)[C@@](C)(O)C23CC4CC(CC(C4)C2)C3)CC1",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input",
+      "aliases": [
+        {
+          "candidate_index": 55,
+          "variant_id": "candidate_055_site_01_stereo_01"
+        }
+      ],
+      "ligand_heavy_atoms": 29,
+      "site_atom_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "executions": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.32
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.334
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.329
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.331
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.338
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_02/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.33
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_02/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.354
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_02/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.291
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_02/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.345
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_006_site_01_stereo_02/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.488
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.84
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.976
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.969
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.975
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 5.063
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_02/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.919
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_02/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.981
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_02/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 5.104
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_02/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 5.105
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_012_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_012_site_01_stereo_02/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.993
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_015_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.208
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_015_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.075
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_015_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.1
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_015_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.147
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_015_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_015_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.08
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_021_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.788
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_021_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.765
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_021_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.782
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_021_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.73
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_021_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_021_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.773
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_028_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 3.92
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_028_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 3.95
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_028_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 3.931
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_028_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 3.94
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_028_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_028_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 3.949
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_029_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 3.953
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_029_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 3.972
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_029_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 3.891
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_029_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 3.949
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_029_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_029_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 3.876
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_030_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.564
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_030_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.511
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_030_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.582
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_030_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.658
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_030_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_030_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.509
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_032_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 3.808
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_032_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 3.867
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_032_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 3.763
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_032_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 3.888
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_032_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_032_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 3.975
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_041_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.491
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_041_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.379
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_041_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.393
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_041_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.26
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_041_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_041_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.271
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_042_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 5.721
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_042_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 5.582
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_042_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 5.545
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_042_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 5.503
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_042_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_042_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 5.466
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_044_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 3.76
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_044_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 3.748
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_044_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 3.819
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_044_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 3.733
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_044_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_044_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 3.711
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_048_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.071
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_048_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.156
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_048_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.047
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_048_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.086
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_048_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_048_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.073
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.19
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.17
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.202
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.193
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.14
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_02/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.222
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_02/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.234
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_02/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.211
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_02/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.176
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_052_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_052_site_01_stereo_02/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.17
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.98
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.991
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.983
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.979
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.976
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_02/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 5.017
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_02/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.999
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_02/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 5.028
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_02/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.985
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_02/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_053_site_01_stereo_02/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.987
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "seed": 11,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 11,1011,2011 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_055_site_01_stereo_01/raw/seed_11",
+      "exit_code": 0,
+      "elapsed_seconds": 4.349
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "seed": 23,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 23,1023,2023 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_055_site_01_stereo_01/raw/seed_23",
+      "exit_code": 0,
+      "elapsed_seconds": 4.451
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "seed": 37,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 37,1037,2037 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_055_site_01_stereo_01/raw/seed_37",
+      "exit_code": 0,
+      "elapsed_seconds": 4.396
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "seed": 53,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 53,1053,2053 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_055_site_01_stereo_01/raw/seed_53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.34
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "seed": 71,
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_055_site_01_stereo_01/docking_input/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 10 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 71,1071,2071 --resnam runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/candidate_055_site_01_stereo_01/raw/seed_71",
+      "exit_code": 0,
+      "elapsed_seconds": 4.328
+    }
+  ],
+  "candidate_count": 16,
+  "variant_records": 21,
+  "unique_products": 19,
+  "planned_searches": 950,
+  "interpretation": "Exploratory pose/score screen only. No candidate native RMSD, validated affinity ranking, or potency prediction.",
+  "model_limits": [
+    "No experimental reactivity, stability, binding or candidate pKa measurements",
+    "No selected assay pH; microstate recommendations are conditional",
+    "No candidate docking, receptor-fit assessment, potency ranking or exclusion",
+    "Single frozen amide/conformer model per stereoisomer; pilot status does not establish conformational completeness",
+    "Dependent adamantane bridgehead descriptors retained as topology-fixed audit entries, not independently enumerated",
+    "Rigid repaired 9BC2 receptor, His335 HIP, no waters or pH-state enumeration",
+    "Clashes use heavy-atom vdW overlap >1 A, excluding covalently linked Cys277; counts are review flags",
+    "Consensus counts top-five distinct poses per seed within the same product, without superposition",
+    "Ten searches per seed; native redocking budget and accuracy gate are not applied to candidates"
+  ],
+  "product_results": [
+    {
+      "product_id": "candidate_006_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_01"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -11.53,
+      "best_no_severe_overlap_score_kcal_mol": -11.53,
+      "median_seed_best_score_kcal_mol": -11.52,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.52
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.53
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.51
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -11.53
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.51
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 23,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -11.53,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 9,
+          "best_score_kcal_mol": -10.88,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 23,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -10.72,
+          "seed_support_top5": 2,
+          "seed_support_top1": 0,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 23,
+          "representative_pose_index": 9,
+          "best_score_kcal_mol": -10.48,
+          "seed_support_top5": 2,
+          "seed_support_top1": 0,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_006_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 6,
+          "variant_id": "candidate_006_site_01_stereo_02"
+        },
+        {
+          "candidate_index": 39,
+          "variant_id": "candidate_039_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -10.86,
+      "best_no_severe_overlap_score_kcal_mol": -10.86,
+      "median_seed_best_score_kcal_mol": -10.86,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.85
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.86
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -10.86,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -11.48,
+      "best_no_severe_overlap_score_kcal_mol": -11.48,
+      "median_seed_best_score_kcal_mol": -11.48,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.48
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -11.48,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_012_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 12,
+          "variant_id": "candidate_012_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 34,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -10.92,
+      "best_no_severe_overlap_score_kcal_mol": -10.92,
+      "median_seed_best_score_kcal_mol": -10.92,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.92
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.92
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.91
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.92
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -10.91
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 9,
+          "best_score_kcal_mol": -10.92,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_015_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 15,
+          "variant_id": "candidate_015_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 30,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.95,
+      "best_no_severe_overlap_score_kcal_mol": -12.95,
+      "median_seed_best_score_kcal_mol": -12.93,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.86
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.94
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.93
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.84
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 5,
+          "best_score_kcal_mol": -12.95
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 71,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -12.95,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 53,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -11.76,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 11,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -10.79,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 11,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -10.74,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 5,
+          "representative_seed": 71,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -10.52,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 6,
+          "representative_seed": 71,
+          "representative_pose_index": 9,
+          "best_score_kcal_mol": -10.35,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_021_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 21,
+          "variant_id": "candidate_021_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -13.29,
+      "best_no_severe_overlap_score_kcal_mol": -13.29,
+      "median_seed_best_score_kcal_mol": -13.26,
+      "best_score_cluster_seed_support_top5": 4,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.02
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -13.27
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -13.29
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -13.05
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 5,
+          "best_score_kcal_mol": -13.26
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 37,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -13.29,
+          "seed_support_top5": 4,
+          "seed_support_top1": 4,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 71,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -12.59,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 23,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -12.03,
+          "seed_support_top5": 5,
+          "seed_support_top1": 1,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 23,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -11.42,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 5,
+          "representative_seed": 53,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -11.39,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        },
+        {
+          "cluster": 6,
+          "representative_seed": 11,
+          "representative_pose_index": 9,
+          "best_score_kcal_mol": -11.34,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_028_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 28,
+          "variant_id": "candidate_028_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 27,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.04,
+      "best_no_severe_overlap_score_kcal_mol": -12.04,
+      "median_seed_best_score_kcal_mol": -12.04,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.04
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.03
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.04
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.04
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 23,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -12.04,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 37,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -11.84,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 37,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -11.05,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 53,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -9.72,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 5,
+          "representative_seed": 23,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -9.55,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_029_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 29,
+          "variant_id": "candidate_029_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 26,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -13.74,
+      "best_no_severe_overlap_score_kcal_mol": -13.74,
+      "median_seed_best_score_kcal_mol": -13.74,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.74
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.74
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.74
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.74
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.74
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -13.74,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 53,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -13.12,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 71,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -12.08,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_030_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 30,
+          "variant_id": "candidate_030_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.85,
+      "best_no_severe_overlap_score_kcal_mol": -12.85,
+      "median_seed_best_score_kcal_mol": -12.54,
+      "best_score_cluster_seed_support_top5": 1,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.99
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.85
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.54
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.57
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.36
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 23,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -12.85,
+          "seed_support_top5": 1,
+          "seed_support_top1": 1,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 53,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -12.57,
+          "seed_support_top5": 5,
+          "seed_support_top1": 3,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 23,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -12.01,
+          "seed_support_top5": 5,
+          "seed_support_top1": 1,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 71,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -11.74,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_032_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 32,
+          "variant_id": "candidate_032_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 27,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.14,
+      "best_no_severe_overlap_score_kcal_mol": -12.14,
+      "median_seed_best_score_kcal_mol": -12.14,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.14
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.14
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.14
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -12.14
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.14
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -12.14,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 23,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -9.67,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_041_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 41,
+          "variant_id": "candidate_041_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.55,
+      "best_no_severe_overlap_score_kcal_mol": -12.55,
+      "median_seed_best_score_kcal_mol": -12.54,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.54
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.53
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.55
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.55
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.88
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 37,
+          "representative_pose_index": 8,
+          "best_score_kcal_mol": -12.55,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -11.04,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 71,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -10.6,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 11,
+          "representative_pose_index": 4,
+          "best_score_kcal_mol": -10.52,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_042_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 42,
+          "variant_id": "candidate_042_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 36,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -13.65,
+      "best_no_severe_overlap_score_kcal_mol": -13.65,
+      "median_seed_best_score_kcal_mol": -13.64,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.64
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.64
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.65
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.64
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.64
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 37,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -13.65,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 37,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -12.36,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_044_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 44,
+          "variant_id": "candidate_044_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 27,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -10.83,
+      "best_no_severe_overlap_score_kcal_mol": -10.83,
+      "median_seed_best_score_kcal_mol": -10.82,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -10.83
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -10.82
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -10.8
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -10.81
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -10.83
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -10.83,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 37,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -9.98,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 23,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -9.54,
+          "seed_support_top5": 4,
+          "seed_support_top1": 0,
+          "top5_members": 4,
+          "no_severe_overlap_members": 4
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 23,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -9.49,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_048_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 48,
+          "variant_id": "candidate_048_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 30,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.89,
+      "best_no_severe_overlap_score_kcal_mol": -12.89,
+      "median_seed_best_score_kcal_mol": -11.85,
+      "best_score_cluster_seed_support_top5": 2,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.87
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.97
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -11.85
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -10.96
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.89
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 71,
+          "representative_pose_index": 8,
+          "best_score_kcal_mol": -12.89,
+          "seed_support_top5": 2,
+          "seed_support_top1": 1,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 3,
+          "best_score_kcal_mol": -11.87,
+          "seed_support_top5": 2,
+          "seed_support_top1": 2,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 11,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -11.18,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 23,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -10.97,
+          "seed_support_top5": 5,
+          "seed_support_top1": 2,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 5,
+          "representative_seed": 37,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -10.55,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.74,
+      "best_no_severe_overlap_score_kcal_mol": -12.74,
+      "median_seed_best_score_kcal_mol": -12.74,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.73
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.74
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.74
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.74
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.74
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 23,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -12.74,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -12.1,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 11,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -11.74,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_052_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 52,
+          "variant_id": "candidate_052_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 31,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.6,
+      "best_no_severe_overlap_score_kcal_mol": -12.6,
+      "median_seed_best_score_kcal_mol": -12.59,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.59
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.6
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.59
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.59
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 4,
+          "best_score_kcal_mol": -12.59
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 23,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -12.6,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 23,
+          "representative_pose_index": 6,
+          "best_score_kcal_mol": -12.42,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 71,
+          "representative_pose_index": 8,
+          "best_score_kcal_mol": -11.97,
+          "seed_support_top5": 1,
+          "seed_support_top1": 0,
+          "top5_members": 1,
+          "no_severe_overlap_members": 1
+        },
+        {
+          "cluster": 4,
+          "representative_seed": 11,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -11.58,
+          "seed_support_top5": 3,
+          "seed_support_top1": 0,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -13.88,
+      "best_no_severe_overlap_score_kcal_mol": -13.88,
+      "median_seed_best_score_kcal_mol": -13.88,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.88
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.88
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.88
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.88
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -13.88
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 2,
+          "best_score_kcal_mol": -13.88,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_053_site_01_stereo_02",
+      "aliases": [
+        {
+          "candidate_index": 53,
+          "variant_id": "candidate_053_site_01_stereo_02"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 35,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -13.66,
+      "best_no_severe_overlap_score_kcal_mol": -13.66,
+      "median_seed_best_score_kcal_mol": -13.66,
+      "best_score_cluster_seed_support_top5": 5,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -13.66
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 7,
+          "best_score_kcal_mol": -13.66,
+          "seed_support_top5": 5,
+          "seed_support_top1": 5,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -13.41,
+          "seed_support_top5": 5,
+          "seed_support_top1": 0,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        }
+      ]
+    },
+    {
+      "product_id": "candidate_055_site_01_stereo_01",
+      "aliases": [
+        {
+          "candidate_index": 55,
+          "variant_id": "candidate_055_site_01_stereo_01"
+        }
+      ],
+      "status": "complete",
+      "ligand_heavy_atoms": 29,
+      "seeds_completed": 5,
+      "poses": 50,
+      "chemistry_geometry_valid_poses": 50,
+      "no_severe_overlap_poses": 50,
+      "best_score_kcal_mol": -12.93,
+      "best_no_severe_overlap_score_kcal_mol": -12.93,
+      "median_seed_best_score_kcal_mol": -12.06,
+      "best_score_cluster_seed_support_top5": 3,
+      "largest_cluster_seed_support_top5": 5,
+      "best_pose_severe_receptor_overlap_pairs": 0,
+      "seed_results": [
+        {
+          "seed": 11,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 3,
+          "best_score_kcal_mol": -12.93
+        },
+        {
+          "seed": 23,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 1,
+          "best_score_kcal_mol": -11.29
+        },
+        {
+          "seed": 37,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.06
+        },
+        {
+          "seed": 53,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -12.9
+        },
+        {
+          "seed": 71,
+          "status": "complete",
+          "error": "",
+          "poses": 10,
+          "chemistry_geometry_valid_poses": 10,
+          "no_severe_overlap_poses": 10,
+          "distinct_poses": 2,
+          "best_score_kcal_mol": -11.28
+        }
+      ],
+      "clusters": [
+        {
+          "cluster": 1,
+          "representative_seed": 11,
+          "representative_pose_index": 10,
+          "best_score_kcal_mol": -12.93,
+          "seed_support_top5": 3,
+          "seed_support_top1": 3,
+          "top5_members": 3,
+          "no_severe_overlap_members": 3
+        },
+        {
+          "cluster": 2,
+          "representative_seed": 11,
+          "representative_pose_index": 1,
+          "best_score_kcal_mol": -11.29,
+          "seed_support_top5": 5,
+          "seed_support_top1": 2,
+          "top5_members": 5,
+          "no_severe_overlap_members": 5
+        },
+        {
+          "cluster": 3,
+          "representative_seed": 11,
+          "representative_pose_index": 5,
+          "best_score_kcal_mol": -11.09,
+          "seed_support_top5": 2,
+          "seed_support_top1": 0,
+          "top5_members": 2,
+          "no_severe_overlap_members": 2
+        }
+      ]
+    }
+  ],
+  "analysis_script_sha256": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+  "output_sha256": {
+    "variant_summary.csv": "ea9271ee22898876c6274e35db1e16ded1bd1a1c044e4366a925a67a3b10275d",
+    "candidate_006_site_01_stereo_01/cluster_metrics.csv": "b51769058383b42b1e248db9eba6818816b5f608cc576f4c86790a1ef9dc3d0f",
+    "candidate_006_site_01_stereo_01/analysis.json": "61ae0e670adbd5015d9f19270c98c8106ff906a2ce57c9f4e54fe96c4e217184",
+    "candidate_006_site_01_stereo_01/seed_metrics.csv": "139e71a60c5d40f5c07504d73670380d393625a08f107d097a0cee4d3ede59ee",
+    "candidate_006_site_01_stereo_01/pose_metrics.csv": "ad33272b12dc519983931e06b637e1eafb0c390d185bdc5cc3a6688c965fed5c",
+    "candidate_006_site_01_stereo_01/poses/seed_37_top5.sdf": "d14f15b65f297ffebf1eb991337e10348f90a908f661f91d2f19ced3e9e7caa1",
+    "candidate_006_site_01_stereo_01/poses/seed_23_top5.sdf": "a650aa612f83088a303eba48f7d0fe97d0c479d142f3c2f6b2c7dbf6ba3e0987",
+    "candidate_006_site_01_stereo_01/poses/seed_11_top5.sdf": "f2fb2a8a918d66ba5b28088c3e0a384ffecda7b9e8e0abdf6757c2cf2d3ff1d6",
+    "candidate_006_site_01_stereo_01/poses/seed_53_top5.sdf": "1570233766b81aceb7412c6ebe979d72e904444ebace29ee0d65a6a59b2d33f3",
+    "candidate_006_site_01_stereo_01/poses/seed_71_top5.sdf": "84bde732952fe5564761aeb959b2d7b615fa7160d208474f08431823d99c4693",
+    "candidate_048_site_01_stereo_01/cluster_metrics.csv": "cb78f28ef89b21f40b3cd09bd3cc6251f4c2a0c0c8909a0ac6d96b760f684f1f",
+    "candidate_048_site_01_stereo_01/analysis.json": "f3934a756fac66500da93751009b7f26608e5730dcce6cda8411394d5849f7ae",
+    "candidate_048_site_01_stereo_01/seed_metrics.csv": "8cbfdfd75bf3e782be37a074f3d288bc69f9f071c3c0b56650054a7ca9f92114",
+    "candidate_048_site_01_stereo_01/pose_metrics.csv": "d302fbdbb6dd50b51da90406802d8f5fdd53af0ac14bbee1cb393a890a346063",
+    "candidate_048_site_01_stereo_01/poses/seed_37_top5.sdf": "76b0770560681ccbf8d4165b7a7607992a14d2f7a061e83604c6fa628f6542dc",
+    "candidate_048_site_01_stereo_01/poses/seed_23_top5.sdf": "876219e58ea30a03785dd79f7f15b380618bc5e3e92ff4a62ebd3ea6e8120626",
+    "candidate_048_site_01_stereo_01/poses/seed_11_top5.sdf": "6ef7ce5b0b002110b1f76cb0539fb83dd7ec02aaebf5103ead6657e6e15d4a6d",
+    "candidate_048_site_01_stereo_01/poses/seed_53_top5.sdf": "d7ca5bf5bb4cc96bab73e63251d96c1f618b8076192aaac730e860e785af3dfd",
+    "candidate_048_site_01_stereo_01/poses/seed_71_top5.sdf": "8fcbf87c31d0374d773c10adb2f9b5e75fbebf946125924e361b0c1f1240aa78",
+    "candidate_032_site_01_stereo_01/cluster_metrics.csv": "52cbff95175c5ecd18e63e9593a57ceca37322e0bd26195f9b31d76b2a7cb2b8",
+    "candidate_032_site_01_stereo_01/analysis.json": "2fd3062a528441929499d1b8f608cc67eaff617fb173f16055d5019ecaffd3d2",
+    "candidate_032_site_01_stereo_01/seed_metrics.csv": "75b1254f3121ad90ed98aec52aa37e63282154638d658d924c15aa72ae1ccfd6",
+    "candidate_032_site_01_stereo_01/pose_metrics.csv": "894d2fa8329da38d67555b096122f1654bf2d5d2a5f8442bc39926473d3ebc2a",
+    "candidate_032_site_01_stereo_01/poses/seed_37_top5.sdf": "4427d615e202b4089aeb7010e4cf4fff81318ac3e5ea3248ef7d91eb2a0ddff3",
+    "candidate_032_site_01_stereo_01/poses/seed_23_top5.sdf": "262d9e936f706ddee1a4194d16ed56fe5febb94bec7990f1ecc45f9645bb400b",
+    "candidate_032_site_01_stereo_01/poses/seed_11_top5.sdf": "7f2c5400ef18961cfea918bf9a81366f57e7df6a9e2f5ad299588a5ebcb75d13",
+    "candidate_032_site_01_stereo_01/poses/seed_53_top5.sdf": "23437139cd338ff971454eedf949d8dfd1d9025943d067009151b45d380324af",
+    "candidate_032_site_01_stereo_01/poses/seed_71_top5.sdf": "1b4501fb30789a26cc3fe3ff7aa5caf4f0f88e42f19bbf441056fda53d7f8c21",
+    "candidate_055_site_01_stereo_01/cluster_metrics.csv": "989ca1faeecbeaddd6bd585baef7cd5aae62e26b0ef3f362eb579f227e678f86",
+    "candidate_055_site_01_stereo_01/analysis.json": "4c0d7d65d23c1b5100127bb8ab33c06bb06731fed8041c34d45d19cea553b6bf",
+    "candidate_055_site_01_stereo_01/seed_metrics.csv": "57ee3f140865d4ba6f65ecd9a228b260d3761c8c5b56bd7ff1eebc351a5f9f14",
+    "candidate_055_site_01_stereo_01/pose_metrics.csv": "a2ddcb34b92e9b59c32059d7827488b6185c161d1c7090b34fbab1834ede1d86",
+    "candidate_055_site_01_stereo_01/poses/seed_37_top5.sdf": "f554e425713ffe20b9dbd0a3e4d1e7a4287b650bc4e6a2e25522eb3de7d3e124",
+    "candidate_055_site_01_stereo_01/poses/seed_23_top5.sdf": "5b6be3950dff0bddb273ad01f312cc3d12dc9fa0a5a68f85868a35a2e3f4943d",
+    "candidate_055_site_01_stereo_01/poses/seed_11_top5.sdf": "5aa35ab2f532db3571a37d1bc27df6658683aee13cf3b15074c91ad4f7592ffa",
+    "candidate_055_site_01_stereo_01/poses/seed_53_top5.sdf": "244a2dabfd0eb330c7238c4844a67a152cebf8944005ea13eef7edb00b41b00b",
+    "candidate_055_site_01_stereo_01/poses/seed_71_top5.sdf": "5e8b93c60847eed9fd73555e098173f4a26c56e01bccb8e31670b3fe3169067f",
+    "candidate_030_site_01_stereo_01/cluster_metrics.csv": "305cd85306d8a56c7a3d6c27539e65233db66f8a9dc43404b22045c404165e47",
+    "candidate_030_site_01_stereo_01/analysis.json": "03369cefc5426c083b642fd0ad538645cbb71ec0d92f0f96a2fdfb4c25a9c56b",
+    "candidate_030_site_01_stereo_01/seed_metrics.csv": "273d18287643490a4cbe05b6c6835a8fc329d4a4605a7feb5e311bc51f910ee5",
+    "candidate_030_site_01_stereo_01/pose_metrics.csv": "9a094f6ae5f6ad4ed931c2e4e4ce0b5557e36da632dccd94c95700083c835019",
+    "candidate_030_site_01_stereo_01/poses/seed_37_top5.sdf": "cdab97f9a0bbc9102440a0ed3519217461ab0fe11c5e024e2e2a6ae13ccd0b3a",
+    "candidate_030_site_01_stereo_01/poses/seed_23_top5.sdf": "bdebc7895ddec81c6c826b3501b8a8709f95250414553cade0b46594d34ccea7",
+    "candidate_030_site_01_stereo_01/poses/seed_11_top5.sdf": "e4a5721a8681fa6404d0f731871af6d4b566d8f098798bafd64be966f2eebd92",
+    "candidate_030_site_01_stereo_01/poses/seed_53_top5.sdf": "18045beab1b7f3447b19772d122e0a2b70898ed79ce93785eda0bf091f23587f",
+    "candidate_030_site_01_stereo_01/poses/seed_71_top5.sdf": "b039a97a680fccbe3184f6a81918ce36a4f9c0860bc9ebabc6bb6524e07d02f0",
+    "candidate_029_site_01_stereo_01/cluster_metrics.csv": "512f991594acddc561ae281ddc8a28757345048463e17414c4f6a5c618fbf266",
+    "candidate_029_site_01_stereo_01/analysis.json": "a78e016a14417732353cfb98f0c9c92f97f6f1a9ae33e8a7a1fe90e45d7d0f38",
+    "candidate_029_site_01_stereo_01/seed_metrics.csv": "c6986288909f4ba9b2cfe0f966510679d0eac600ea4b31ebc6a58f80d89ef55b",
+    "candidate_029_site_01_stereo_01/pose_metrics.csv": "33c0ede64c66232cb81582b29f922f7db9a58323592b9b673c89d2e4e3547859",
+    "candidate_029_site_01_stereo_01/poses/seed_37_top5.sdf": "c7b1e689e7635dc768f1fd42d633a5d48622051d7b6f7f70390126f7db7f8b7b",
+    "candidate_029_site_01_stereo_01/poses/seed_23_top5.sdf": "03d5cfab616287b62a6b6c17240ccbb4145026156698854271f0445e06188a00",
+    "candidate_029_site_01_stereo_01/poses/seed_11_top5.sdf": "d700cc937970dddce5beae0148112288eb7ea6e754a8d025df4b15bb3e59e684",
+    "candidate_029_site_01_stereo_01/poses/seed_53_top5.sdf": "13f2bd6376962b4d9a46afcd4c94fdf98b04970cdc135e4c88b5952f90023c97",
+    "candidate_029_site_01_stereo_01/poses/seed_71_top5.sdf": "0834d3a0de4435fb1593bf762d9e14cb53f6e0569c3482887362e7bcc7fd8931",
+    "candidate_012_site_01_stereo_02/cluster_metrics.csv": "2fd8343da6c3b7fff51aba2ed4bb772afbd83825c31a14bd0e13e65d89c0cb02",
+    "candidate_012_site_01_stereo_02/analysis.json": "36077f84834d41442a07a1006778cea4c056fd83fd5a8739c8bb71adb20eeb68",
+    "candidate_012_site_01_stereo_02/seed_metrics.csv": "c904f72767f022a0119aec14a97ab8d2004059caa0b30051527cbeb4042fed51",
+    "candidate_012_site_01_stereo_02/pose_metrics.csv": "f36626ff587b033b5be0b6bbfca1e3189077adbbd8a80350b885f3a8999c33b5",
+    "candidate_012_site_01_stereo_02/poses/seed_37_top5.sdf": "0aee1fe01d16d5b4cc587ed10cb310402967dd2d3e38ac2619eff4fa7c6b4f36",
+    "candidate_012_site_01_stereo_02/poses/seed_23_top5.sdf": "121dada45b55a220001c7258a7d8c590a8da8cd0cc326bb57ef24852028f25fe",
+    "candidate_012_site_01_stereo_02/poses/seed_11_top5.sdf": "847fd18b7ca72788c3d2ededbbc6739bf7209bf021d079792ee5ff6131cb9c2d",
+    "candidate_012_site_01_stereo_02/poses/seed_53_top5.sdf": "864c61c63892671e2e0d558e37ca7b570de9101604029948424d5550fa148580",
+    "candidate_012_site_01_stereo_02/poses/seed_71_top5.sdf": "d66a148a96f7c68cb17a0f4c7a6e1cc30cdc14f03c15913a4529d5d7a01f48e3",
+    "candidate_053_site_01_stereo_01/cluster_metrics.csv": "0fd808b41c100509d3d1cd4e33a1d0d2902c4c41f1e6899ddae290a44f859bb9",
+    "candidate_053_site_01_stereo_01/analysis.json": "1d94c3a24f4a1ae2b9de5a65afb54088f1806a1b466c69176c93b6e2e086222a",
+    "candidate_053_site_01_stereo_01/seed_metrics.csv": "ccef9a4471a6f1b4dc59da164d9b0bb561932983e8bb2e5fa60eec8fe9f2fb65",
+    "candidate_053_site_01_stereo_01/pose_metrics.csv": "5e5f09778e92783cd890f351d4bbbe05c7038fb2ad805821976ac04b8ab64239",
+    "candidate_053_site_01_stereo_01/poses/seed_37_top5.sdf": "c91ce09ac57acf18f916fd1d42b283891e025a469939715470ee374f2d8824d7",
+    "candidate_053_site_01_stereo_01/poses/seed_23_top5.sdf": "491df986a540518086ab5e40aaf0e3e6f6d590ace40141c7049a56fc338abcc4",
+    "candidate_053_site_01_stereo_01/poses/seed_11_top5.sdf": "6dfda51ee2b2507a5b3bfabc3047ca33f4f1c9aa1561db2b7f78c9757228419a",
+    "candidate_053_site_01_stereo_01/poses/seed_53_top5.sdf": "4bac2ba1e7677f9c34a2814f3b1dc7cd26ea16e102da349597a421116cc6c377",
+    "candidate_053_site_01_stereo_01/poses/seed_71_top5.sdf": "c31211be3c25a6c24149daa848f28438926fe214d991efaea86dcd4a0886a27f",
+    "candidate_028_site_01_stereo_01/cluster_metrics.csv": "b656b3840f7d6f16cc7ca37c6704b0a8e8ad0a6b88a842632aa17526e0fcb073",
+    "candidate_028_site_01_stereo_01/analysis.json": "fd91e3759848f2be1f1b6d346218625a002e652a0883a01df29d7e49d9c44b84",
+    "candidate_028_site_01_stereo_01/seed_metrics.csv": "2d93a26d1867f7e7d67befcc1e6905bf15afae74d2ae0d14a4860f79ae2c6e9e",
+    "candidate_028_site_01_stereo_01/pose_metrics.csv": "cb96cf65f7986488f362c73ec08959a12dd43667d9fbe17fb3043d13dd3b0b84",
+    "candidate_028_site_01_stereo_01/poses/seed_37_top5.sdf": "fc4cb15e19d7971c8aa640dfc411b33746bb46423eb36b489547ba2c67dff1be",
+    "candidate_028_site_01_stereo_01/poses/seed_23_top5.sdf": "be456c728a9daad98495eb7f78375038654586e481f22f226f65cc8d2ca22d2c",
+    "candidate_028_site_01_stereo_01/poses/seed_11_top5.sdf": "45009d57d20846a73e9f50f74092debcc145e38d8d4141f078d19fff56e18f4c",
+    "candidate_028_site_01_stereo_01/poses/seed_53_top5.sdf": "4df41a276a4d206ba9e176ff2b12b352e6443a4a4e720dad24fdcd70039b1e92",
+    "candidate_028_site_01_stereo_01/poses/seed_71_top5.sdf": "8c0a96e85ff3c561ef204fbb40b9a495f6e20f78cce666fca9ac86e7221ed691",
+    "candidate_052_site_01_stereo_01/cluster_metrics.csv": "6187eaa4c225b68cbc49bec752c37bee7baad4e6dd9809aa4e0c24c319d32a81",
+    "candidate_052_site_01_stereo_01/analysis.json": "0173ae5cba791bccd590e299fd44068fb95f795e6788727e93d1b571adb17191",
+    "candidate_052_site_01_stereo_01/seed_metrics.csv": "d72f6d78bfcf392ea5822d72bd1781447eacc2f04e0997b3cf9804f0616c2e4d",
+    "candidate_052_site_01_stereo_01/pose_metrics.csv": "8cf63700467496c13a86c02c2ee97e97821b226264569881edfb2189663e884e",
+    "candidate_052_site_01_stereo_01/poses/seed_37_top5.sdf": "ce5afc5b1d2d491972caa74ac68945392e2c8a87cc12cae4cc61c5d1e88c8cdc",
+    "candidate_052_site_01_stereo_01/poses/seed_23_top5.sdf": "e0a8444bf291f344ee64ddea0cac80dcbf14204b99ff74296993b64b10fb3bdb",
+    "candidate_052_site_01_stereo_01/poses/seed_11_top5.sdf": "33643c297ce05ffb99a206d375112bbb3e66f750b1767778309bf51f3b3884b5",
+    "candidate_052_site_01_stereo_01/poses/seed_53_top5.sdf": "be01352b57538017328ae508121fb87fecb9537659bfc4365d6d3cd6cc216b71",
+    "candidate_052_site_01_stereo_01/poses/seed_71_top5.sdf": "6475a9ce0d8ebfe82dc1fb448687d0beb704074ee2aa274613dee0c7a8258674",
+    "candidate_021_site_01_stereo_01/cluster_metrics.csv": "4798cc63e20fb60ff5ebb5ee286ea5352f183d10e302debf921f068d6c10da77",
+    "candidate_021_site_01_stereo_01/analysis.json": "2c88ac8ef662a85bbdc0f23c540e87a6df02510e033f1b356489267cbf2ed305",
+    "candidate_021_site_01_stereo_01/seed_metrics.csv": "8c4d6407dbf86f73557cb39dff741371e8aa5fcc12382481b72bb47fe064725a",
+    "candidate_021_site_01_stereo_01/pose_metrics.csv": "0590ba14df302d5ee2da98d8371ba5129e4b76f25bcf6e31a96aa3f134fd2cc4",
+    "candidate_021_site_01_stereo_01/poses/seed_37_top5.sdf": "5b3e30d619541136aa454fe9f1963c079111d280a38f37c6e065e76489c3eea7",
+    "candidate_021_site_01_stereo_01/poses/seed_23_top5.sdf": "b5449a2210b60a7063270aa0d1a33d42c5cfb0609bc8a902c4932f11a38fef34",
+    "candidate_021_site_01_stereo_01/poses/seed_11_top5.sdf": "f8a2f029b390900e03c4c961dd3ed0aef47547aa97bd3e1b94e1d6d2d45ae864",
+    "candidate_021_site_01_stereo_01/poses/seed_53_top5.sdf": "706b522745eb2ea90cd0a93018f1aa7a1e1de1336e40038420aa4ba522fca0b3",
+    "candidate_021_site_01_stereo_01/poses/seed_71_top5.sdf": "c3019dceef4cecdb5dfbf7d3065a846d524ba11e970fe9a770782a11772ed633",
+    "candidate_015_site_01_stereo_01/cluster_metrics.csv": "463fd9ed500376c8435963a7ef7a4e09ddfaaa48a8d34974efddf6179c783802",
+    "candidate_015_site_01_stereo_01/analysis.json": "e7568ce1be89b7ced666d1687d41dab8518c167054782e4cdbf5b85a7e4c12af",
+    "candidate_015_site_01_stereo_01/seed_metrics.csv": "d52f3e4772ba11c330b7b1f87d5b9c732f79a52da052160b93051ffb91161bdf",
+    "candidate_015_site_01_stereo_01/pose_metrics.csv": "bc5ed8fa4f0d2b27002c28d6b789bcbb027349096d822315fa64647960ca83a7",
+    "candidate_015_site_01_stereo_01/poses/seed_37_top5.sdf": "712757c248bf31282d46595b5c1e1f39670e063e15bffbb6c792bd4f6b681655",
+    "candidate_015_site_01_stereo_01/poses/seed_23_top5.sdf": "f2f03ae0f1a675ef2184a0c60ece172f0a80dff051b7bc85f0fb85dee21f243a",
+    "candidate_015_site_01_stereo_01/poses/seed_11_top5.sdf": "0b0d26b55807770a03d8d0de1c646aff2db29a6e935edaa75fc323a3c55cbb01",
+    "candidate_015_site_01_stereo_01/poses/seed_53_top5.sdf": "f9404d43663019616a1bca36eb894091d2ed337aae0b84e7639d680d3abccfc1",
+    "candidate_015_site_01_stereo_01/poses/seed_71_top5.sdf": "b0455b3405487aa87ac5a21ffa2fd4e5351f2232a409aee11f7e00b612ebf60a",
+    "candidate_006_site_01_stereo_02/cluster_metrics.csv": "3c9b743e422767b0f37e1888590d380a261cfd999918817fa7e0ea0138a8ee26",
+    "candidate_006_site_01_stereo_02/analysis.json": "79a580503f4f470a5744296c332d333de1f02e9701f449ece5a434c48af1a0be",
+    "candidate_006_site_01_stereo_02/seed_metrics.csv": "8100d27a90cbfa687d82ac3c885096ed1e53de16353e812232ea8e9419ab431c",
+    "candidate_006_site_01_stereo_02/pose_metrics.csv": "a5fd854999c68251ebdcf7a9c9fce926ebcdc063e61307d414429c6638029a65",
+    "candidate_006_site_01_stereo_02/poses/seed_37_top5.sdf": "977dbb0e7095522b00b76d3efa8711d8cf092cdcb21ea4b7e1a41e4efabd7b97",
+    "candidate_006_site_01_stereo_02/poses/seed_23_top5.sdf": "3c827aeeb9b5b148ecdd57cb45f53e8d9acdc9bae994d861f4116fdd00e985b3",
+    "candidate_006_site_01_stereo_02/poses/seed_11_top5.sdf": "6f271b48237992f26bb62c9530977bd95422cc4bb8765330798b6076fd8c88c5",
+    "candidate_006_site_01_stereo_02/poses/seed_53_top5.sdf": "1fc576edf16c8ed731159f214525ed2b4e9b8fc8dbc6c37dff8d24db7811f831",
+    "candidate_006_site_01_stereo_02/poses/seed_71_top5.sdf": "b54e8eebcd9b5d9deb0045b66d132dd9ebb0b39ebe7ab4acf7e5af73b9308a2d",
+    "candidate_042_site_01_stereo_01/cluster_metrics.csv": "7b8fa6c72a64767cd6dd133cfdc96b8017d5ad4eb64cfc3684f61b65579f3cca",
+    "candidate_042_site_01_stereo_01/analysis.json": "6080a5dbd716d723e9f2e93eb730438fe58413363608b1e3ccd3b12a7708d837",
+    "candidate_042_site_01_stereo_01/seed_metrics.csv": "2f784f50f107cce1e270a25611ff9c65a926ca373fc9b6839b58e7b7356ff5bc",
+    "candidate_042_site_01_stereo_01/pose_metrics.csv": "2c51e448881c0477fd27e1816674fd184aa66369f57e4c222768cf47b0d92d1a",
+    "candidate_042_site_01_stereo_01/poses/seed_37_top5.sdf": "0838c2a219dc82e193eb7c1066d1d025bbeb59b147d5872905ed2d7d0fe56edf",
+    "candidate_042_site_01_stereo_01/poses/seed_23_top5.sdf": "0353b643a819e1c112b55ddb5295223005fe26ed171859f9f2b8208f7e0b8bb3",
+    "candidate_042_site_01_stereo_01/poses/seed_11_top5.sdf": "ad27273915496a94b0d8d76b2fb593884535091d859659fe81942b1b31d28865",
+    "candidate_042_site_01_stereo_01/poses/seed_53_top5.sdf": "d4afef52d08be970f7e5150c3ed71e978868f0ba118289ba1913226d7832f920",
+    "candidate_042_site_01_stereo_01/poses/seed_71_top5.sdf": "e45b0e1d00395857b486e3e4fdd3842fcdf159f46f1dd33593fa833756f708cc",
+    "candidate_053_site_01_stereo_02/cluster_metrics.csv": "97c18a5ee68d45f1feb5a4098e01694f66760507a52a0db2a43eb205d070e9f6",
+    "candidate_053_site_01_stereo_02/analysis.json": "9fb3cee13dc2e73d899f51042c98655fe4848f4d3918be0704ab0541c37ae28a",
+    "candidate_053_site_01_stereo_02/seed_metrics.csv": "23a1f7d96fc4a97db4525c36f9f9645fc35ac9f6e1354f946246272a7af64ab8",
+    "candidate_053_site_01_stereo_02/pose_metrics.csv": "2d702cf7a439918cd641cf1331493694d5801eedb62100a8c878d418767e5f88",
+    "candidate_053_site_01_stereo_02/poses/seed_37_top5.sdf": "a356c2a1d1d0686f6d2001c9d027598597a327328577f5d27cdc10a5fa8f409d",
+    "candidate_053_site_01_stereo_02/poses/seed_23_top5.sdf": "935dc06954b5ffb5aa424a929b41b90b64e28c141e862c4b75de26b263daa810",
+    "candidate_053_site_01_stereo_02/poses/seed_11_top5.sdf": "6e23ac7ce65807a3b8c24e8e9b44014a8e560e654261a6ee9ec84e12719a7307",
+    "candidate_053_site_01_stereo_02/poses/seed_53_top5.sdf": "2d44564fecc0f87e4bd738be5190a6aba39b0749f633766569b155e2901b1769",
+    "candidate_053_site_01_stereo_02/poses/seed_71_top5.sdf": "55ff7948ef9e73855a17946222431e55188c28fdad69444fcc3f8fab77fe11ee",
+    "candidate_012_site_01_stereo_01/cluster_metrics.csv": "4e2b42e384a56917f1317557518df62313a5469f9f55c3b144f15a45a199803f",
+    "candidate_012_site_01_stereo_01/analysis.json": "826e60e8b5ea72034a53d941817a5cd523291db226fdefdb7d59f8a2aeec6ff1",
+    "candidate_012_site_01_stereo_01/seed_metrics.csv": "0a6b215b4b059d3d40274b5491a3599e931c6a6ed0163d492e8314fe453e8740",
+    "candidate_012_site_01_stereo_01/pose_metrics.csv": "a288906836730b02a77b1863bd2f9a1ca1a9fe943c4d6c4e0f7a1a9909665e70",
+    "candidate_012_site_01_stereo_01/poses/seed_37_top5.sdf": "1fc44a36a763d93b49d372c2225dd9e2b2c20b7eb1eed2a5e5ffde404ea5ad5b",
+    "candidate_012_site_01_stereo_01/poses/seed_23_top5.sdf": "a2d28405f4eb12ae1f70da0ad4e0a51efe5a0ecf21fca2484c31946777a7e3e1",
+    "candidate_012_site_01_stereo_01/poses/seed_11_top5.sdf": "e50e1a8eecda603556f4476e1605c15202edecd96d9ed208f42a52e13fb291b6",
+    "candidate_012_site_01_stereo_01/poses/seed_53_top5.sdf": "1522df313fc084ada75233435e06824f28c4a4b40e8c7622c5279f86508487aa",
+    "candidate_012_site_01_stereo_01/poses/seed_71_top5.sdf": "c25e102b740eee7899ab1f86edf83f7f9406ea270de8ad3e8ebff04346a3f235",
+    "candidate_044_site_01_stereo_01/cluster_metrics.csv": "05165170951d37f76f985e8df13ada73248c71fe981c76f7fd1d0c228c7b5f9f",
+    "candidate_044_site_01_stereo_01/analysis.json": "c6f6dbe5d44e6bcb3ee709f90cbdaaee8288f17bb433dae71cf7081570555212",
+    "candidate_044_site_01_stereo_01/seed_metrics.csv": "72def05fcabefe27aed8e7a3e2f0855d79a379cefc1364fe0d65acc3a8b7a3a9",
+    "candidate_044_site_01_stereo_01/pose_metrics.csv": "4624ee643f759e9c8dc8cd7d24bff7ff519a36cd9514743dd6c7082a137c9c70",
+    "candidate_044_site_01_stereo_01/poses/seed_37_top5.sdf": "0d499cadb57c4066254174fe27f1301357dee8a4e4c166c09239b5a82cf1ea0f",
+    "candidate_044_site_01_stereo_01/poses/seed_23_top5.sdf": "03bb4ca7addfc10fd1c25d39b77b7f91456d2c6443bb221780f3456c1d12482d",
+    "candidate_044_site_01_stereo_01/poses/seed_11_top5.sdf": "901f1bf82fea4f4082e6175a8b5319c088831359682410390f0b584bd9e7deec",
+    "candidate_044_site_01_stereo_01/poses/seed_53_top5.sdf": "35a44c7d8c1324a6a8ae76c4ae19af63f91963278457c21b2dc7396b8ec0ec30",
+    "candidate_044_site_01_stereo_01/poses/seed_71_top5.sdf": "d093c14f85c1712bc436881a068b3df3efe038c159c7fee5a1cc80f074700584",
+    "candidate_041_site_01_stereo_01/cluster_metrics.csv": "3b8ff00d91dfc2dbba3f4a4b032184ef59021fc6c11f9d6cdb619686ee40804b",
+    "candidate_041_site_01_stereo_01/analysis.json": "35631452b59adcab988f5da398da98210973991ffad12bd259590583b07aa438",
+    "candidate_041_site_01_stereo_01/seed_metrics.csv": "0a9da48bec4e062e0102e8393fb54e04de9291784f0ee96e7e631ef2c85f3301",
+    "candidate_041_site_01_stereo_01/pose_metrics.csv": "aef5dd4d13972f18400d130e5c4be047b9701f3550b0029327c2eb0d774145ac",
+    "candidate_041_site_01_stereo_01/poses/seed_37_top5.sdf": "82d724b449688e6f059d656a76116037860b2c445e0c43510e128a3170e75131",
+    "candidate_041_site_01_stereo_01/poses/seed_23_top5.sdf": "1dbe725c98757b433b9ee8eb455825c7951b7dc532e2b3a06e03d8f4c63b8e9c",
+    "candidate_041_site_01_stereo_01/poses/seed_11_top5.sdf": "52ed90a9ec8077a1f5856badb62b6dd7de65f59f0bb07e1fcb5cebee3dd9611d",
+    "candidate_041_site_01_stereo_01/poses/seed_53_top5.sdf": "adf13c53be236b26538aac5b3019c423e624a6ed53c5c27726cedbc5f0409c39",
+    "candidate_041_site_01_stereo_01/poses/seed_71_top5.sdf": "65ca1f8047d3065e6ee88cefb863d1f7ff128435b6ef8bbbf5b24d8f7ac1b8bb",
+    "candidate_052_site_01_stereo_02/cluster_metrics.csv": "7195d2be48c08290ce03d653290383dc6750168a97115f19458fa39260b63e69",
+    "candidate_052_site_01_stereo_02/analysis.json": "758c68919e8b54363bf69e6b9ae36afd21dd2f350188a4a01c4b934a04c8336d",
+    "candidate_052_site_01_stereo_02/seed_metrics.csv": "fc5e085e00b8303b27d8e6a0bf49d70cf6b5d4d3790864b690f717a7625f00ae",
+    "candidate_052_site_01_stereo_02/pose_metrics.csv": "37556e7856a400feed3d8270149f69e69ae02a167f9635cf2d17ad5a6cbd5587",
+    "candidate_052_site_01_stereo_02/poses/seed_37_top5.sdf": "e9a226d1c835fc1ddb94c10385021d2b7783677ec5fc657c9fe736c905bc8ce0",
+    "candidate_052_site_01_stereo_02/poses/seed_23_top5.sdf": "0ae1d0f3894360229546964a4c5ea41fcf72bafcbcef538b42a5ac93521e28ba",
+    "candidate_052_site_01_stereo_02/poses/seed_11_top5.sdf": "b6b153336dc83be58fbe5b1e3d5ea67db6744ff770c9e7e542b0453b651a3af5",
+    "candidate_052_site_01_stereo_02/poses/seed_53_top5.sdf": "1faa47380c3e32188ee030f15f930d169ad8a1e637b1e28fb61457de08ca0fa5",
+    "candidate_052_site_01_stereo_02/poses/seed_71_top5.sdf": "d7b0e4b056336cf2ab20b8c170c4612945927b80d4745e3bb00898c7322342a3"
+  }
+}

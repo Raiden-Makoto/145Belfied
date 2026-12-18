@@ -1,0 +1,6 @@
+seed,status,error,poses,chemistry_geometry_valid_poses,no_severe_overlap_poses,distinct_poses,best_score_kcal_mol
+11,complete,,10,10,10,4,-12.86
+23,complete,,10,10,10,4,-12.94
+37,complete,,10,10,10,3,-12.93
+53,complete,,10,10,10,4,-12.84
+71,complete,,10,10,10,5,-12.95

@@ -1,0 +1,20 @@
+product_id,candidate_ids,stereo_variant,label,status,ligand_heavy_atoms,poses,chemistry_geometry_valid_poses,no_severe_overlap_poses,best_score_kcal_mol,median_seed_best_score_kcal_mol,best_seed_score_min,best_seed_score_max,best_no_severe_overlap_score_kcal_mol,best_score_cluster_seed_support_top1,best_score_cluster_seed_support_top5,largest_cluster_seed_support_top5,best_pose_contacts_repaired_residues_4A,best_pose_severe_receptor_overlap_pairs
+candidate_053_site_01_stereo_01,53,01,53 01,complete,35,50,50,50,-13.88,-13.88,-13.88,-13.88,-13.88,5,5,5,,0
+candidate_029_site_01_stereo_01,29,01,29 01,complete,26,50,50,50,-13.74,-13.74,-13.74,-13.74,-13.74,5,5,5,A329,0
+candidate_053_site_01_stereo_02,53,02,53 02,complete,35,50,50,50,-13.66,-13.66,-13.66,-13.66,-13.66,5,5,5,,0
+candidate_042_site_01_stereo_01,42,01,42 01,complete,36,50,50,50,-13.65,-13.64,-13.65,-13.64,-13.65,5,5,5,,0
+candidate_021_site_01_stereo_01,21,01,21 01,complete,31,50,50,50,-13.29,-13.26,-13.29,-12.02,-13.29,4,4,5,A329,0
+candidate_015_site_01_stereo_01,15,01,15 01,complete,30,50,50,50,-12.95,-12.93,-12.95,-12.84,-12.95,5,5,5,A329,0
+candidate_055_site_01_stereo_01,55,01,55 01,complete,29,50,50,50,-12.93,-12.06,-12.93,-11.28,-12.93,3,3,5,A329,0
+candidate_048_site_01_stereo_01,48,01,48 01,complete,30,50,50,50,-12.89,-11.85,-12.89,-10.96,-12.89,1,2,5,A329,0
+candidate_030_site_01_stereo_01,30,01,30 01,complete,31,50,50,50,-12.85,-12.54,-12.85,-11.99,-12.85,1,1,5,A329,0
+candidate_052_site_01_stereo_01,52,01,52 01,complete,31,50,50,50,-12.74,-12.74,-12.74,-12.73,-12.74,5,5,5,A329,0
+candidate_052_site_01_stereo_02,52,02,52 02,complete,31,50,50,50,-12.6,-12.59,-12.6,-12.59,-12.6,5,5,5,A329,0
+candidate_041_site_01_stereo_01,41,01,41 01,complete,31,50,50,50,-12.55,-12.54,-12.55,-11.88,-12.55,5,5,5,A329,0
+candidate_032_site_01_stereo_01,32,01,32 01,complete,27,50,50,50,-12.14,-12.14,-12.14,-12.14,-12.14,5,5,5,A329,0
+candidate_028_site_01_stereo_01,28,01,28 01,complete,27,50,50,50,-12.04,-12.04,-12.04,-11.99,-12.04,5,5,5,A329,0
+candidate_006_site_01_stereo_01,6/39,01,6/39 01,complete,31,50,50,50,-11.53,-11.52,-11.53,-11.51,-11.53,5,5,5,,0
+candidate_012_site_01_stereo_01,12,01,12 01,complete,34,50,50,50,-11.48,-11.48,-11.48,-11.48,-11.48,5,5,5,,0
+candidate_012_site_01_stereo_02,12,02,12 02,complete,34,50,50,50,-10.92,-10.92,-10.92,-10.91,-10.92,5,5,5,A317,0
+candidate_006_site_01_stereo_02,6/39,02,6/39 02,complete,31,50,50,50,-10.86,-10.86,-10.86,-10.85,-10.86,5,5,5,,0
+candidate_044_site_01_stereo_01,44,01,44 01,complete,27,50,50,50,-10.83,-10.82,-10.83,-10.8,-10.83,5,5,5,A329,0

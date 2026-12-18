@@ -1,0 +1,135 @@
+{
+  "product_id": "candidate_021_site_01_stereo_01",
+  "aliases": [
+    {
+      "candidate_index": 21,
+      "variant_id": "candidate_021_site_01_stereo_01"
+    }
+  ],
+  "status": "complete",
+  "ligand_heavy_atoms": 31,
+  "seeds_completed": 5,
+  "poses": 50,
+  "chemistry_geometry_valid_poses": 50,
+  "no_severe_overlap_poses": 50,
+  "best_score_kcal_mol": -13.29,
+  "best_no_severe_overlap_score_kcal_mol": -13.29,
+  "median_seed_best_score_kcal_mol": -13.26,
+  "best_score_cluster_seed_support_top5": 4,
+  "largest_cluster_seed_support_top5": 5,
+  "best_pose_severe_receptor_overlap_pairs": 0,
+  "seed_results": [
+    {
+      "seed": 11,
+      "status": "complete",
+      "error": "",
+      "poses": 10,
+      "chemistry_geometry_valid_poses": 10,
+      "no_severe_overlap_poses": 10,
+      "distinct_poses": 2,
+      "best_score_kcal_mol": -12.02
+    },
+    {
+      "seed": 23,
+      "status": "complete",
+      "error": "",
+      "poses": 10,
+      "chemistry_geometry_valid_poses": 10,
+      "no_severe_overlap_poses": 10,
+      "distinct_poses": 4,
+      "best_score_kcal_mol": -13.27
+    },
+    {
+      "seed": 37,
+      "status": "complete",
+      "error": "",
+      "poses": 10,
+      "chemistry_geometry_valid_poses": 10,
+      "no_severe_overlap_poses": 10,
+      "distinct_poses": 4,
+      "best_score_kcal_mol": -13.29
+    },
+    {
+      "seed": 53,
+      "status": "complete",
+      "error": "",
+      "poses": 10,
+      "chemistry_geometry_valid_poses": 10,
+      "no_severe_overlap_poses": 10,
+      "distinct_poses": 4,
+      "best_score_kcal_mol": -13.05
+    },
+    {
+      "seed": 71,
+      "status": "complete",
+      "error": "",
+      "poses": 10,
+      "chemistry_geometry_valid_poses": 10,
+      "no_severe_overlap_poses": 10,
+      "distinct_poses": 5,
+      "best_score_kcal_mol": -13.26
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": 1,
+      "representative_seed": 37,
+      "representative_pose_index": 5,
+      "best_score_kcal_mol": -13.29,
+      "seed_support_top5": 4,
+      "seed_support_top1": 4,
+      "top5_members": 4,
+      "no_severe_overlap_members": 4
+    },
+    {
+      "cluster": 2,
+      "representative_seed": 71,
+      "representative_pose_index": 7,
+      "best_score_kcal_mol": -12.59,
+      "seed_support_top5": 1,
+      "seed_support_top1": 0,
+      "top5_members": 1,
+      "no_severe_overlap_members": 1
+    },
+    {
+      "cluster": 3,
+      "representative_seed": 23,
+      "representative_pose_index": 2,
+      "best_score_kcal_mol": -12.03,
+      "seed_support_top5": 5,
+      "seed_support_top1": 1,
+      "top5_members": 5,
+      "no_severe_overlap_members": 5
+    },
+    {
+      "cluster": 4,
+      "representative_seed": 23,
+      "representative_pose_index": 5,
+      "best_score_kcal_mol": -11.42,
+      "seed_support_top5": 1,
+      "seed_support_top1": 0,
+      "top5_members": 1,
+      "no_severe_overlap_members": 1
+    },
+    {
+      "cluster": 5,
+      "representative_seed": 53,
+      "representative_pose_index": 6,
+      "best_score_kcal_mol": -11.39,
+      "seed_support_top5": 3,
+      "seed_support_top1": 0,
+      "top5_members": 3,
+      "no_severe_overlap_members": 3
+    },
+    {
+      "cluster": 6,
+      "representative_seed": 11,
+      "representative_pose_index": 9,
+      "best_score_kcal_mol": -11.34,
+      "seed_support_top5": 5,
+      "seed_support_top1": 0,
+      "top5_members": 5,
+      "no_severe_overlap_members": 5
+    }
+  ]
+}

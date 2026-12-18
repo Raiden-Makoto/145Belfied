@@ -1,0 +1,25 @@
+{
+  "source_docking_manifest": "runs/2026-12-12_03-20-53.983620Z/docking/2026-12-18_02-29-24.736389Z/docking.json",
+  "source_docking_manifest_sha256": "c6d7a104881f565c52e8776c53be8b541df5c04ebb4c331c89bf15137cc22535",
+  "report_script_sha256": "0179de32407f7ed711736bec1f81542b28b187696d9c4d6adfcf06c46865fd70",
+  "plot_script_sha256": "a5b5f3d4b7594903d46ae67e2bcff4c57bf781caa52ef48c5ecf5d7abe81ef16",
+  "candidate_count": 16,
+  "variant_records": 21,
+  "unique_products": 19,
+  "opencl_device": "Apple M3 Pro",
+  "seed_jobs": 95,
+  "searches": 950,
+  "valid_poses": 950,
+  "no_severe_overlap_poses": 950,
+  "lowest_score_cluster_top1_four_seeds": 16,
+  "lowest_score_cluster_top5_four_seeds": 16,
+  "best_pose_near_repaired_residue_products": 13,
+  "repair_audit_sha256": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+  "execution_or_analysis_errors": [],
+  "output_sha256": {
+    "report.md": "75db8a5aa3022ac8374de2685af216f62adbb32c09addbb1bea11c369ca9545c",
+    "product_summary.csv": "46e29caf5c70e2e075cc7490504781af70aa6e5d899f5bc86a0850979890af24",
+    "seed_score_plot_data.csv": "f53faba3dfbd18f0c79fc13a7ff950bed879faf51f16cc063efc09246e9d8f24",
+    "seed_score_variability.pdf": "8210d12784248800bcd79a124af8b0b138ccafa150e2b1cea205b12230b23bfc"
+  }
+}
