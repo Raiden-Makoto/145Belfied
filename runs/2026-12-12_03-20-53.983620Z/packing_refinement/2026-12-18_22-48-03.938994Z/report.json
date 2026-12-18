@@ -1,0 +1,226 @@
+{
+  "primary_passed": true,
+  "primary_stats": {
+    "sampled_reference_penalty_kcal_mol": {
+      "minimum": 16.066712911478405,
+      "median": 16.705482357769228,
+      "maximum": 22.253472294680165
+    },
+    "energy_drop_kcal_mol": {
+      "minimum": 3.2740854095359992,
+      "median": 8.671359498274782,
+      "maximum": 9.342511813458842
+    },
+    "max_ligand_heavy_movement_A": {
+      "minimum": 0.16175327615685733,
+      "median": 0.5166661263524678,
+      "maximum": 0.532279334721194
+    },
+    "ligand_fixed_frame_rmsd_A": {
+      "minimum": 0.03568773778067579,
+      "median": 0.3829149322075982,
+      "maximum": 0.3921164263704008
+    },
+    "max_pocket_vdw_overlap_A": {
+      "minimum": 0.49033887343849925,
+      "median": 0.5044706389809632,
+      "maximum": 0.5160145139375105
+    },
+    "covalent_angle_change_degrees": {
+      "minimum": 0.4074554016514753,
+      "median": 2.823072950269122,
+      "maximum": 3.001466563669439
+    },
+    "before_penalty_kcal_mol": {
+      "minimum": 25.166286212604106,
+      "median": 25.38914634243504,
+      "maximum": 25.643502033001383
+    },
+    "family_reference_rmsd_A": {
+      "core01": {
+        "minimum": 0.04125343675249168,
+        "median": 0.36210960189054625,
+        "maximum": 0.3904463724876493
+      },
+      "shared_pooled": {
+        "minimum": 1.4753517641812723,
+        "median": 1.510351810420534,
+        "maximum": 1.5590398532881147
+      }
+    }
+  },
+  "primary_success_by_receptor": {
+    "baseline": 5,
+    "mm_30": 5,
+    "mp0": 5
+  },
+  "native_success_by_receptor": {
+    "baseline": 5,
+    "mm_30": 5,
+    "mp0": 5
+  },
+  "window_arm_summary": [
+    {
+      "window_A": 0.25,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 12,
+      "family_retained": 15,
+      "joint_feasible": 12,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.4302149413754677,
+        "median": 8.094404456280259,
+        "maximum": 8.311076136086996
+      },
+      "penalty_kcal_mol": {
+        "minimum": 17.19528410635739,
+        "median": 17.321534804623965,
+        "maximum": 21.958931401059573
+      },
+      "geometry_failure_reasons": {
+        "movement_window_exceeded": 3
+      }
+    },
+    {
+      "window_A": 0.25,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "family_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.464700635527336,
+        "median": 7.399631640718681,
+        "maximum": 7.786096443209246
+      },
+      "penalty_kcal_mol": {
+        "minimum": 17.607258978495864,
+        "median": 17.908193350439547,
+        "maximum": 21.957772126750086
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.5,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "family_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.4302149413754677,
+        "median": 7.2898095356003125,
+        "maximum": 10.572836341679547
+      },
+      "penalty_kcal_mol": {
+        "minimum": 14.887394771358444,
+        "median": 18.35369249740107,
+        "maximum": 21.958931401059573
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 0.5,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "family_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.2740854095359992,
+        "median": 8.671359498274782,
+        "maximum": 9.342511813458842
+      },
+      "penalty_kcal_mol": {
+        "minimum": 16.066712911478405,
+        "median": 16.705482357769228,
+        "maximum": 22.253472294680165
+      },
+      "geometry_failure_reasons": {}
+    },
+    {
+      "window_A": 1.0,
+      "arm": "position_only",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 6,
+      "family_retained": 15,
+      "joint_feasible": 6,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.4302149413754677,
+        "median": 12.806978946298159,
+        "maximum": 13.081454797883609
+      },
+      "penalty_kcal_mol": {
+        "minimum": 12.485049024873177,
+        "median": 12.562047235117774,
+        "maximum": 21.958931401059573
+      },
+      "geometry_failure_reasons": {
+        "severe_pocket_overlap": 9
+      }
+    },
+    {
+      "window_A": 1.0,
+      "arm": "pocket_no_contact",
+      "attempts": 15,
+      "converged": 15,
+      "geometry_ok": 15,
+      "family_retained": 15,
+      "joint_feasible": 15,
+      "energy_drop_kcal_mol": {
+        "minimum": 3.2740854095359992,
+        "median": 10.2289837070104,
+        "maximum": 10.673357899364504
+      },
+      "penalty_kcal_mol": {
+        "minimum": 14.857911393446528,
+        "median": 14.972207336570463,
+        "maximum": 22.253472294680165
+      },
+      "geometry_failure_reasons": {}
+    }
+  ],
+  "posthoc_primary_hbond_signatures": [
+    {
+      "signature": [
+        5,
+        "receptor_donor",
+        "A333",
+        "ND2",
+        "observed_position"
+      ],
+      "support_by_receptor": {
+        "baseline": 4,
+        "mm_30": 2,
+        "mp0": 3
+      },
+      "persistent_in_all_receptors": false
+    }
+  ],
+  "representative_refinement_id": "candidate_053_site_01_stereo_01__core_01__baseline__seed_1511__window_0.5__pocket_no_contact",
+  "representative_selection": "Median intrinsic energy among eligible baseline primary endpoints; no hydrogen-bond restraint",
+  "source_manifest_sha256": "a4f031bbe200c8bd6110237e8b76b7220373d12fc838191ef6dee8c41d13c65f",
+  "input_sha256": {
+    "scripts/docking/report_packing_refinement.py": "21f5da65d3f037a4986d56ad5d1950cb848b66c1c2cbded423c1eb825727f40e",
+    "scripts/docking/refine_packing.py": "e8495ab0e25cec64069f55fddd35042211f2ad379ed76146cfcd11d2f0fd203c",
+    "scripts/docking/refine_core02.py": "87eebb3c0e11c2b154f8237863b93573ef64e2eb5f8684792d3da78666085b8a",
+    "scripts/docking/report_packing_refinement.r": "4bf67c607f8f131dbcaace8af79c0cfc8bc472cf11b68fb52a64f1dfe535e09c"
+  },
+  "new_docking_performed": false,
+  "output_sha256": {
+    "refined_representative.sdf": "ece992b1c4108ac75c20140973193b066c853f5dd3096ea336f81a18ee1fd3ef",
+    "unrefined_matched_control.sdf": "80af7589a7de7929d7a39820867bbdaba07eb908eb3eee11ba30a540008f477a",
+    "representative_overlay.png": "214c2c06b7a63ac00104834e709faf24340b89f987e51a30837cd2cdd3f154af",
+    "window_arm_summary.csv": "b23d1f9f52b9202891df4051f9f59f50cc70d9793de529020327e91b5d6e46c2",
+    "receptor_summary.csv": "fe6e1408d5e754c2002ecedd4ccce405b19da30b3e98971be6a1f70e395cfde6",
+    "hydrogen_bond_observations.csv": "2cf5230137d6ec09b3ff3126768a380bce22637dd2484a1d0ea1b8f0026f6a79",
+    "packing_refinement.pdf": "67d2acd32d153cdc07c95795cf8de5bf7a8455084551ad6c7662149dbbe814e0",
+    "refinement_summary.png": "b841acbb836c14679e1aa76f9f5b62913bf738b1fd01ace5dde899f6af2a1c26",
+    "report.md": "b5fc66595308e287b9a5c989656143ef384b1b93df47dcd57db48bcca4346205"
+  }
+}

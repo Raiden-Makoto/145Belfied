@@ -1262,7 +1262,7 @@ This review uses existing checked results; it performs no docking or refinement.
 | Priority | Product / retained family | Basis and remaining gap |
 |---|---|---|
 | 1: primary pose validation | 6/39 stereo 01, refined core 02 Gln276 alternative | First-ranked family/contact recovery 5/5, 5/5, 4/5; all top-five 5/5. Median post-docking penalty 15.4–15.5 kcal/mol versus about 18.0 for its matched control. Strain rebounds from the refined 9.9; one repaired-Glu329 competing winner remains. |
-| 2: packing comparison | 53 stereo 01, core 01 | Shared family retained across both new core panels and all receptor tips. No detected persistent N/O hydrogen bond; core 01 penalty about 25.4 kcal/mol versus 39.3 for core 02. Equivalent bounded refinement and refined/control redocking remain untested. |
+| 2: packing comparison | 53 stereo 01, core 01 | Shared family retained across both new core panels and all receptor tips. No detected persistent N/O hydrogen bond; core 01 penalty about 25.4 kcal/mol versus 39.3 for core 02. Bounded refinement now passes 15/15 (25.4→16.7 kcal/mol); matched refined/control redocking remains pending. |
 
 The priority concerns modeled pose validation, not potency. The MMFF penalties
 use separate product-specific sampled references and cannot establish a
@@ -1291,7 +1291,56 @@ review in place, with an exact source-hash check:
 Rscript scripts/docking/review_shortlist.r --output runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z
 ```
 
-Next, run the same bounded, pocket-aware refinement feasibility test on
-53 stereo 01 core 01 without a hydrogen-bond target, checking whether its strain
-can fall while covalent geometry, pocket compatibility and the recovered family
-survive, before matched redocking.
+The bounded 53 refinement test is now complete, as reported below. The
+timestamped shortlist review remains the decision snapshot before this test;
+priorities are unchanged pending matched redocking.
+
+
+## Bounded pocket refinement of 53 stereo 01 core 01
+
+The no-hydrogen-bond-force feasibility test is complete: **90 candidate local
+refinements plus 30 native local controls**, all converged. The protocol keeps
+the same force constants, convergence limits, covalent frame, amide windows,
+0.5 Å primary movement window and 0.25/1.0 Å sensitivity windows as the 6/39
+test. Only position-only and pocket/no-contact arms are permitted; contact-force
+parameters and contact-steered arms are absent.
+
+The primary pocket-aware arm passes **5/5 seeds under each receptor (15/15)**,
+reducing median reference-relative MMFF strain from **25.39 to 16.71 kcal/mol**
+(median paired decrease 8.67; endpoint penalties 16.07–22.25). Native local
+pocket controls retain the observed family in 5/5 seeds per receptor. Candidate
+endpoints retain both the core-01 baseline family and the shared pooled modeled
+family below 2 Å without fitting, preserve graph/3D stereochemistry and the
+fixed covalent frame, and have no severe overlaps or repaired/repositioned-atom
+contacts. Maximum individual motion is 0.532 Å, inside the unchanged soft-window
+evaluation allowance of 0.55 Å; maximum pocket overlap is 0.516 Å against a
+0.5 Å bumper target and a >1 Å severe-overlap criterion.
+
+All 15 pocket endpoints are jointly feasible at both sensitivity windows too.
+Three position-only 0.25 Å endpoints exceed their movement allowance; nine
+position-only 1.0 Å endpoints develop severe pocket clashes. They remain failures.
+Observed-position Asn333 ND2→ligand atom 5 contact candidates appear after local
+refinement in 4/5, 2/5 and 3/5 seeds across receptors. These are posthoc geometric
+observations, not forces or selection criteria, and do not meet persistent
+contact support under every receptor.
+
+The paired export selects baseline seed 1511 by median intrinsic energy among
+eligible primary endpoints. Both SDFs retain candidate-53 provenance and the
+common covalent frame. These are locally refined geometries, with no new docking
+scores. Their strain cannot be treated as binding energy or compared as affinity
+with the post-docking 6/39 result; both the stage and product reference differ.
+
+```sh
+Rscript scripts/docking/refine_packing.r
+Rscript scripts/docking/report_packing_refinement.r runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z
+```
+
+The first command runs a new timestamped local experiment from
+`runs/packing_refinement.toml`; the second regenerates its report without
+minimization or docking. Native local controls are position-bounded and do not
+constitute a new docking validation.
+
+[Refinement report, controls, paired exports, contacts and figures](runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/report.md)
+
+Next, re-prepare and redock the 53 refined/control pair with native controls,
+matching the 6/39 fresh-seed search budget, to test recovery after refinement.
