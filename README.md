@@ -201,7 +201,20 @@ is first-ranked in 5/5, 5/5 and 4/5 seeds, and top-five family recovery is 5/5
 throughout. Its post-docking median penalty is about 15.4–15.5 versus 18.0
 kcal/mol for the matched control; the original 9.9 kcal/mol refined penalty
 does not survive fully. One competing winner contacts repaired Glu329 atoms.
-See [the recovery investigation](tools/docking/recovery_review/report.md) for
+Fresh-seed redocking of 53 stereo 01 core 01's refined/control pair is now
+complete at the same 2,250-search budget: native controls recover 5/5 under all
+three receptors, all 1,500 candidate poses pass chemistry/geometry and
+severe-overlap QC, and clean first-ranked family recovery is 5/5 across every
+receptor, input, and frozen reference (target, unrefined control, core-01, and
+shared pooled). No competing-winner exceptions, rebuilt-atom contacts, or
+observed-position H-bonds occur across the 30 winners. Median post-docking
+MMFF penalty is 20.2 kcal/mol for the refined input versus 25.4 kcal/mol for
+the matched control (paired delta −5.19 kcal/mol, range −5.61 to −4.50;
+rebounded from the prepared refined 16.22 kcal/mol). Subsequent 9BC2 His335
+`HIP`/`HID`/`HIE` protonation sensitivity (2,250 searches) passes 5/5 native
+and 5/5 clean top-1 recovery for both validated leads under all three states
+with zero exceptions, preserving 6/39's Gln276 H-bond (5/5 each) and showing
+≤0.11 kcal/mol median docking-score shifts. See [the recovery investigation](tools/docking/recovery_review/report.md) for
 results, rejected experiments, and model limitations.
 
 The DuckDB import and R seed selection are working. From the project root, run:
@@ -1255,14 +1268,16 @@ The completed shortlist review below combines these recovery results with the
 
 ## Current shortlist: recovery, contacts and strain
 
-The current [shortlist pointer](runs/active_shortlist.json) selects the completed
-[comparison and decision report](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/report.md).
+The current [shortlist pointer](runs/active_shortlist.json) selects the updated
+[post-53 comparison and decision report](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/report.md)
+(superseding the preserved pre-53 snapshot
+[`2026-12-18_22-42-01.772343Z`](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/report.md)).
 This review uses existing checked results; it performs no docking or refinement.
 
 | Priority | Product / retained family | Basis and remaining gap |
 |---|---|---|
-| 1: primary pose validation | 6/39 stereo 01, refined core 02 Gln276 alternative | First-ranked family/contact recovery 5/5, 5/5, 4/5; all top-five 5/5. Median post-docking penalty 15.4–15.5 kcal/mol versus about 18.0 for its matched control. Strain rebounds from the refined 9.9; one repaired-Glu329 competing winner remains. |
-| 2: packing comparison | 53 stereo 01, core 01 | Shared family retained across both new core panels and all receptor tips. No detected persistent N/O hydrogen bond; core 01 penalty about 25.4 kcal/mol versus 39.3 for core 02. Bounded refinement now passes 15/15 (25.4→16.7 kcal/mol); matched refined/control redocking remains pending. |
+| 1: `primary_pose_validation` | 6/39 stereo 01, refined core 02 Gln276 alternative | Equal-budget paired redocking (50 searches/seed/input): first-ranked family/contact recovery 5/5, 5/5, 4/5; all top-five 5/5. Median post-docking penalty 15.4–15.5 kcal/mol versus ~18.0 for its matched control (delta −2.63). Strain rebounds from the refined 9.88; one repaired-Glu329 competing winner (`mp0` seed 5101) remains. |
+| 2: `co_lead_packing_validation` | 53 stereo 01, refined core 01 | Equal-budget paired redocking (50 searches/seed/input): clean first-ranked recovery 5/5, 5/5, 5/5 across all three receptors and all four frozen references, zero ranking exceptions or rebuilt contacts, and median paired penalty delta −5.19 kcal/mol (refined ~20.2 vs unrefined ~25.4; rebounded from 16.22). No detected observed-position N/O hydrogen bond across all 30 docked winners. |
 
 The priority concerns modeled pose validation, not potency. The MMFF penalties
 use separate product-specific sampled references and cannot establish a
@@ -1342,5 +1357,141 @@ constitute a new docking validation.
 
 [Refinement report, controls, paired exports, contacts and figures](runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/report.md)
 
-Next, re-prepare and redock the 53 refined/control pair with native controls,
-matching the 6/39 fresh-seed search budget, to test recovery after refinement.
+The matched 53 stereo 01 refined/control fresh-seed redocking is now complete,
+as reported below.
+
+
+## Fresh-seed redocking of the 53 stereo 01 refined/control pair
+
+The matched candidate-53 stereo 01 core 01 inputs (`refined_representative.sdf`
+and `unrefined_matched_control.sdf`, seed 1511) were re-prepared with Meeko and
+independently checked for graph/stereochemistry, unique Cys277 tether, rigid
+amides, preserved amide orbit `[0, 0, 0]`, cap anchors, covalent bond length,
+full receptor-frame preservation, and zero severe full-pocket/Cys277 overlaps.
+Meeko's uniform tether rotation was reversed with a proper rigid-body
+transform (internal fit errors 0.0007 Å refined and 0.0008 Å unrefined; final
+frame errors 0.0012 Å and 0.0010 Å). Prepared `adduct_flex.pdbqt` files are
+identical outside XYZ coordinates. Preparation-only contact helper score slots
+were discarded.
+
+`runs/packing_redocking.toml` fixes five fresh prime seeds (`[6007, 6101, 6203,
+6301, 6421]`) and matches the 6/39 budget of 50 searches per seed/input/receptor.
+All **2,250 Apple M3 Pro GPU searches** are complete: 750 native controls and
+1,500 paired candidate searches under `baseline`, `mm_30`, and `mp0`. All three
+native models pass 5/5 (first-ranked recovery 5/5 each, 1.34–1.35 Å). All
+1,500 candidate poses pass chemistry/geometry QC and the severe-overlap screen.
+No hydrogen-bond contact was required as a gate.
+
+| Receptor | Input | Target top1 / top5 (clean top1) | Unrefined / core-01 / pooled top1 | Winner MMFF penalty median [range], kcal/mol |
+|---|---|---|---|---|
+| baseline | refined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 20.2 [20.1–20.4] |
+| baseline | unrefined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 25.4 [25.4–25.6] |
+| mm_30 | refined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 20.2 [20.1–20.5] |
+| mm_30 | unrefined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 25.4 [25.2–25.6] |
+| mp0 | refined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 20.2 [19.9–20.7] |
+| mp0 | unrefined | 5/5 / 5/5 (5/5) | 5/5 / 5/5 / 5/5 | 25.4 [25.2–25.5] |
+
+There were zero competing-winner exceptions, zero severe overlaps, zero
+template-repaired contacts, and zero repositioned-observed contacts across all
+30 rank-1 winners (45–50 of 50 raw poses per seed match the target family
+within 2 Å). No observed-position geometric N/O hydrogen-bond candidates were
+detected across rank-1 winners; the posthoc Asn333 contact seen after local
+minimization did not persist after fresh-seed docking.
+
+The prepared refined penalty was **16.22 kcal/mol** versus **25.56 kcal/mol**
+for the matched control against the frozen sampled reference
+(`88.06 kcal/mol`). Across the 15 matched seed/receptor winner pairs, the
+refined-minus-control post-docking MMFF penalty delta has median **−5.19
+kcal/mol** (range **−5.61 to −4.50 kcal/mol**). Approximately 5.2 kcal/mol of
+the local strain reduction survives fresh-seed docking, while roughly
+4.0 kcal/mol rebounds from the prepared refined state. These product-specific
+MMFF energies cannot be subtracted against candidate 6/39's separate reference
+(`34.98 kcal/mol`) to compare affinity, and are never added to docking scores.
+
+```sh
+Rscript scripts/docking/redock_packing_pair.r
+Rscript scripts/docking/report_packing_redocking.r runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z
+```
+
+The first command starts a new timestamped experiment; the second regenerates
+analysis and report artifacts without launching docking (46/46 output files
+reproduced byte-for-byte on rerun).
+
+[53 paired recovery findings, sensitivity references, contacts, strain and figures](runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/report.md)
+
+The updated [shortlist pointer](runs/active_shortlist.json) now selects the
+post-53 review snapshot
+[2026-12-19_02-31-23.812150Z](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/report.md)
+([shortlist JSON](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json)),
+preserving the earlier pre-53 review
+[`2026-12-18_22-42-01.772343Z`](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/report.md)
+unchanged. Reproduce via:
+
+```sh
+Rscript scripts/docking/update_shortlist.r --output runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z
+```
+
+Next, export the reproducible portfolio candidate deliverable linking
+`celiac.duckdb` parent assay/generation provenance with validated docking,
+contact, and strain evidence for the two equal-budget validated leads.
+
+
+## 9BC2 His335 protonation sensitivity of the two validated leads
+
+A controlled His335 `HIP` (+1 baseline) / `HID` (0) / `HIE` (0) comparison
+(`runs/his335_sensitivity.toml`) tested the exact prepared refined inputs of
+both validated leads (`lead_6_39_refined` and `lead_53_refined`) across five
+fresh paired seeds (`[7001, 7103, 7207, 7307, 7411]`, 50 searches/seed/lead/state):
+**45 GPU jobs, 2,250 searches total**. Only His335 protonation, atom types,
+charges, and AutoGrid maps changed; every non-A335 atom and all 10 His335 heavy
+coordinates stayed identical (`0.0 Å` shift).
+
+All three native controls pass **5/5** (first-ranked 5/5 each), all **1,500/1,500**
+candidate poses pass chemistry/geometry and severe-overlap QC, and there are
+**zero exceptions** across all 30 rank-1 winners:
+
+| Lead | HIP / HID / HIE clean top1 | Gln276 top1 | His335 ≤4 Å / H-bond | Median score Δ (HID / HIE − HIP), kcal/mol | MMFF penalty median (HIP / HID / HIE), kcal/mol |
+|---|---|---|---|---|---|
+| `lead_6_39_refined` | 5/5 / 5/5 / 5/5 | 5/5 / 5/5 / 5/5 | 0/5 / 0/5 each | +0.00 / +0.01 | 15.41 / 15.41 / 15.50 |
+| `lead_53_refined` | 5/5 / 5/5 / 5/5 | n/a | 5/5 / 0/5 each | −0.11 / −0.10 | 20.44 / 20.21 / 20.50 |
+
+This is controlled protonation sensitivity only—not a His335 pKa prediction,
+binding free-energy estimate, or cross-compound potency comparison.
+
+```sh
+Rscript scripts/docking/his335_sensitivity.r
+Rscript scripts/docking/report_his335_sensitivity.r runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z
+```
+
+[His335 sensitivity report, receptor table, paired shifts and figures](runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/report.md)
+
+
+## Deliverable #1: Reproducible candidate package
+
+Deliverable #1 closes the loop between `celiac.duckdb` (ChEMBL parent assays,
+pretrained Mol2Mol generation NLL/Tanimoto, RDKit descriptors/flags) and the
+verified 9BC2 docking, Glu329 sensitivity, MMFF strain, shortlist, and His335
+protonation sensitivity evidence. It adds the `docking_shortlist_evidence` table
+and `portfolio_candidates` SQL view to `celiac.duckdb` without modifying any
+existing table, keeping all metrics in separate columns.
+
+```sh
+Rscript scripts/docking/export_deliverable.r
+Rscript scripts/docking/export_deliverable.r --output runs/2026-12-12_03-20-53.983620Z/deliverable/2026-12-19_04-41-20.061137Z
+```
+
+```sql
+SELECT priority, product_id, candidate_index, parent_molecule_chembl_id,
+       parent_standard_value, generation_nll, glu329_clean_top1,
+       his335_clean_top1, post_docking_penalty_baseline_median_kcal_mol
+FROM portfolio_candidates
+ORDER BY priority NULLS LAST, product_id, candidate_index;
+```
+
+Active pointer: [runs/active_deliverable.json](runs/active_deliverable.json).
+The export contains 8 candidate rows covering all 6 shortlisted products (3 rows
+for the 2 validated leads including the 6/39 alias), representative baseline 3D
+pose SDFs and views, CSV/SMI exports, and a hash-verified manifest
+(`deliverable.json`). All 10 files reproduce byte-for-byte on rerun.
+
+[Deliverable #1 report, lead tables, pose SDFs, and DuckDB query](runs/2026-12-12_03-20-53.983620Z/deliverable/2026-12-19_04-41-20.061137Z/report.md)

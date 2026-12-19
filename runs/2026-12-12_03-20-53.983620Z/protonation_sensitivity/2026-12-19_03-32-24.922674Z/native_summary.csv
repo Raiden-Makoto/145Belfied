@@ -1,0 +1,4 @@
+state,gate,top5_recovered_seeds,first_ranked_recovered_seeds,first_ranked_rmsd_A
+HIP,passed,5,5,"{""minimum"": 1.3449982489377867, ""median"": 1.3464015292196114, ""maximum"": 1.351137219763155}"
+HID,passed,5,5,"{""minimum"": 1.3422978953274083, ""median"": 1.342704016283324, ""maximum"": 1.346897642697838}"
+HIE,passed,5,5,"{""minimum"": 1.3390530732464867, ""median"": 1.3442203953547909, ""maximum"": 1.3498886976129973}"

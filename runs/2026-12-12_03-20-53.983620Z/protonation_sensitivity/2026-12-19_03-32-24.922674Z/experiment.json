@@ -1,0 +1,1982 @@
+{
+  "status": "complete",
+  "configuration": {
+    "source_shortlist": "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json",
+    "paired_6_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z",
+    "paired_53_run": "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z",
+    "output_base": "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity",
+    "search_config": "runs/redocking.toml",
+    "evaluation_config": "runs/candidate_docking.toml",
+    "states": [
+      "HIP",
+      "HID",
+      "HIE"
+    ],
+    "seeds": [
+      7001,
+      7103,
+      7207,
+      7307,
+      7411
+    ],
+    "candidate_runs_per_seed": 50,
+    "native_runs_per_seed": 50,
+    "per_job_timeout_seconds": 1200,
+    "search": {
+      "runs_per_seed": 50,
+      "max_evaluations": 2500000,
+      "max_generations": 42000,
+      "population_size": 150,
+      "local_search_iterations": 300,
+      "heuristics": false,
+      "autostop": false
+    },
+    "evaluation": {
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "top_poses_per_seed": 5,
+      "severe_vdw_overlap_angstrom": 1.0,
+      "max_anchor_movement_angstrom": 0.01,
+      "max_covalent_bond_change_angstrom": 0.03,
+      "max_rigid_amide_change_degrees": 1.0
+    },
+    "native_evaluation": {
+      "ligand_heavy_atoms": 50,
+      "rmsd_threshold_angstrom": 2.0,
+      "distinct_pose_rmsd_angstrom": 2.0,
+      "top_poses": 5,
+      "minimum_successful_seeds": 4
+    }
+  },
+  "variants": [
+    {
+      "variant_id": "HIP",
+      "preparation_dir": "tools/9BC2/redocking",
+      "native_status": "passed",
+      "audit": {
+        "template": "HIP",
+        "formal_charge": 1,
+        "non_A335_atoms_identical": true,
+        "A335_heavy_max_diff_A": 0.0,
+        "A335_atoms": [
+          {
+            "name": "C",
+            "type": "C",
+            "charge": 0.242,
+            "xyz": [
+              -31.389,
+              36.041,
+              25.783
+            ]
+          },
+          {
+            "name": "O",
+            "type": "OA",
+            "charge": -0.273,
+            "xyz": [
+              -30.842,
+              37.132,
+              25.63
+            ]
+          },
+          {
+            "name": "CA",
+            "type": "C",
+            "charge": 0.179,
+            "xyz": [
+              -31.691,
+              35.162,
+              24.573
+            ]
+          },
+          {
+            "name": "N",
+            "type": "N",
+            "charge": -0.343,
+            "xyz": [
+              -32.206,
+              36.009,
+              23.513
+            ]
+          },
+          {
+            "name": "CB",
+            "type": "C",
+            "charge": 0.119,
+            "xyz": [
+              -30.443,
+              34.413,
+              24.094
+            ]
+          },
+          {
+            "name": "CG",
+            "type": "A",
+            "charge": 0.142,
+            "xyz": [
+              -29.822,
+              33.559,
+              25.146
+            ]
+          },
+          {
+            "name": "ND1",
+            "type": "N",
+            "charge": -0.248,
+            "xyz": [
+              -30.564,
+              32.879,
+              26.087
+            ]
+          },
+          {
+            "name": "CD2",
+            "type": "A",
+            "charge": 0.244,
+            "xyz": [
+              -28.542,
+              33.273,
+              25.406
+            ]
+          },
+          {
+            "name": "HD1",
+            "type": "HD",
+            "charge": 0.312,
+            "xyz": [
+              -31.591,
+              32.892,
+              26.16
+            ]
+          },
+          {
+            "name": "CE1",
+            "type": "A",
+            "charge": 0.4,
+            "xyz": [
+              -29.746,
+              32.206,
+              26.883
+            ]
+          },
+          {
+            "name": "NE2",
+            "type": "N",
+            "charge": -0.25,
+            "xyz": [
+              -28.514,
+              32.433,
+              26.489
+            ]
+          },
+          {
+            "name": "HE2",
+            "type": "HD",
+            "charge": 0.312,
+            "xyz": [
+              -27.805,
+              32.108,
+              26.851
+            ]
+          },
+          {
+            "name": "H",
+            "type": "HD",
+            "charge": 0.164,
+            "xyz": [
+              -31.87,
+              36.801,
+              23.516
+            ]
+          }
+        ],
+        "receptor_sha256": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+        "gpf_sha256": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143"
+      },
+      "native_results": [
+        {
+          "seed": 7001,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3471315581829197,
+          "best_top5_rmsd_angstrom": 1.3471315581829197,
+          "best_any_pose_rmsd_angstrom": 1.0493227469431894,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7103,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3456589822855267,
+          "best_top5_rmsd_angstrom": 1.3456589822855267,
+          "best_any_pose_rmsd_angstrom": 1.0468441802036312,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7207,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3464015292196114,
+          "best_top5_rmsd_angstrom": 1.3464015292196114,
+          "best_any_pose_rmsd_angstrom": 1.046192659770784,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7307,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.351137219763155,
+          "best_top5_rmsd_angstrom": 1.351137219763155,
+          "best_any_pose_rmsd_angstrom": 1.0458603487813243,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7411,
+          "poses": 50,
+          "distinct_poses": 4,
+          "top_ranked_rmsd_angstrom": 1.3449982489377867,
+          "best_top5_rmsd_angstrom": 1.3449982489377867,
+          "best_any_pose_rmsd_angstrom": 1.039212337931011,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "variant_id": "HID",
+      "preparation_dir": "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID",
+      "native_status": "passed",
+      "audit": {
+        "template": "HID",
+        "formal_charge": 0,
+        "non_A335_atoms_identical": true,
+        "A335_heavy_max_diff_A": 0.0,
+        "A335_atoms": [
+          {
+            "name": "C",
+            "type": "C",
+            "charge": 0.242,
+            "xyz": [
+              -31.389,
+              36.041,
+              25.783
+            ]
+          },
+          {
+            "name": "O",
+            "type": "OA",
+            "charge": -0.272,
+            "xyz": [
+              -30.842,
+              37.132,
+              25.63
+            ]
+          },
+          {
+            "name": "CA",
+            "type": "C",
+            "charge": 0.177,
+            "xyz": [
+              -31.691,
+              35.162,
+              24.573
+            ]
+          },
+          {
+            "name": "N",
+            "type": "N",
+            "charge": -0.343,
+            "xyz": [
+              -32.206,
+              36.009,
+              23.513
+            ]
+          },
+          {
+            "name": "CB",
+            "type": "C",
+            "charge": 0.09,
+            "xyz": [
+              -30.443,
+              34.413,
+              24.094
+            ]
+          },
+          {
+            "name": "CG",
+            "type": "A",
+            "charge": 0.037,
+            "xyz": [
+              -29.822,
+              33.559,
+              25.146
+            ]
+          },
+          {
+            "name": "ND1",
+            "type": "N",
+            "charge": -0.347,
+            "xyz": [
+              -30.564,
+              32.879,
+              26.087
+            ]
+          },
+          {
+            "name": "CD2",
+            "type": "A",
+            "charge": 0.134,
+            "xyz": [
+              -28.542,
+              33.273,
+              25.406
+            ]
+          },
+          {
+            "name": "HD1",
+            "type": "HD",
+            "charge": 0.167,
+            "xyz": [
+              -31.591,
+              32.892,
+              26.16
+            ]
+          },
+          {
+            "name": "CE1",
+            "type": "A",
+            "charge": 0.196,
+            "xyz": [
+              -29.746,
+              32.206,
+              26.883
+            ]
+          },
+          {
+            "name": "NE2",
+            "type": "NA",
+            "charge": -0.245,
+            "xyz": [
+              -28.514,
+              32.433,
+              26.489
+            ]
+          },
+          {
+            "name": "H",
+            "type": "HD",
+            "charge": 0.164,
+            "xyz": [
+              -31.858,
+              36.976,
+              23.441
+            ]
+          }
+        ],
+        "receptor_sha256": "18202f1a0eb7f8589bedc3aa13f9d56862294298c3063eded8f5f817a9692faa",
+        "gpf_sha256": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143"
+      },
+      "native_results": [
+        {
+          "seed": 7001,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3433286922260164,
+          "best_top5_rmsd_angstrom": 1.3433286922260164,
+          "best_any_pose_rmsd_angstrom": 1.045712665917197,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7103,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.346897642697838,
+          "best_top5_rmsd_angstrom": 1.346897642697838,
+          "best_any_pose_rmsd_angstrom": 1.0193881706455816,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7207,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.342704016283324,
+          "best_top5_rmsd_angstrom": 1.342704016283324,
+          "best_any_pose_rmsd_angstrom": 1.0325381676619598,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7307,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3422978953274083,
+          "best_top5_rmsd_angstrom": 1.3422978953274083,
+          "best_any_pose_rmsd_angstrom": 1.0499512140153417,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7411,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3423245651461269,
+          "best_top5_rmsd_angstrom": 1.3423245651461269,
+          "best_any_pose_rmsd_angstrom": 1.048360701240566,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "variant_id": "HIE",
+      "preparation_dir": "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE",
+      "native_status": "passed",
+      "audit": {
+        "template": "HIE",
+        "formal_charge": 0,
+        "non_A335_atoms_identical": true,
+        "A335_heavy_max_diff_A": 0.0,
+        "A335_atoms": [
+          {
+            "name": "C",
+            "type": "C",
+            "charge": 0.242,
+            "xyz": [
+              -31.389,
+              36.041,
+              25.783
+            ]
+          },
+          {
+            "name": "O",
+            "type": "OA",
+            "charge": -0.272,
+            "xyz": [
+              -30.842,
+              37.132,
+              25.63
+            ]
+          },
+          {
+            "name": "CA",
+            "type": "C",
+            "charge": 0.177,
+            "xyz": [
+              -31.691,
+              35.162,
+              24.573
+            ]
+          },
+          {
+            "name": "N",
+            "type": "N",
+            "charge": -0.343,
+            "xyz": [
+              -32.206,
+              36.009,
+              23.513
+            ]
+          },
+          {
+            "name": "CB",
+            "type": "C",
+            "charge": 0.093,
+            "xyz": [
+              -30.443,
+              34.413,
+              24.094
+            ]
+          },
+          {
+            "name": "CG",
+            "type": "A",
+            "charge": 0.061,
+            "xyz": [
+              -29.822,
+              33.559,
+              25.146
+            ]
+          },
+          {
+            "name": "ND1",
+            "type": "NA",
+            "charge": -0.242,
+            "xyz": [
+              -30.564,
+              32.879,
+              26.087
+            ]
+          },
+          {
+            "name": "CD2",
+            "type": "A",
+            "charge": 0.107,
+            "xyz": [
+              -28.542,
+              33.273,
+              25.406
+            ]
+          },
+          {
+            "name": "CE1",
+            "type": "A",
+            "charge": 0.196,
+            "xyz": [
+              -29.746,
+              32.206,
+              26.883
+            ]
+          },
+          {
+            "name": "NE2",
+            "type": "N",
+            "charge": -0.35,
+            "xyz": [
+              -28.514,
+              32.433,
+              26.489
+            ]
+          },
+          {
+            "name": "HE2",
+            "type": "HD",
+            "charge": 0.167,
+            "xyz": [
+              -27.665,
+              32.043,
+              26.923
+            ]
+          },
+          {
+            "name": "H",
+            "type": "HD",
+            "charge": 0.164,
+            "xyz": [
+              -31.858,
+              36.976,
+              23.441
+            ]
+          }
+        ],
+        "receptor_sha256": "b1f5e2f906e86e819a72292a0b83074c2fc115ae86bd2efd31c2137a9e22651d",
+        "gpf_sha256": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143"
+      },
+      "native_results": [
+        {
+          "seed": 7001,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3442203953547909,
+          "best_top5_rmsd_angstrom": 1.3442203953547909,
+          "best_any_pose_rmsd_angstrom": 1.0548906722047597,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7103,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3445373522792234,
+          "best_top5_rmsd_angstrom": 1.3445373522792234,
+          "best_any_pose_rmsd_angstrom": 1.0098131514284998,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7207,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.3498886976129973,
+          "best_top5_rmsd_angstrom": 1.3498886976129973,
+          "best_any_pose_rmsd_angstrom": 1.0260105949586107,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7307,
+          "poses": 50,
+          "distinct_poses": 3,
+          "top_ranked_rmsd_angstrom": 1.3390530732464867,
+          "best_top5_rmsd_angstrom": 1.3390530732464867,
+          "best_any_pose_rmsd_angstrom": 1.0198293111061734,
+          "passed": true,
+          "error": ""
+        },
+        {
+          "seed": 7411,
+          "poses": 50,
+          "distinct_poses": 2,
+          "top_ranked_rmsd_angstrom": 1.3408160877665456,
+          "best_top5_rmsd_angstrom": 1.3408160877665456,
+          "best_any_pose_rmsd_angstrom": 1.0464156271089666,
+          "passed": true,
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "lead_id": "lead_6_39_refined",
+      "member_id": "lead_6_39_refined",
+      "role": "protonation_lead",
+      "assignment_id": "preserved_source_orbit",
+      "priority": 1,
+      "product_id": "candidate_006_site_01_stereo_01",
+      "source_product": {
+        "product_id": "candidate_006_site_01_stereo_01",
+        "canonical_product_smiles": "CCS[C@@H](C)CC(=O)NCC(=O)N1CCC2(CC1)CCN(C(=O)C13CC4CC(CC(C4)C1)C3)C2",
+        "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_006_site_01_stereo_01/docking_input",
+        "aliases": [
+          {
+            "candidate_index": 6,
+            "variant_id": "candidate_006_site_01_stereo_01"
+          },
+          {
+            "candidate_index": 39,
+            "variant_id": "candidate_039_site_01_stereo_01"
+          }
+        ],
+        "ligand_heavy_atoms": 31,
+        "site_atom_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "followup_role": "primary_followup"
+      },
+      "expected_orbit": [
+        0,
+        1
+      ],
+      "reference_energy_kcal_mol": 34.98117339641606,
+      "source_strain_audit": "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z",
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined",
+      "source_sdf": "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/refined_representative.sdf",
+      "unrefined_source_sdf": "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/unrefined_matched_control.sdf",
+      "family_references": null
+    },
+    {
+      "lead_id": "lead_53_refined",
+      "member_id": "lead_53_refined",
+      "role": "protonation_lead",
+      "assignment_id": "preserved_source_orbit",
+      "priority": 2,
+      "product_id": "candidate_053_site_01_stereo_01",
+      "source_product": {
+        "product_id": "candidate_053_site_01_stereo_01",
+        "canonical_product_smiles": "CCS[C@@H](CC(=O)N(CC)CC(=O)N1CCN(C(=O)C23CC4CC(CC(C4)C2)C3)CC1)c1cccc(Br)c1",
+        "input_dir": "runs/2026-12-12_03-20-53.983620Z/docking_readiness/adducts/2026-12-18_02-01-20.116738Z/candidate_053_site_01_stereo_01/docking_input",
+        "aliases": [
+          {
+            "candidate_index": 53,
+            "variant_id": "candidate_053_site_01_stereo_01"
+          }
+        ],
+        "ligand_heavy_atoms": 35,
+        "site_atom_indices": [
+          27,
+          26,
+          24,
+          25
+        ],
+        "followup_role": "comparison_followup"
+      },
+      "expected_orbit": [
+        0,
+        0,
+        0
+      ],
+      "reference_energy_kcal_mol": 88.05510735267008,
+      "source_strain_audit": "runs/2026-12-12_03-20-53.983620Z/strain_contacts/2026-12-18_20-14-47.261806Z",
+      "source_run": "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z",
+      "input_dir": "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined",
+      "source_sdf": "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/refined_representative.sdf",
+      "unrefined_source_sdf": "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/unrefined_matched_control.sdf",
+      "family_references": {
+        "core01": [
+          [
+            -39.166,
+            33.663,
+            23.288
+          ],
+          [
+            -38.498,
+            32.312,
+            23.504
+          ],
+          [
+            -37.315,
+            32.115,
+            22.657
+          ],
+          [
+            -37.494,
+            31.339,
+            21.422
+          ],
+          [
+            -38.087,
+            32.135,
+            20.255
+          ],
+          [
+            -38.911,
+            33.027,
+            20.48
+          ],
+          [
+            -37.635,
+            31.866,
+            18.972
+          ],
+          [
+            -36.572,
+            30.91,
+            18.639
+          ],
+          [
+            -36.008,
+            31.1,
+            17.218
+          ],
+          [
+            -37.052,
+            31.113,
+            16.183
+          ],
+          [
+            -36.97,
+            30.69,
+            14.864
+          ],
+          [
+            -37.995,
+            30.721,
+            14.169
+          ],
+          [
+            -35.657,
+            30.162,
+            14.228
+          ],
+          [
+            -34.467,
+            31.139,
+            14.38
+          ],
+          [
+            -33.217,
+            30.598,
+            13.661
+          ],
+          [
+            -32.857,
+            29.222,
+            14.246
+          ],
+          [
+            -34.015,
+            28.232,
+            14.04
+          ],
+          [
+            -34.298,
+            28.099,
+            12.536
+          ],
+          [
+            -34.67,
+            29.471,
+            11.956
+          ],
+          [
+            -33.508,
+            30.451,
+            12.162
+          ],
+          [
+            -35.91,
+            30.004,
+            12.689
+          ],
+          [
+            -35.275,
+            28.757,
+            14.753
+          ],
+          [
+            -38.344,
+            31.684,
+            16.601
+          ],
+          [
+            -38.252,
+            32.568,
+            17.847
+          ],
+          [
+            -36.027,
+            32.515,
+            22.995
+          ],
+          [
+            -35.059,
+            32.226,
+            22.29
+          ],
+          [
+            -35.843,
+            33.281,
+            24.296
+          ],
+          [
+            -35.229,
+            32.392,
+            25.387
+          ],
+          [
+            -34.021,
+            31.609,
+            24.882
+          ],
+          [
+            -32.983,
+            32.217,
+            24.154
+          ],
+          [
+            -31.899,
+            31.465,
+            23.691
+          ],
+          [
+            -31.838,
+            30.096,
+            23.945
+          ],
+          [
+            -32.863,
+            29.483,
+            24.66
+          ],
+          [
+            -32.796,
+            27.625,
+            25.004
+          ],
+          [
+            -33.946,
+            30.228,
+            25.126
+          ],
+          [
+            -34.08,
+            31.661,
+            28.846
+          ],
+          [
+            -33.505,
+            32.312,
+            27.589
+          ],
+          [
+            -34.744,
+            33.418,
+            26.846
+          ]
+        ],
+        "shared_pooled": [
+          [
+            -38.996,
+            33.661,
+            23.259
+          ],
+          [
+            -38.538,
+            32.227,
+            23.484
+          ],
+          [
+            -37.381,
+            31.876,
+            22.65
+          ],
+          [
+            -37.654,
+            31.149,
+            21.4
+          ],
+          [
+            -38.192,
+            32.042,
+            20.268
+          ],
+          [
+            -39.031,
+            32.913,
+            20.52
+          ],
+          [
+            -37.75,
+            31.815,
+            18.973
+          ],
+          [
+            -36.876,
+            30.708,
+            18.581
+          ],
+          [
+            -36.776,
+            30.513,
+            17.059
+          ],
+          [
+            -36.44,
+            31.751,
+            16.349
+          ],
+          [
+            -35.647,
+            31.914,
+            15.223
+          ],
+          [
+            -35.49,
+            33.055,
+            14.767
+          ],
+          [
+            -34.929,
+            30.726,
+            14.531
+          ],
+          [
+            -34.292,
+            29.762,
+            15.562
+          ],
+          [
+            -33.535,
+            28.625,
+            14.852
+          ],
+          [
+            -34.501,
+            27.873,
+            13.92
+          ],
+          [
+            -35.061,
+            28.824,
+            12.85
+          ],
+          [
+            -33.904,
+            29.421,
+            12.037
+          ],
+          [
+            -32.958,
+            30.186,
+            12.971
+          ],
+          [
+            -32.39,
+            29.221,
+            14.022
+          ],
+          [
+            -33.742,
+            31.302,
+            13.683
+          ],
+          [
+            -35.837,
+            29.961,
+            13.538
+          ],
+          [
+            -37.08,
+            32.969,
+            16.879
+          ],
+          [
+            -38.195,
+            32.702,
+            17.897
+          ],
+          [
+            -36.079,
+            32.305,
+            22.891
+          ],
+          [
+            -35.151,
+            32.01,
+            22.137
+          ],
+          [
+            -35.835,
+            33.117,
+            24.157
+          ],
+          [
+            -35.3,
+            32.254,
+            25.313
+          ],
+          [
+            -34.306,
+            31.151,
+            24.976
+          ],
+          [
+            -34.665,
+            29.813,
+            25.227
+          ],
+          [
+            -33.789,
+            28.762,
+            24.941
+          ],
+          [
+            -32.536,
+            29.029,
+            24.397
+          ],
+          [
+            -32.168,
+            30.346,
+            24.14
+          ],
+          [
+            -30.466,
+            30.716,
+            23.403
+          ],
+          [
+            -33.039,
+            31.401,
+            24.425
+          ],
+          [
+            -34.08,
+            31.661,
+            28.846
+          ],
+          [
+            -33.505,
+            32.312,
+            27.589
+          ],
+          [
+            -34.702,
+            33.353,
+            26.685
+          ]
+        ]
+      }
+    }
+  ],
+  "executions": [
+    {
+      "job_id": "HIP__9BC2_native_control__seed_7001",
+      "variant_id": "HIP",
+      "member_id": "9BC2_native_control",
+      "seed": 7001,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/9BC2/redocking/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/9BC2_native_control/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 54.047,
+      "raw_sha256": {
+        "variants/HIP/9BC2_native_control/raw/seed_7001.log": "e03d84fb4806fd3e5719fe38f72a75441bf029bc27341cb09dc79a2db7131666",
+        "variants/HIP/9BC2_native_control/raw/seed_7001.dlg": "49644acbb0ba5ee62f73c9cf35331a8a7981a4444dccaaf9b64d18ca849151c5",
+        "variants/HIP/9BC2_native_control/raw/seed_7001.xml": "b395cf0f3767200ef7cb1288ea87fe930bf94df4fd7a65848c30bc84d5fdf3bb"
+      }
+    },
+    {
+      "job_id": "HIP__9BC2_native_control__seed_7103",
+      "variant_id": "HIP",
+      "member_id": "9BC2_native_control",
+      "seed": 7103,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/9BC2/redocking/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/9BC2_native_control/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 54.043,
+      "raw_sha256": {
+        "variants/HIP/9BC2_native_control/raw/seed_7103.log": "cda299065037ff6658ae1c490946cf10348556e136afe310be06e59deac19bfa",
+        "variants/HIP/9BC2_native_control/raw/seed_7103.xml": "a61c711f5de4ed1480baf775011cee0e2860de034088d2c46dfee8dea25f0ebd",
+        "variants/HIP/9BC2_native_control/raw/seed_7103.dlg": "c5ca6282edba8b05ce87c8dce1ca66a89d3566c2316c1ca03ae745dc28fb353d"
+      }
+    },
+    {
+      "job_id": "HIP__9BC2_native_control__seed_7207",
+      "variant_id": "HIP",
+      "member_id": "9BC2_native_control",
+      "seed": 7207,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/9BC2/redocking/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/9BC2_native_control/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 53.959,
+      "raw_sha256": {
+        "variants/HIP/9BC2_native_control/raw/seed_7207.log": "6844672c94f31c23ef4e71ebd7f4cafc2b9e580aed88215e7cd610930f0dc5a1",
+        "variants/HIP/9BC2_native_control/raw/seed_7207.dlg": "6af15f75a52603a228f4999f034718ec4941f063e7ee63a6702e4bdb77a0e204",
+        "variants/HIP/9BC2_native_control/raw/seed_7207.xml": "e8449a5d2030c0800496aa03da6b08c9bf47471c34bd588563a9ecfbe6bdc6ed"
+      }
+    },
+    {
+      "job_id": "HIP__9BC2_native_control__seed_7307",
+      "variant_id": "HIP",
+      "member_id": "9BC2_native_control",
+      "seed": 7307,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/9BC2/redocking/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/9BC2_native_control/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 53.863,
+      "raw_sha256": {
+        "variants/HIP/9BC2_native_control/raw/seed_7307.log": "7fcc099c84c8b510deefa8fbb76e042d323b1b6e6e534170590c9c0e41567a4e",
+        "variants/HIP/9BC2_native_control/raw/seed_7307.xml": "69173fbebb303e2c14f3eafdc44b058c654748f90fb64f36dbd969bedbe9ac08",
+        "variants/HIP/9BC2_native_control/raw/seed_7307.dlg": "d97f30b54743204a9c97f88ef722e0d8626ecd04c7465aba6925edabf513c543"
+      }
+    },
+    {
+      "job_id": "HIP__9BC2_native_control__seed_7411",
+      "variant_id": "HIP",
+      "member_id": "9BC2_native_control",
+      "seed": 7411,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres tools/9BC2/redocking/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/9BC2_native_control/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 54.434,
+      "raw_sha256": {
+        "variants/HIP/9BC2_native_control/raw/seed_7411.log": "1dcb5d002152668f9a814051e5870a275789342cae2081b3fdd80d0d5be0b769",
+        "variants/HIP/9BC2_native_control/raw/seed_7411.dlg": "3d97435b115e3ddf8fa355a81d6a12e8ac3db9fc15423e5f3a09427f9bb6447e",
+        "variants/HIP/9BC2_native_control/raw/seed_7411.xml": "8feb1e5a09e32e4b537ad01f37b7ad98134d4f78f087f008b4621a0fc312d3ab"
+      }
+    },
+    {
+      "job_id": "HID__9BC2_native_control__seed_7001",
+      "variant_id": "HID",
+      "member_id": "9BC2_native_control",
+      "seed": 7001,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/9BC2_native_control/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 54.467,
+      "raw_sha256": {
+        "variants/HID/9BC2_native_control/raw/seed_7001.log": "61ea9bdc59d6c1df584563b87b671e8cb7c1a925784c3c0732dbcdb63fc826d6",
+        "variants/HID/9BC2_native_control/raw/seed_7001.dlg": "5f9adfe588729a1535b4bcda6dd287bf6fae12cf9ac34930d54f00cd40f51c1d",
+        "variants/HID/9BC2_native_control/raw/seed_7001.xml": "723e691851267e97c640b1a94b53addd05214b797e4fcfadf2152533f95538d1"
+      }
+    },
+    {
+      "job_id": "HID__9BC2_native_control__seed_7103",
+      "variant_id": "HID",
+      "member_id": "9BC2_native_control",
+      "seed": 7103,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/9BC2_native_control/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 54.237,
+      "raw_sha256": {
+        "variants/HID/9BC2_native_control/raw/seed_7103.log": "17b6f4bee38dab0487c6a4cf884403c96549e11c3cf9494ef1abeaa18bf2e50b",
+        "variants/HID/9BC2_native_control/raw/seed_7103.xml": "6d066c3045c38b4ee4947b3d1d037c3b0ba36a22a6b5f302b507dbd52b0b16c4",
+        "variants/HID/9BC2_native_control/raw/seed_7103.dlg": "9e78e729ce1ebcd771742a5b7669d87a098ec181d7787140bdb7e86f2b575fed"
+      }
+    },
+    {
+      "job_id": "HID__9BC2_native_control__seed_7207",
+      "variant_id": "HID",
+      "member_id": "9BC2_native_control",
+      "seed": 7207,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/9BC2_native_control/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 54.168,
+      "raw_sha256": {
+        "variants/HID/9BC2_native_control/raw/seed_7207.log": "65ed8f8a4c09add72fef4074961b418fbe5fb67e74333054de3986fa68bafd3b",
+        "variants/HID/9BC2_native_control/raw/seed_7207.dlg": "1c1f4377ba48b7e45cd2f6393603db88c001626a71ac30c9eaf2cb8578043246",
+        "variants/HID/9BC2_native_control/raw/seed_7207.xml": "8e8f47d401f5ab8144e7c72d3a964569f6116ee3e96b7899e6ceee88441698cc"
+      }
+    },
+    {
+      "job_id": "HID__9BC2_native_control__seed_7307",
+      "variant_id": "HID",
+      "member_id": "9BC2_native_control",
+      "seed": 7307,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/9BC2_native_control/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 54.592,
+      "raw_sha256": {
+        "variants/HID/9BC2_native_control/raw/seed_7307.log": "4a403c3396f76e6530e464fa880c749a34de4cc7419c5f91429a0845abfd7d19",
+        "variants/HID/9BC2_native_control/raw/seed_7307.xml": "e7499f01ed1e6591f449b86596b5a4b6c9d366aed061679ec0c360c82407ff50",
+        "variants/HID/9BC2_native_control/raw/seed_7307.dlg": "0d0184672e8e51b8b372836ec220b734e62f61c199efcf9ff9dc26d4b1d3d206"
+      }
+    },
+    {
+      "job_id": "HID__9BC2_native_control__seed_7411",
+      "variant_id": "HID",
+      "member_id": "9BC2_native_control",
+      "seed": 7411,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/9BC2_native_control/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 54.437,
+      "raw_sha256": {
+        "variants/HID/9BC2_native_control/raw/seed_7411.log": "4b6d1ee1a4fed9b4eb637dca5465a35bfa680ea02fa485e57247aa1d3d658704",
+        "variants/HID/9BC2_native_control/raw/seed_7411.dlg": "0ffb15cf5901d3c7ebcf2dbc762ef3534ff78837379d37dea4a3e729fa350b88",
+        "variants/HID/9BC2_native_control/raw/seed_7411.xml": "7738f7f123979802bc16b3aa25048bdb88dbe249af2f76f452e5a063fb2d302a"
+      }
+    },
+    {
+      "job_id": "HIE__9BC2_native_control__seed_7001",
+      "variant_id": "HIE",
+      "member_id": "9BC2_native_control",
+      "seed": 7001,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/9BC2_native_control/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 54.6,
+      "raw_sha256": {
+        "variants/HIE/9BC2_native_control/raw/seed_7001.log": "47cb324164dfedf155f3715a98f37f2ef9c947b0ab23494c5bca42c10cc0dbc6",
+        "variants/HIE/9BC2_native_control/raw/seed_7001.dlg": "4d13293c77804326beeff9d759b9472cc098110b2faff2bf9e369a7b7338e906",
+        "variants/HIE/9BC2_native_control/raw/seed_7001.xml": "3e9df4f24cec9db9fd65994e1bab982cd9e3bee925aa80b5fcbc1e6cf3b787f8"
+      }
+    },
+    {
+      "job_id": "HIE__9BC2_native_control__seed_7103",
+      "variant_id": "HIE",
+      "member_id": "9BC2_native_control",
+      "seed": 7103,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/9BC2_native_control/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 54.297,
+      "raw_sha256": {
+        "variants/HIE/9BC2_native_control/raw/seed_7103.log": "ba66485fa8cacc2ac1afe6c91ae0302763160fbd7f7d5f5384c839f7c3c0a6e5",
+        "variants/HIE/9BC2_native_control/raw/seed_7103.xml": "0da7e407f1fde1270a770693575ccd1a30a80f14a58bcc24bb5739013d55024b",
+        "variants/HIE/9BC2_native_control/raw/seed_7103.dlg": "abeaa0f0b81d50095cb2b22616784d48b5830f9ce1c0e7e1a7ce610fe50bef34"
+      }
+    },
+    {
+      "job_id": "HIE__9BC2_native_control__seed_7207",
+      "variant_id": "HIE",
+      "member_id": "9BC2_native_control",
+      "seed": 7207,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/9BC2_native_control/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 54.38,
+      "raw_sha256": {
+        "variants/HIE/9BC2_native_control/raw/seed_7207.log": "b63a25e0f02cbaf3ebf3ea2d5dd6436026cb3332021f798e7ff224d6200b15bc",
+        "variants/HIE/9BC2_native_control/raw/seed_7207.dlg": "7fb5523dab8c809fb44bbafdc9502536960743d5b5eea9192f9a60ccd4d5de01",
+        "variants/HIE/9BC2_native_control/raw/seed_7207.xml": "3c618c8921e4f8fcafaa6366419a4e0ea777a431987d338a63df45929532a70d"
+      }
+    },
+    {
+      "job_id": "HIE__9BC2_native_control__seed_7307",
+      "variant_id": "HIE",
+      "member_id": "9BC2_native_control",
+      "seed": 7307,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/9BC2_native_control/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 54.478,
+      "raw_sha256": {
+        "variants/HIE/9BC2_native_control/raw/seed_7307.log": "4a3821f737032992333cb57445b8b44a17b9dfa609a05b4773a0fe483fbde653",
+        "variants/HIE/9BC2_native_control/raw/seed_7307.xml": "d5788c8396944a41620344f05d39e24b1a871d214dfbd91f8f8ee3833ef8dd32",
+        "variants/HIE/9BC2_native_control/raw/seed_7307.dlg": "c577f0a8cccef5962b160e2917d1a75705ec4944ed1f0c22f7842cfe6be10791"
+      }
+    },
+    {
+      "job_id": "HIE__9BC2_native_control__seed_7411",
+      "variant_id": "HIE",
+      "member_id": "9BC2_native_control",
+      "seed": 7411,
+      "runs": 50,
+      "role": "native_reference_control",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/9BC2_native_control/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 54.798,
+      "raw_sha256": {
+        "variants/HIE/9BC2_native_control/raw/seed_7411.log": "d259c3452a77222a2408843ba2e1bd611fad56f2e1786d85094f3da70991306c",
+        "variants/HIE/9BC2_native_control/raw/seed_7411.dlg": "0cef96da44ac1271a40c9422805843a62cd3762a8d53efd2dc07b2ad6fbd295b",
+        "variants/HIE/9BC2_native_control/raw/seed_7411.xml": "1d0d1d3df5e7b4df67f6d27d1b60d43c018c9f4462fd64a66eb775f3c9ee74a8"
+      }
+    },
+    {
+      "job_id": "HIP__lead_6_39_refined__seed_7001",
+      "variant_id": "HIP",
+      "member_id": "lead_6_39_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_6_39_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 18.916,
+      "raw_sha256": {
+        "variants/HIP/lead_6_39_refined/raw/seed_7001.log": "b604777aecfc427010f0fcbc1965419ae941032ca7e01c494c38c66dc1e7ff42",
+        "variants/HIP/lead_6_39_refined/raw/seed_7001.dlg": "d9cd2033f37dabb667475ea49527ed347b41d391b44ab5953534bc2563eb74f0",
+        "variants/HIP/lead_6_39_refined/raw/seed_7001.xml": "39b4f52ca5bd50a3db1ea42dac2deee3603f2c39a7cdf72635f5a6d0758674b8"
+      }
+    },
+    {
+      "job_id": "HIP__lead_6_39_refined__seed_7103",
+      "variant_id": "HIP",
+      "member_id": "lead_6_39_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_6_39_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 18.919,
+      "raw_sha256": {
+        "variants/HIP/lead_6_39_refined/raw/seed_7103.log": "bff9b8f77a28d68a38a908ae1887676cea22153ffe79c07f0399e01ce8db4452",
+        "variants/HIP/lead_6_39_refined/raw/seed_7103.xml": "14755c7132c2e4ae4f81c41c1b6e2d727d68435a436d61851bb269d8f5520d0b",
+        "variants/HIP/lead_6_39_refined/raw/seed_7103.dlg": "01d9220ef7e9de0d3310b9dc22dffde33e234252a8d7c9e7c501d8727f3fae7c"
+      }
+    },
+    {
+      "job_id": "HIP__lead_6_39_refined__seed_7207",
+      "variant_id": "HIP",
+      "member_id": "lead_6_39_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_6_39_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 18.921,
+      "raw_sha256": {
+        "variants/HIP/lead_6_39_refined/raw/seed_7207.log": "8c35ed0a5f102a0f1b2ea64c97c3bdfbc6a4caf5c5add65f55bf984f3e7ef59a",
+        "variants/HIP/lead_6_39_refined/raw/seed_7207.dlg": "e7d27da9114588339ab82f6a7fea6338ebc05283fe3cfd8654c24b1aa8afdb79",
+        "variants/HIP/lead_6_39_refined/raw/seed_7207.xml": "a90911f222e5553314d1e4ff507e4fdaa7887a0d3938f5155482db6fb904c84d"
+      }
+    },
+    {
+      "job_id": "HIP__lead_6_39_refined__seed_7307",
+      "variant_id": "HIP",
+      "member_id": "lead_6_39_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_6_39_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.896,
+      "raw_sha256": {
+        "variants/HIP/lead_6_39_refined/raw/seed_7307.log": "c1c5c74519b48690241913be1635c31cac56c76f2a60175f040df25c0bfa25ba",
+        "variants/HIP/lead_6_39_refined/raw/seed_7307.xml": "621d41b71e43b9c67a059c43f468de06175b7e079a32d33c17b0f2103c093184",
+        "variants/HIP/lead_6_39_refined/raw/seed_7307.dlg": "abc0564fc929bf6d1334bc784849b4c9c678cf18a8b971d4c49b511c18325343"
+      }
+    },
+    {
+      "job_id": "HIP__lead_6_39_refined__seed_7411",
+      "variant_id": "HIP",
+      "member_id": "lead_6_39_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_6_39_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 18.94,
+      "raw_sha256": {
+        "variants/HIP/lead_6_39_refined/raw/seed_7411.log": "56abb29b42f705dcdb033dbc5ae7d63073b68dc1f10158d15e85627383a37777",
+        "variants/HIP/lead_6_39_refined/raw/seed_7411.dlg": "646c3d5ed835e3ebb8c65f2a9606b5282e1b618eb890ecb0c814e1a052ab7b3c",
+        "variants/HIP/lead_6_39_refined/raw/seed_7411.xml": "7fafa6de4d7bb223923f57fb70d88b2b553d0123ffae0aa8d74881c94ace9f55"
+      }
+    },
+    {
+      "job_id": "HIP__lead_53_refined__seed_7001",
+      "variant_id": "HIP",
+      "member_id": "lead_53_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_53_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 22.238,
+      "raw_sha256": {
+        "variants/HIP/lead_53_refined/raw/seed_7001.log": "309155f2ce034d3245750a56eb4584895bce3c40050e6f78bbd62b10483824dd",
+        "variants/HIP/lead_53_refined/raw/seed_7001.dlg": "2090f6755ccdd3021efb4faf9cfa769a2dc90fd4d0a1c2220f3f074c4f5a693d",
+        "variants/HIP/lead_53_refined/raw/seed_7001.xml": "979b91a6ce7aa7b7d1bb82d3254e1b0805e6c0df4c637b8ed3a06133affb9bd0"
+      }
+    },
+    {
+      "job_id": "HIP__lead_53_refined__seed_7103",
+      "variant_id": "HIP",
+      "member_id": "lead_53_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_53_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 22.133,
+      "raw_sha256": {
+        "variants/HIP/lead_53_refined/raw/seed_7103.log": "45dfd9b200fa2aa7d4a2a0d0749b3bfb07d8945d5298cd45a0f21cb12af1f319",
+        "variants/HIP/lead_53_refined/raw/seed_7103.xml": "290bf778cb5f36be5c47183808d7563a9a00b311bb2fae9260b923bbeb94def7",
+        "variants/HIP/lead_53_refined/raw/seed_7103.dlg": "d2fb2a31daf2428a57279e7b7fee5a1714cfa678226f6d1cc9161215f515d86f"
+      }
+    },
+    {
+      "job_id": "HIP__lead_53_refined__seed_7207",
+      "variant_id": "HIP",
+      "member_id": "lead_53_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_53_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 22.289,
+      "raw_sha256": {
+        "variants/HIP/lead_53_refined/raw/seed_7207.log": "bff6bbc026e14cee7d881d9c5a08ffbfc1d4396774b92f6126543c1300501e22",
+        "variants/HIP/lead_53_refined/raw/seed_7207.dlg": "0f0db102bb5faf9f408e447cf83e229c8ed39ee181ceec886ed97031a38d0c7c",
+        "variants/HIP/lead_53_refined/raw/seed_7207.xml": "a10b540a1bedd8468bf3eba2b9455297f701ac64e467c931460b7740bdfeed63"
+      }
+    },
+    {
+      "job_id": "HIP__lead_53_refined__seed_7307",
+      "variant_id": "HIP",
+      "member_id": "lead_53_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_53_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.263,
+      "raw_sha256": {
+        "variants/HIP/lead_53_refined/raw/seed_7307.log": "1203706879beb8e02787cf4964b5a44042c858180a04b19450aadb3305b28f73",
+        "variants/HIP/lead_53_refined/raw/seed_7307.xml": "95328edeebf6fa6471a01e503e2047e6667f578ca791c44fb7960ce9632120bd",
+        "variants/HIP/lead_53_refined/raw/seed_7307.dlg": "e631c55822a7c4596367ada7d71ab7d96120b4f667bccc3ddeb1c109b911797f"
+      }
+    },
+    {
+      "job_id": "HIP__lead_53_refined__seed_7411",
+      "variant_id": "HIP",
+      "member_id": "lead_53_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile tools/9BC2/redocking/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIP/lead_53_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 22.238,
+      "raw_sha256": {
+        "variants/HIP/lead_53_refined/raw/seed_7411.log": "81a0bedfb68f359d92372201e03b504ccb524b2e219e2fa7bc6d8809281cdb0b",
+        "variants/HIP/lead_53_refined/raw/seed_7411.dlg": "284eb83247e5f6e1643a3a1b7193d4e998670c11febdb866c63d25a8ef4a7851",
+        "variants/HIP/lead_53_refined/raw/seed_7411.xml": "453919effecadd85c93964c021a4dde380bb15900028d9fcb60e4cef9063c40d"
+      }
+    },
+    {
+      "job_id": "HID__lead_6_39_refined__seed_7001",
+      "variant_id": "HID",
+      "member_id": "lead_6_39_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_6_39_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 18.988,
+      "raw_sha256": {
+        "variants/HID/lead_6_39_refined/raw/seed_7001.log": "11047183408ba9d7c33eac272c2074fdd07da2e7271425f580cfe43c943b9fb4",
+        "variants/HID/lead_6_39_refined/raw/seed_7001.dlg": "22047d9fff069e0615e11e68c77a0d4fa923be2999c544a81b461cc2b5122a59",
+        "variants/HID/lead_6_39_refined/raw/seed_7001.xml": "fbfe81aa401484a3ab09eee02a614cbd929d4a73ee5d48577b6b430f26b85bb1"
+      }
+    },
+    {
+      "job_id": "HID__lead_6_39_refined__seed_7103",
+      "variant_id": "HID",
+      "member_id": "lead_6_39_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_6_39_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 18.992,
+      "raw_sha256": {
+        "variants/HID/lead_6_39_refined/raw/seed_7103.log": "687bcbe3f9180ab5039c8eeeb0620b3392c2582281ee97bc8a3d02db1acda51f",
+        "variants/HID/lead_6_39_refined/raw/seed_7103.xml": "fe48e5e72bf2fab99fb91dce9ca15de958b6784c3d4030555357bd4b9affa1c3",
+        "variants/HID/lead_6_39_refined/raw/seed_7103.dlg": "5268822cb2d4448b42aa394d82e2ebed00c3057948f118bfbc414335a45a55cb"
+      }
+    },
+    {
+      "job_id": "HID__lead_6_39_refined__seed_7207",
+      "variant_id": "HID",
+      "member_id": "lead_6_39_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_6_39_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 18.91,
+      "raw_sha256": {
+        "variants/HID/lead_6_39_refined/raw/seed_7207.log": "48bf376f7d6b34f9691ab069fab0ef52cc8e73de9b4ecdf34c977a1b8293295c",
+        "variants/HID/lead_6_39_refined/raw/seed_7207.dlg": "ad8c6d505dc6a37a2e5a7dee3db640a1d57c26d8d5aee135454ed44d7e332758",
+        "variants/HID/lead_6_39_refined/raw/seed_7207.xml": "502713db6e2e1dff3d4dead9aefb14438e5be23bfaf81a651d994a82d6d741dc"
+      }
+    },
+    {
+      "job_id": "HID__lead_6_39_refined__seed_7307",
+      "variant_id": "HID",
+      "member_id": "lead_6_39_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_6_39_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.939,
+      "raw_sha256": {
+        "variants/HID/lead_6_39_refined/raw/seed_7307.log": "a98acf1b922b4c47aa99fd6729d014f6984d9cf9960b9f014061f7d19102d314",
+        "variants/HID/lead_6_39_refined/raw/seed_7307.xml": "c1cd14eb7654db2ecbfa3b926afc42de8feec73abc14497a5528075fbdcb187d",
+        "variants/HID/lead_6_39_refined/raw/seed_7307.dlg": "9eae6052633be9b5196ac3c74b52dd070f36f7fe3fe60a54b53ca13779aac3cc"
+      }
+    },
+    {
+      "job_id": "HID__lead_6_39_refined__seed_7411",
+      "variant_id": "HID",
+      "member_id": "lead_6_39_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_6_39_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 18.966,
+      "raw_sha256": {
+        "variants/HID/lead_6_39_refined/raw/seed_7411.log": "054c86f49d7c70e844211a92c3438700285e0f45af7065b45d3a070c9c6d450c",
+        "variants/HID/lead_6_39_refined/raw/seed_7411.dlg": "4e6b6ae8dcd49ed8c6286afba13e770b9cb6117b1da2b392429f9abea74028a9",
+        "variants/HID/lead_6_39_refined/raw/seed_7411.xml": "13ff77fe72b26e8710e75c18410ed101132d65ba387e30fd83946f45a42a7427"
+      }
+    },
+    {
+      "job_id": "HID__lead_53_refined__seed_7001",
+      "variant_id": "HID",
+      "member_id": "lead_53_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_53_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 22.216,
+      "raw_sha256": {
+        "variants/HID/lead_53_refined/raw/seed_7001.log": "33268296c3f5f9d2d83cc9a576df26206c19d4d4f3281ca4674151bfc39bba72",
+        "variants/HID/lead_53_refined/raw/seed_7001.dlg": "49240f5e553618a6939170fc367ed94e800e334f5e846ac47842770a796c19ce",
+        "variants/HID/lead_53_refined/raw/seed_7001.xml": "b8fdbab3e544a572b3862fe2cda8055506276014b4e10e633f5a20f25aa939a1"
+      }
+    },
+    {
+      "job_id": "HID__lead_53_refined__seed_7103",
+      "variant_id": "HID",
+      "member_id": "lead_53_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_53_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 22.25,
+      "raw_sha256": {
+        "variants/HID/lead_53_refined/raw/seed_7103.log": "a3f366eacd2cf9104c5c3c8c7bb11cdaebdb0be5a8079609c5a6bfc8cf83f456",
+        "variants/HID/lead_53_refined/raw/seed_7103.xml": "35205ca5b1a5b54c12dd04a47470e82978e5550e148d833dc97963ecedc0fc70",
+        "variants/HID/lead_53_refined/raw/seed_7103.dlg": "49b8a25a712c731da663f3ab78c633e76f8010a2dbbc168f8bfa1307b0cd07a8"
+      }
+    },
+    {
+      "job_id": "HID__lead_53_refined__seed_7207",
+      "variant_id": "HID",
+      "member_id": "lead_53_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_53_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 22.243,
+      "raw_sha256": {
+        "variants/HID/lead_53_refined/raw/seed_7207.log": "d5aa7c310aab4ef40452d4afc4ac1bee330e24f7c800a6ae25664e6241d29ee1",
+        "variants/HID/lead_53_refined/raw/seed_7207.dlg": "9012caba0953ef608a10af69696bf9b7bee8fe9d9fb49181b47e794506d1579d",
+        "variants/HID/lead_53_refined/raw/seed_7207.xml": "0d5c301d3a62704847d4800623a95b77fd8687acab7b48cc5ff317b739cc3e47"
+      }
+    },
+    {
+      "job_id": "HID__lead_53_refined__seed_7307",
+      "variant_id": "HID",
+      "member_id": "lead_53_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_53_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.119,
+      "raw_sha256": {
+        "variants/HID/lead_53_refined/raw/seed_7307.log": "47f8ad6d736819c8057bef3225f8588f844b58527cd6ee89277bcd8debe74b50",
+        "variants/HID/lead_53_refined/raw/seed_7307.xml": "d025e481b8c886573c09eff2c4ee89b00200e03f3e66bad2cd0d2e430f7bdd4c",
+        "variants/HID/lead_53_refined/raw/seed_7307.dlg": "9a7ee275c16bdfea975a04ec5008169f5a00a83a2024c58cec7b9d7195a1cb44"
+      }
+    },
+    {
+      "job_id": "HID__lead_53_refined__seed_7411",
+      "variant_id": "HID",
+      "member_id": "lead_53_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HID/lead_53_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 22.124,
+      "raw_sha256": {
+        "variants/HID/lead_53_refined/raw/seed_7411.log": "efb99fc130bf3868dadd0c44ab6bbe8aad64d67342d525bf37393c50bc5796f4",
+        "variants/HID/lead_53_refined/raw/seed_7411.dlg": "8f4fe10132e5a4af1374670415497ad367ccf9441917e678126c689e58e2bc80",
+        "variants/HID/lead_53_refined/raw/seed_7411.xml": "13ef88a6f0f77e1161d791b63083464a87cf2b4a708fd72108cd440d46943955"
+      }
+    },
+    {
+      "job_id": "HIE__lead_6_39_refined__seed_7001",
+      "variant_id": "HIE",
+      "member_id": "lead_6_39_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_6_39_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 18.984,
+      "raw_sha256": {
+        "variants/HIE/lead_6_39_refined/raw/seed_7001.log": "3a904c41662eabd848947602221e37cf2de8d0bd8f96fbe9b8d92761b01ca439",
+        "variants/HIE/lead_6_39_refined/raw/seed_7001.dlg": "51d96da3c7d79671859b38902b2dc26354203e8e878c0f9ddf37d149c46c20c6",
+        "variants/HIE/lead_6_39_refined/raw/seed_7001.xml": "e0f5abe8c01b81d1bb0ce4d193c1735a983c1df97af9c1ab299344ba0f50b2b4"
+      }
+    },
+    {
+      "job_id": "HIE__lead_6_39_refined__seed_7103",
+      "variant_id": "HIE",
+      "member_id": "lead_6_39_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_6_39_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 18.982,
+      "raw_sha256": {
+        "variants/HIE/lead_6_39_refined/raw/seed_7103.log": "c0a60d7a28905bdc5d63b16aceecdb77efce909b5c58ab6ea24714f14cf521fd",
+        "variants/HIE/lead_6_39_refined/raw/seed_7103.xml": "f333c2897ba02058821959b7a040dc3bb4a9912b95051214871d42dbfa21926e",
+        "variants/HIE/lead_6_39_refined/raw/seed_7103.dlg": "d63bbe4310c1830fdd3579402f0aaa2c2f99ac9ba2e8f2ae110021e9fea915a2"
+      }
+    },
+    {
+      "job_id": "HIE__lead_6_39_refined__seed_7207",
+      "variant_id": "HIE",
+      "member_id": "lead_6_39_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_6_39_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 18.941,
+      "raw_sha256": {
+        "variants/HIE/lead_6_39_refined/raw/seed_7207.log": "65becb72fae2e133139b92a8434c811ecded9b015875d2a59442c744adf9c88a",
+        "variants/HIE/lead_6_39_refined/raw/seed_7207.dlg": "98fb68b820170d6ff57ba323906e9f63806ea96b2c4a7ba8ca7dacb8f1dba0df",
+        "variants/HIE/lead_6_39_refined/raw/seed_7207.xml": "53b4917c946197366e3360cbc6c4c8dc1b50bc7f4fc161eb4484fe7fffe47824"
+      }
+    },
+    {
+      "job_id": "HIE__lead_6_39_refined__seed_7307",
+      "variant_id": "HIE",
+      "member_id": "lead_6_39_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_6_39_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 18.894,
+      "raw_sha256": {
+        "variants/HIE/lead_6_39_refined/raw/seed_7307.log": "2e62ba0dec87be5181d71bebe520cc3f49149ea029a643bf0ace2d65b78c1e39",
+        "variants/HIE/lead_6_39_refined/raw/seed_7307.xml": "f32be50cd0c256be7190083838217e7ea88f24d82da56d6c574b57e60fb9358a",
+        "variants/HIE/lead_6_39_refined/raw/seed_7307.dlg": "4aa8566a5fa8f46f80bfa88a91367b77f8141533a7b8276332a354327ed6ac5c"
+      }
+    },
+    {
+      "job_id": "HIE__lead_6_39_refined__seed_7411",
+      "variant_id": "HIE",
+      "member_id": "lead_6_39_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_6_39_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 18.918,
+      "raw_sha256": {
+        "variants/HIE/lead_6_39_refined/raw/seed_7411.log": "874ae5639380720c8890fa3c1db7ba6691a250c5bc46814d0f5702538e26b72f",
+        "variants/HIE/lead_6_39_refined/raw/seed_7411.dlg": "4627e3b05ef7db92457c675869d1f4a74160c681c1d14f20860067dca5922f5a",
+        "variants/HIE/lead_6_39_refined/raw/seed_7411.xml": "c4442163662f9dcc0125773aa177cae6092245f49337c3a76b9aa0a81efd9ddd"
+      }
+    },
+    {
+      "job_id": "HIE__lead_53_refined__seed_7001",
+      "variant_id": "HIE",
+      "member_id": "lead_53_refined",
+      "seed": 7001,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7001,8001,9001 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_53_refined/raw/seed_7001",
+      "exit_code": 0,
+      "elapsed_seconds": 22.338,
+      "raw_sha256": {
+        "variants/HIE/lead_53_refined/raw/seed_7001.log": "bbc67df7c77cb1d85610fe724c3ed0401f7af305a3423c249430fee20503d24b",
+        "variants/HIE/lead_53_refined/raw/seed_7001.dlg": "b54c1af93d62066bd07bb21512ffb2fddd18a9457e847ee8714a47e2682f5db1",
+        "variants/HIE/lead_53_refined/raw/seed_7001.xml": "4814730eb7ff0d489ffccee4663e6816ecae8e9d40a7ed9e781c7a8ab7fdebc0"
+      }
+    },
+    {
+      "job_id": "HIE__lead_53_refined__seed_7103",
+      "variant_id": "HIE",
+      "member_id": "lead_53_refined",
+      "seed": 7103,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7103,8103,9103 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_53_refined/raw/seed_7103",
+      "exit_code": 0,
+      "elapsed_seconds": 22.223,
+      "raw_sha256": {
+        "variants/HIE/lead_53_refined/raw/seed_7103.log": "90bceddbb7d97f9f2c94f9c1d2bff59c661bcc960ad13cccd779dd4bb46ab8a9",
+        "variants/HIE/lead_53_refined/raw/seed_7103.xml": "1089d240bda5e5e5fd8f807860a2ca675644c926d9250291f3948b2c4b5ff8bd",
+        "variants/HIE/lead_53_refined/raw/seed_7103.dlg": "d4f73d13946dac5c47052344b91e8d878bedf8819218e03f335040a10689a915"
+      }
+    },
+    {
+      "job_id": "HIE__lead_53_refined__seed_7207",
+      "variant_id": "HIE",
+      "member_id": "lead_53_refined",
+      "seed": 7207,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7207,8207,9207 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_53_refined/raw/seed_7207",
+      "exit_code": 0,
+      "elapsed_seconds": 22.182,
+      "raw_sha256": {
+        "variants/HIE/lead_53_refined/raw/seed_7207.log": "89acc9ba387541d0f781e6f5ceed0ef2b80d2ac7229849fb077892294a906efe",
+        "variants/HIE/lead_53_refined/raw/seed_7207.dlg": "5ff70c7981fe98862556a8e1d5927325a455ca0c92fc5dff1c6b88df50cdfcda",
+        "variants/HIE/lead_53_refined/raw/seed_7207.xml": "e3d61f7ae9d07b7b48452ae31cfac411266cb5182f1c4a841ceba0a32e79a9cc"
+      }
+    },
+    {
+      "job_id": "HIE__lead_53_refined__seed_7307",
+      "variant_id": "HIE",
+      "member_id": "lead_53_refined",
+      "seed": 7307,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7307,8307,9307 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_53_refined/raw/seed_7307",
+      "exit_code": 0,
+      "elapsed_seconds": 22.144,
+      "raw_sha256": {
+        "variants/HIE/lead_53_refined/raw/seed_7307.log": "8d1b2aaa2fa901b478f20c9e63bfee5bd0d703a35bbbfbe5fa16cd96ca96f25d",
+        "variants/HIE/lead_53_refined/raw/seed_7307.xml": "ae1b4cae6822d30732f070745a097568fbad1742d15db109ed99f7b0d2cf044d",
+        "variants/HIE/lead_53_refined/raw/seed_7307.dlg": "3d1143a4fa6c73de19a1eb44f34c6876b4b3ccea040cc173769633fc24c5d0a3"
+      }
+    },
+    {
+      "job_id": "HIE__lead_53_refined__seed_7411",
+      "variant_id": "HIE",
+      "member_id": "lead_53_refined",
+      "seed": 7411,
+      "runs": 50,
+      "role": "protonation_lead",
+      "command": "tools/AutoDock-GPU/bin/autodock_gpu --flexres runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt --ffile runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld --nrun 50 --nev 2500000 --ngen 42000 --psize 150 --lsit 300 --heuristics 0 --autostop 0 --seed 7411,8411,9411 --resnam runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/variants/HIE/lead_53_refined/raw/seed_7411",
+      "exit_code": 0,
+      "elapsed_seconds": 22.544,
+      "raw_sha256": {
+        "variants/HIE/lead_53_refined/raw/seed_7411.log": "1293ee61e9c88fc4bd5de26d567430da2a47d14b56142836855892e14fc98156",
+        "variants/HIE/lead_53_refined/raw/seed_7411.dlg": "05a86fe05e09487f438ae0e95286ad045512ac828c8a4cfc9721ffaaa207aba1",
+        "variants/HIE/lead_53_refined/raw/seed_7411.xml": "539a16202ac7d9428b402d5b1c389ff0b1b6a5fac7ef533d7c936928bb856027"
+      }
+    }
+  ],
+  "docking_performed": true,
+  "planned_jobs": 45,
+  "planned_searches": 2250,
+  "scope": "Controlled 9BC2 His335 HIP/HID/HIE protonation sensitivity for both equal-budget validated leads; only His335 protonation, types, charges, and grid maps change; not a pKa calculation or affinity prediction",
+  "input_sha256": {
+    "runs/his335_sensitivity.toml": "1b95c310b94b0d41f8f7b272f470a2dd5542735bf70b027384b274b60cb22aba",
+    "scripts/docking/his335_sensitivity.py": "8d935626deaeaa5a22a04c895fa654cd255001e0201f32fba65ab3dd1c45d801",
+    "scripts/docking/his335_sensitivity.r": "c4d5dfbb6c0a76ac4c696e56515169e50679927985120a25da217f9568c0e368",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json": "90dbdcee88f636f14aad483cd204baa8ae55245e0c845da683a6f7b07c21f3b7",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/review.json": "78ee942a27649f50717d0e6bcfdf56621720900b418d01e220ed85e8ec720cf2",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/experiment.json": "70e94050b1bdd65d5d7e2a69a5d2113f16da8e0e092c2d937625995a832ef3c2",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/analysis.json": "ceca4ef9d1e4f1b73019de943f81d061d3e6de7d9c66260af9dc41ae9c7221c3",
+    "runs/redocking.toml": "7bf5393a6bc9f95adf50c75c17f136de518924dae645bd06ad2fb25363300b6a",
+    "runs/candidate_docking.toml": "1617ac577190ae6ee3d2609a93930e77871f98eec813faa647af6cbba9be8def",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "scripts/docking/analyze_protonation.py": "811324cebd762ba4e6182f95cfd95821c75661d2c7fce214e82878276cf198fd",
+    "scripts/docking/glu329_sensitivity.py": "cb8ead261175d45bc83d924085e1a74fb729500622c6b4e69cf64448150bcc70",
+    "scripts/docking/dock_candidates.py": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+    "scripts/docking/run_redocking.py": "9258977d84600ae767f224a990b303ee769565c71854f93f7b21170f68330387",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/his335_atoms.csv": "65547d3a8ba9a2964a165f35900dea3e95eb4b1636bb0491e8c5262b4be88601",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_start.sdf": "99ce1256d6f98488a9428aab3c9d7d8db505c6472159ee088ca6684b89f6fe76",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt": "5f073742d4830bb57520ee881a9aeaf714100c32bfd043a4f53d22ef264aee6e",
+    "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/refined_representative.sdf": "b652d3b97842e30779f65d874eec11213bdb191204c842480b1a94d6a1df2bfb",
+    "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/unrefined_matched_control.sdf": "e0c891f621a1b02ef453fddb4d3bb447d321628078a938e68e4cd87ada21d21b",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_start.sdf": "e3da3cbbac4d1464fbd79be2b585ae0d0a8a62b42ca4920c7b026b1d21db49ef",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt": "5f4936397c12f14ac44c84afa5ad8bbadeef669aab318026c1bf008380437c0c",
+    "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/refined_representative.sdf": "ece992b1c4108ac75c20140973193b066c853f5dd3096ea336f81a18ee1fd3ef",
+    "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/unrefined_matched_control.sdf": "80af7589a7de7929d7a39820867bbdaba07eb908eb3eee11ba30a540008f477a",
+    "tools/9BC2/redocking/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "tools/9BC2/redocking/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "tools/9BC2/redocking/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "tools/9BC2/redocking/grids/autogrid.glg": "1477c954df6cba2bec26083f88c27e67d71b657fbe40a69c0e7ad0623ca1b3d0",
+    "tools/9BC2/redocking/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "tools/9BC2/redocking/grids/receptor_rigid.A.map": "7b0874ae9b32047db8560ea845ed3ac876760241d9039ed651682735aa4be332",
+    "tools/9BC2/redocking/grids/receptor_rigid.B.map": "4cc8c99bad74d53f412097b60f79a3ba6eb55e21c0d89048eb4cb344cc06b1f0",
+    "tools/9BC2/redocking/grids/receptor_rigid.Br.map": "d9b95e1018f1dbcb960ed8438f1ab0cffead18f5ab85fd520ff3fa2fe791212f",
+    "tools/9BC2/redocking/grids/receptor_rigid.C.map": "92f1c0d6d4bb987daff4229795005b4a81a6f8b34de6d60109676bd84c953233",
+    "tools/9BC2/redocking/grids/receptor_rigid.Cl.map": "b6d8bbf02929cdd79c2dd37f5648ca4ce0afc87d5386ff1c4fe227f9e806375d",
+    "tools/9BC2/redocking/grids/receptor_rigid.F.map": "3d0e4dbb9d73a6e4e4164c80d9164687f714067bee92b03729d0a38ecea79a6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.HD.map": "c4cabdba0951f160a4f6d11415bcdb4b1dabf560fa0825d9f89a8b4bce4407fc",
+    "tools/9BC2/redocking/grids/receptor_rigid.I.map": "953a9aaae835a0a2340aacfd338479964f42be2cf6873ff9e7623a0b8900e796",
+    "tools/9BC2/redocking/grids/receptor_rigid.N.map": "13cf1c850e342788a98562a6801dc042ab476b0928259c08906256ff6417c02e",
+    "tools/9BC2/redocking/grids/receptor_rigid.NA.map": "4be064ec2f487e9544db23c0a9c0d38105149ad0435588bc99d51fc4b737ca39",
+    "tools/9BC2/redocking/grids/receptor_rigid.OA.map": "8c754f9fad63ac363ec28d0d29b20dfbc1cdbb7146a610968ad89b9763542f19",
+    "tools/9BC2/redocking/grids/receptor_rigid.P.map": "8ae7a6fda1aff511401ada8a22c6c184618a73cbe035216daa41dc0db8a2b7dc",
+    "tools/9BC2/redocking/grids/receptor_rigid.S.map": "bf2d79b4d08384fca2e8ef1aca34058589326d4f0b56755a9ed48a0184da6743",
+    "tools/9BC2/redocking/grids/receptor_rigid.SA.map": "0e0f603bab0e026fe262bee34201a91bfec174318aeffc4383b8189cd966f21e",
+    "tools/9BC2/redocking/grids/receptor_rigid.Si.map": "68ec0049d1ba7e1bd89171c7e06aeeaf3a67aa4fbd7b837979078d450bcacfe3",
+    "tools/9BC2/redocking/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "tools/9BC2/redocking/grids/receptor_rigid.e.map": "ee1e978d860abcc9500f2a3c2a95ed3a77910d649c77ffbc939a5346de670b6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "tools/9BC2/redocking/grids/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/receptor_rigid.pdbqt": "18202f1a0eb7f8589bedc3aa13f9d56862294298c3063eded8f5f817a9692faa",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/autogrid.glg": "bd0a26a2ae69d12d268f16ef46b14a9e14f1291d1b29454daa88a2d128f16eb6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.A.map": "fb5510f8c78375e72ea973f8f4c32f8c11eeaa1f9dcac8a2e3454b092d70e21c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.B.map": "b1e67030ceb87b0708a5310e8748e6c2bd893a0d31556feca0fcef99176368bd",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Br.map": "6d588178eb419105694bd2ffeed38df04b303599118f239850c523c9c1c8865b",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.C.map": "81cffc635a8d3f4b21ca0aee607a03266abe784571b2c62d52c5439bc056b132",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Cl.map": "3f4ac137d5a53c0082815b0fc160d98d2a9bc2c41f1eb9d4418ccea2cee32b6a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.F.map": "32c2d333090c0f92cce9b4f5b949b1642495c72e5a5c12b0515d6c64caa0ebeb",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.HD.map": "3d9aec989b9bb7356d529d70de591e0a83c8b354816b8b8b48fce40672470839",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.I.map": "8a8d6e46e97f3e60c8f590450d8aa8d024050d6eec82a0a54d008eac948a0f0c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.N.map": "460f9a7a919a88bf634590e86caae0e6672de09c000381c1050b4eac95fc4d29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.NA.map": "9c7c4cc9bc59d0e09c60391ae32e2fecb8e81f16ec5501bf2fb060803fc45518",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.OA.map": "a61e37c7f4d78615a59cea8177d545157c842fc62aa247c2eabfdb2153a0fda4",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.P.map": "2b0a13fc6c7e3e783d16ecb5b6f44a3f924d7b553001a7cf4e22283db243e8bd",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.S.map": "fd847fbdd570248ef72c1505243a46d5407116fa7e8ee1f80873a2d0e68a0004",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.SA.map": "20f55b35c558fd4aeef97a1e961e2ff6993930c0d5ea04a82cb05cdbaeb6b005",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Si.map": "c842bcda2c7d103d139580d128f75b064bf6d7c0d1fc03b388d45df32f00b0f6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.e.map": "7dc22836a2f51170e3e145dac48f845cd8e7a9c53683a75de38f37a17c2a56c0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.pdbqt": "18202f1a0eb7f8589bedc3aa13f9d56862294298c3063eded8f5f817a9692faa",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/receptor_rigid.pdbqt": "b1f5e2f906e86e819a72292a0b83074c2fc115ae86bd2efd31c2137a9e22651d",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/autogrid.glg": "cef51294edb5e482f5ef7b552e0e033f8264c6025dc41cf7429d01abf18cb36a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.A.map": "dab900358b2018939bfa3dd2be9c82fb610b858205b8f35f98192eb860c49640",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.B.map": "a75feef4cc18aa7aa4e6d9b3cb41ef96276951a4f08ffca772465130314eb07c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Br.map": "3f624ee6248d4d3022ad63b18f3e4050ea1dc96f854538089a93578d37df19b5",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.C.map": "1509046b08aea011ba918fc0db6856c32eedfa93f6e8e467a003e6fb9776417a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Cl.map": "edd92d7d0a8fad28430ba4122da4f1938ed5ec41254ec9f980d2b328140e9736",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.F.map": "b00c85709be7a798f8c1fe8a96157b963a4ae727cf2cded1be20feafaea8c2c3",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.HD.map": "4aff52527af360ce33bec70d7ac2ce22d2aa81ad8c734c95af6ca7d3e02ec280",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.I.map": "3b7806beaf3c7dfd7b6ac74ca05996ae88bcace401b90dcc8a70b81e3ba63259",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.N.map": "38341a3e76caa708cc3535f7c42142ecf8b5e5cb623beceed925af85ad03f132",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.NA.map": "6ab6622b9bee70f797d6641c3249b588da41cc6eb3c234bad6633b3917033491",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.OA.map": "b9bee5b388dce0014643aaeb3f8da960d3ca4247dc78f6bf4e08af7f3df12e22",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.P.map": "72b9e044f3555ab61f7c087d6ad56d427fb220270e9a0c6fdb2060ca66d176bf",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.S.map": "1c6522fe40737ce3780ee80553ae3667423b48de7c24127ae9c3b69ffe5c7e1f",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.SA.map": "dd2c9bff545ce3c932683924bb0dda0ea2a1b5edf74d39d38d9fdc829bdad72b",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Si.map": "d2dd2e8633c7f089dfcfde96751d136f5a97d103e24b8145a62db61d513c02ba",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.e.map": "a6c7673d473784c4fa42ce264cd3da4e1cfa3dcb3035614390ef09f3a8c54940",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.pdbqt": "b1f5e2f906e86e819a72292a0b83074c2fc115ae86bd2efd31c2137a9e22651d"
+  },
+  "executed_searches": 2250,
+  "output_sha256": {
+    "report.md": "fa879f732f7e33ddd939eea75eb4cc66634d0ab31afd693a472e19a8dba32c7d",
+    "his335_sensitivity.pdf": "1217e2a7968b0cb3a2da8bf8e7f5ea784c34d232067a048b259caa24c1ec8a28",
+    "atom_contacts.csv": "a659fa14bcd60738a43c739ec968a1eabbc8dda740a525891e157ca0a41de67f",
+    "case_summary.csv": "4589a0e38811a42cad68acc5e4e18f24276ce9db01b915c1213af584af49484b",
+    "his335_atoms.csv": "65547d3a8ba9a2964a165f35900dea3e95eb4b1636bb0491e8c5262b4be88601",
+    "hydrogen_bond_candidates.csv": "ecfd3c579f35f59289237052bb7a2b46d7f8ffc6720ebab8cddf275c296b4676",
+    "native_summary.csv": "bd6c6b1635bb92399a5844355e01e7566e4723c804bdc7810f429a6372f2507a",
+    "paired_state_comparison.csv": "5b23df11dbd87c068be30a23d7f0360748d373b5da020ef2b52bb3f347d43305",
+    "pose_contact_profiles.csv": "ac16fb7c39b58d5e15a06cf4fff38e32ba6defe6b845432df4c9b5060b676695",
+    "pose_metrics.csv": "5944a0b01028432b5929f6a3d253b20cc981d61f4a52e64b3bb1e56ade751d60",
+    "post_docking_strain.csv": "d77fc102bca03eed00b61d789260b53ea61f9685cce437cf4f0f5750c2d1a2c4",
+    "seed_winners.csv": "691bb7f67db26f6f7d11cd196b6d6017463b80ec1853bca45a6a57407c0a275c",
+    "H_optimized_docked_geometries.sdf": "778b5c2c4357c8d3de56e097abb5650757e35fc9c5cf59586927d90400d94822",
+    "poses/HID__lead_53_refined_top5.sdf": "ea6be554abe5ba54ad98bf01408bc6b245a524831b6254989a5bf01649d44ed5",
+    "poses/HID__lead_6_39_refined_top5.sdf": "0190e428c5183ed28aa4f5f216c408276a2d85f9465eb2f8433222acae5c107f",
+    "poses/HIE__lead_53_refined_top5.sdf": "d78a96d72c628e4fe626bd8c400d179ffaf6a9906460b8ed072d7658282e3d92",
+    "poses/HIE__lead_6_39_refined_top5.sdf": "715267e3e854a90aa5b0f6237e8aaaa5403a629d041882f31c68e4ddac9deaba",
+    "poses/HIP__lead_53_refined_top5.sdf": "7f4c8be98f583d4e8eb282a5587b6b38049df154df18f73030bc6c6bfaa65d17",
+    "poses/HIP__lead_6_39_refined_top5.sdf": "fe39941760967b7b5fec23baf19181256eeba7508785a19b0f05755028c202e9",
+    "views/HID__lead_53_refined.png": "73372efc458ed31b2eee9f1531d92923552bef36f026fe4de90367cdb42d32ca",
+    "views/HID__lead_6_39_refined.png": "2b54b940efbc19d7ad4722580dc4120112200bc0dbbf61245d02881bc67a2587",
+    "views/HIE__lead_53_refined.png": "51ccd7581c040a85ec3becc13a499ce5aeb288de147a41310463501351f7c768",
+    "views/HIE__lead_6_39_refined.png": "772d6608970c643a7422e2db036d78c8dc96a908499d455c8210b6c66eb8335f",
+    "views/HIP__lead_53_refined.png": "d52e97a3e254ef9fa527bbbf434c4362bddc73ecdf5349daecb6c9e00e113616",
+    "views/HIP__lead_6_39_refined.png": "58a5817607d4393704c993fc0fd9436abffe63a025e5583db272048a5be94980",
+    "variants/HID/9BC2_native_control/pose_metrics.csv": "69cef7248863080a47dc00a4b5b2f60505ccc913268dcd9943d45db3c51abf32",
+    "variants/HID/9BC2_native_control/poses/seed_7001_top5.sdf": "5b3cdfd4acbb98ab70ed62dcc1184ccf45c7e51950e4032b6607a06768b2bc5a",
+    "variants/HID/9BC2_native_control/poses/seed_7103_top5.sdf": "1a3bba8756e3aa7539755a2a995a547ded887d720623ec6420a957172b4ac2a7",
+    "variants/HID/9BC2_native_control/poses/seed_7207_top5.sdf": "d7f46b92bafbec41c8d0acafe1436c3a48553788a0d58e00ee7228ee9e57080f",
+    "variants/HID/9BC2_native_control/poses/seed_7307_top5.sdf": "a66dba1bfe42189d78cda419a21b4f1772db3f6788be1ab2d7080422cc713ee6",
+    "variants/HID/9BC2_native_control/poses/seed_7411_top5.sdf": "48828fdfdf92551847aca55e69bdabf56c1c8e0790224d25db4087ae3a630569",
+    "variants/HID/9BC2_native_control/seed_metrics.csv": "e9aa5f286726941067fbe3d2cc6a2f1e25e2bc647eeb7e290f73553388cc31eb",
+    "variants/HIE/9BC2_native_control/pose_metrics.csv": "b75a0e832b1e0973513e6a3a85ab9d479d15ba8261f67422511fb15ac7895438",
+    "variants/HIE/9BC2_native_control/poses/seed_7001_top5.sdf": "cd61fae64b5c4d639f7f7155241f71e1e1e5d0491165ac6313b55f5fc1be6c2f",
+    "variants/HIE/9BC2_native_control/poses/seed_7103_top5.sdf": "a34841f9427d64a3a7c680b8c897f09ae0632e4e55d1c6d07326a978f783ea21",
+    "variants/HIE/9BC2_native_control/poses/seed_7207_top5.sdf": "0d0c3b0c8462758bf3bd2bcd2d605c1b28f90d1dc819ea0bcc084996816ad7aa",
+    "variants/HIE/9BC2_native_control/poses/seed_7307_top5.sdf": "501b35031398651a527697f1f4b0e91039788ddcafd6c4c8b2b3f3d69237dbb6",
+    "variants/HIE/9BC2_native_control/poses/seed_7411_top5.sdf": "02dcc81276fcd69cb5cc228f890006c00358b6bc4dc0d7ded573ebf0e151a788",
+    "variants/HIE/9BC2_native_control/seed_metrics.csv": "da87fe262e6e6aca02e4f9c469e62d221e48989ee2f9861077afae9ba2d7505e",
+    "variants/HIP/9BC2_native_control/pose_metrics.csv": "a1861a00ab45e78a921420d7c8f30c42a050a1f97385fb532c6edeb3b355849b",
+    "variants/HIP/9BC2_native_control/poses/seed_7001_top5.sdf": "192472ef698743471adb857a7786d927637f2aa59340a19ec1b29f9b9b45578b",
+    "variants/HIP/9BC2_native_control/poses/seed_7103_top5.sdf": "1dce73cabf1f02024648c09075d3689f8c05d69f1bdcd0c92d1f814a5f01e203",
+    "variants/HIP/9BC2_native_control/poses/seed_7207_top5.sdf": "3f6b3b77bf446931ab207b160a58d26a22f022bbe2d3291c114d3568267c0379",
+    "variants/HIP/9BC2_native_control/poses/seed_7307_top5.sdf": "5a61ca40d33fe5db140d219d2359ae08128f1feec47fd0213212e62ff89b801e",
+    "variants/HIP/9BC2_native_control/poses/seed_7411_top5.sdf": "ba876264121c8bd145dc5961395fafc0677ecfbf2347f2d8e08b2a4e41f695fe",
+    "variants/HIP/9BC2_native_control/seed_metrics.csv": "950411a26d198cb9b7c9bcf04b47abdd50adab398c309bb7761a0f644875967e",
+    "analysis.json": "1b2247ae9023c09132e46a7e1d20331feb4b2fcf10ee17c5b321f0c6b5b8e5ee"
+  }
+}

@@ -51,3 +51,10 @@ runs/*/receptor_sensitivity/*/variants/*/*/raw/
 
 runs/*/paired_redocking/*/inputs/*/raw/
 runs/*/paired_redocking/*/variants/*/*/raw/
+
+runs/*/packing_redocking/*/inputs/*/raw/
+runs/*/packing_redocking/*/variants/*/*/raw/
+
+runs/*/protonation_sensitivity/*/receptors/*/grids/
+runs/*/protonation_sensitivity/*/receptors/*/raw/
+runs/*/protonation_sensitivity/*/variants/*/*/raw/

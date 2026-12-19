@@ -1,0 +1,896 @@
+{
+  "status": "complete",
+  "source_manifest_input_sha256": {
+    "runs/his335_sensitivity.toml": "1b95c310b94b0d41f8f7b272f470a2dd5542735bf70b027384b274b60cb22aba",
+    "scripts/docking/his335_sensitivity.py": "8d935626deaeaa5a22a04c895fa654cd255001e0201f32fba65ab3dd1c45d801",
+    "scripts/docking/his335_sensitivity.r": "c4d5dfbb6c0a76ac4c696e56515169e50679927985120a25da217f9568c0e368",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json": "90dbdcee88f636f14aad483cd204baa8ae55245e0c845da683a6f7b07c21f3b7",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/review.json": "78ee942a27649f50717d0e6bcfdf56621720900b418d01e220ed85e8ec720cf2",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/experiment.json": "70e94050b1bdd65d5d7e2a69a5d2113f16da8e0e092c2d937625995a832ef3c2",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/analysis.json": "ceca4ef9d1e4f1b73019de943f81d061d3e6de7d9c66260af9dc41ae9c7221c3",
+    "runs/redocking.toml": "7bf5393a6bc9f95adf50c75c17f136de518924dae645bd06ad2fb25363300b6a",
+    "runs/candidate_docking.toml": "1617ac577190ae6ee3d2609a93930e77871f98eec813faa647af6cbba9be8def",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "scripts/docking/analyze_protonation.py": "811324cebd762ba4e6182f95cfd95821c75661d2c7fce214e82878276cf198fd",
+    "scripts/docking/glu329_sensitivity.py": "cb8ead261175d45bc83d924085e1a74fb729500622c6b4e69cf64448150bcc70",
+    "scripts/docking/dock_candidates.py": "3aed2ac159309989ee353586732c64a33e790bc63c9b9be399822cada0d59498",
+    "scripts/docking/run_redocking.py": "9258977d84600ae767f224a990b303ee769565c71854f93f7b21170f68330387",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/his335_atoms.csv": "65547d3a8ba9a2964a165f35900dea3e95eb4b1636bb0491e8c5262b4be88601",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_start.sdf": "99ce1256d6f98488a9428aab3c9d7d8db505c6472159ee088ca6684b89f6fe76",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/inputs/refined/adduct_flex.pdbqt": "5f073742d4830bb57520ee881a9aeaf714100c32bfd043a4f53d22ef264aee6e",
+    "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/refined_representative.sdf": "b652d3b97842e30779f65d874eec11213bdb191204c842480b1a94d6a1df2bfb",
+    "runs/2026-12-12_03-20-53.983620Z/restrained_refinement/2026-12-18_21-22-33.554419Z/unrefined_matched_control.sdf": "e0c891f621a1b02ef453fddb4d3bb447d321628078a938e68e4cd87ada21d21b",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_start.sdf": "e3da3cbbac4d1464fbd79be2b585ae0d0a8a62b42ca4920c7b026b1d21db49ef",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/inputs/refined/adduct_flex.pdbqt": "5f4936397c12f14ac44c84afa5ad8bbadeef669aab318026c1bf008380437c0c",
+    "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/refined_representative.sdf": "ece992b1c4108ac75c20140973193b066c853f5dd3096ea336f81a18ee1fd3ef",
+    "runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/unrefined_matched_control.sdf": "80af7589a7de7929d7a39820867bbdaba07eb908eb3eee11ba30a540008f477a",
+    "tools/9BC2/redocking/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "tools/9BC2/redocking/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "tools/9BC2/redocking/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "tools/9BC2/redocking/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "tools/9BC2/redocking/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "tools/9BC2/redocking/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "tools/9BC2/redocking/grids/autogrid.glg": "1477c954df6cba2bec26083f88c27e67d71b657fbe40a69c0e7ad0623ca1b3d0",
+    "tools/9BC2/redocking/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "tools/9BC2/redocking/grids/receptor_rigid.A.map": "7b0874ae9b32047db8560ea845ed3ac876760241d9039ed651682735aa4be332",
+    "tools/9BC2/redocking/grids/receptor_rigid.B.map": "4cc8c99bad74d53f412097b60f79a3ba6eb55e21c0d89048eb4cb344cc06b1f0",
+    "tools/9BC2/redocking/grids/receptor_rigid.Br.map": "d9b95e1018f1dbcb960ed8438f1ab0cffead18f5ab85fd520ff3fa2fe791212f",
+    "tools/9BC2/redocking/grids/receptor_rigid.C.map": "92f1c0d6d4bb987daff4229795005b4a81a6f8b34de6d60109676bd84c953233",
+    "tools/9BC2/redocking/grids/receptor_rigid.Cl.map": "b6d8bbf02929cdd79c2dd37f5648ca4ce0afc87d5386ff1c4fe227f9e806375d",
+    "tools/9BC2/redocking/grids/receptor_rigid.F.map": "3d0e4dbb9d73a6e4e4164c80d9164687f714067bee92b03729d0a38ecea79a6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.HD.map": "c4cabdba0951f160a4f6d11415bcdb4b1dabf560fa0825d9f89a8b4bce4407fc",
+    "tools/9BC2/redocking/grids/receptor_rigid.I.map": "953a9aaae835a0a2340aacfd338479964f42be2cf6873ff9e7623a0b8900e796",
+    "tools/9BC2/redocking/grids/receptor_rigid.N.map": "13cf1c850e342788a98562a6801dc042ab476b0928259c08906256ff6417c02e",
+    "tools/9BC2/redocking/grids/receptor_rigid.NA.map": "4be064ec2f487e9544db23c0a9c0d38105149ad0435588bc99d51fc4b737ca39",
+    "tools/9BC2/redocking/grids/receptor_rigid.OA.map": "8c754f9fad63ac363ec28d0d29b20dfbc1cdbb7146a610968ad89b9763542f19",
+    "tools/9BC2/redocking/grids/receptor_rigid.P.map": "8ae7a6fda1aff511401ada8a22c6c184618a73cbe035216daa41dc0db8a2b7dc",
+    "tools/9BC2/redocking/grids/receptor_rigid.S.map": "bf2d79b4d08384fca2e8ef1aca34058589326d4f0b56755a9ed48a0184da6743",
+    "tools/9BC2/redocking/grids/receptor_rigid.SA.map": "0e0f603bab0e026fe262bee34201a91bfec174318aeffc4383b8189cd966f21e",
+    "tools/9BC2/redocking/grids/receptor_rigid.Si.map": "68ec0049d1ba7e1bd89171c7e06aeeaf3a67aa4fbd7b837979078d450bcacfe3",
+    "tools/9BC2/redocking/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "tools/9BC2/redocking/grids/receptor_rigid.e.map": "ee1e978d860abcc9500f2a3c2a95ed3a77910d649c77ffbc939a5346de670b6d",
+    "tools/9BC2/redocking/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "tools/9BC2/redocking/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "tools/9BC2/redocking/grids/receptor_rigid.pdbqt": "f83e919f9283fc61804f69242c75064779225a1882645844b67984f5ad08d015",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/receptor_rigid.pdbqt": "18202f1a0eb7f8589bedc3aa13f9d56862294298c3063eded8f5f817a9692faa",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/autogrid.glg": "bd0a26a2ae69d12d268f16ef46b14a9e14f1291d1b29454daa88a2d128f16eb6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.A.map": "fb5510f8c78375e72ea973f8f4c32f8c11eeaa1f9dcac8a2e3454b092d70e21c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.B.map": "b1e67030ceb87b0708a5310e8748e6c2bd893a0d31556feca0fcef99176368bd",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Br.map": "6d588178eb419105694bd2ffeed38df04b303599118f239850c523c9c1c8865b",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.C.map": "81cffc635a8d3f4b21ca0aee607a03266abe784571b2c62d52c5439bc056b132",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Cl.map": "3f4ac137d5a53c0082815b0fc160d98d2a9bc2c41f1eb9d4418ccea2cee32b6a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.F.map": "32c2d333090c0f92cce9b4f5b949b1642495c72e5a5c12b0515d6c64caa0ebeb",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.HD.map": "3d9aec989b9bb7356d529d70de591e0a83c8b354816b8b8b48fce40672470839",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.I.map": "8a8d6e46e97f3e60c8f590450d8aa8d024050d6eec82a0a54d008eac948a0f0c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.N.map": "460f9a7a919a88bf634590e86caae0e6672de09c000381c1050b4eac95fc4d29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.NA.map": "9c7c4cc9bc59d0e09c60391ae32e2fecb8e81f16ec5501bf2fb060803fc45518",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.OA.map": "a61e37c7f4d78615a59cea8177d545157c842fc62aa247c2eabfdb2153a0fda4",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.P.map": "2b0a13fc6c7e3e783d16ecb5b6f44a3f924d7b553001a7cf4e22283db243e8bd",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.S.map": "fd847fbdd570248ef72c1505243a46d5407116fa7e8ee1f80873a2d0e68a0004",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.SA.map": "20f55b35c558fd4aeef97a1e961e2ff6993930c0d5ea04a82cb05cdbaeb6b005",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.Si.map": "c842bcda2c7d103d139580d128f75b064bf6d7c0d1fc03b388d45df32f00b0f6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.e.map": "7dc22836a2f51170e3e145dac48f845cd8e7a9c53683a75de38f37a17c2a56c0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HID/grids/receptor_rigid.pdbqt": "18202f1a0eb7f8589bedc3aa13f9d56862294298c3063eded8f5f817a9692faa",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/receptor_rigid.pdbqt": "b1f5e2f906e86e819a72292a0b83074c2fc115ae86bd2efd31c2137a9e22651d",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/repair_atoms.csv": "4e69db4930ee7a578f3dc981a77784de0649c822c4da67f5b11ff6bbfa46c497",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_adduct_bound.sdf": "baf67beb5b59db69d008fa75140d32bc81e357da6947fbde6d28934b03321d24",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_adduct_start.sdf": "2e5c38afa93218da10bce5d465fa096d3b7dc4b6b3d1f4a14d3773305b828381",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/native_atom_mapping.csv": "2eef4bd83f9f5d76ec21101d7b8731f9ae7f7dc24b6f0d0f53ac7ed5967c6e29",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/adduct_flex.pdbqt": "a8f2f85df0c7d94ddfede3cd890297a7002850b1cb42cffdf587c9b7ea1ef4a6",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/autogrid.glg": "cef51294edb5e482f5ef7b552e0e033f8264c6025dc41cf7429d01abf18cb36a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/boron-silicon-atom_par.dat": "dab8fcd8c3c922214b24992b09b00816f58836a2b0713fef718d79fd694f4006",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.A.map": "dab900358b2018939bfa3dd2be9c82fb610b858205b8f35f98192eb860c49640",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.B.map": "a75feef4cc18aa7aa4e6d9b3cb41ef96276951a4f08ffca772465130314eb07c",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Br.map": "3f624ee6248d4d3022ad63b18f3e4050ea1dc96f854538089a93578d37df19b5",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.C.map": "1509046b08aea011ba918fc0db6856c32eedfa93f6e8e467a003e6fb9776417a",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Cl.map": "edd92d7d0a8fad28430ba4122da4f1938ed5ec41254ec9f980d2b328140e9736",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.F.map": "b00c85709be7a798f8c1fe8a96157b963a4ae727cf2cded1be20feafaea8c2c3",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.HD.map": "4aff52527af360ce33bec70d7ac2ce22d2aa81ad8c734c95af6ca7d3e02ec280",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.I.map": "3b7806beaf3c7dfd7b6ac74ca05996ae88bcace401b90dcc8a70b81e3ba63259",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.N.map": "38341a3e76caa708cc3535f7c42142ecf8b5e5cb623beceed925af85ad03f132",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.NA.map": "6ab6622b9bee70f797d6641c3249b588da41cc6eb3c234bad6633b3917033491",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.OA.map": "b9bee5b388dce0014643aaeb3f8da960d3ca4247dc78f6bf4e08af7f3df12e22",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.P.map": "72b9e044f3555ab61f7c087d6ad56d427fb220270e9a0c6fdb2060ca66d176bf",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.S.map": "1c6522fe40737ce3780ee80553ae3667423b48de7c24127ae9c3b69ffe5c7e1f",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.SA.map": "dd2c9bff545ce3c932683924bb0dda0ea2a1b5edf74d39d38d9fdc829bdad72b",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.Si.map": "d2dd2e8633c7f089dfcfde96751d136f5a97d103e24b8145a62db61d513c02ba",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.d.map": "e8ebe1cd9e7eedf5d9c3106548f6750b1d2c8d7827b120d115384a9939ed9aa0",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.e.map": "a6c7673d473784c4fa42ce264cd3da4e1cfa3dcb3035614390ef09f3a8c54940",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.gpf": "f5b45839d7bdb442d2dfe2b87c7f149b733d64687ffa85d70d7ec17377ef7143",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.fld": "7042d35b76b863ca4074945ab727fd25eede83073346caedbb1d76577bf3307e",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.maps.xyz": "27cfabeb6597781a02481ea4cfb0f27ee5e5d13bfb980e19272b58c01f0886c1",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/receptors/HIE/grids/receptor_rigid.pdbqt": "b1f5e2f906e86e819a72292a0b83074c2fc115ae86bd2efd31c2137a9e22651d"
+  },
+  "input_sha256": {
+    "scripts/docking/report_his335_sensitivity.py": "1bfa40b0eb563bf63e02ca2ab14feb0c6291f2c7303bf8932757c3125d9ab356",
+    "scripts/docking/report_his335_sensitivity.r": "8842c1eadbd7ac5acca82726173095624d18545e8b475e62cbbe1e115793aa47",
+    "scripts/docking/report_ensemble_docking.py": "64ac5cd80bbde17d68c87b6132ab19bb21442481048ec43eeae8820494c148ac",
+    "scripts/docking/audit_strain_contacts.py": "b22c4954ac6593dc2f85d1091600a8e83b274247a50ae0b85b88439d01e7c025",
+    "scripts/docking/inspect_candidate_poses.py": "c48db7ebd7873ce2ef1a9758fc86f084064ed645bcb128099b29669fe68f94dd",
+    "scripts/docking/report_paired_redocking.py": "b03b3c6ee814023725187b6d7cf1a9f74b77bce9edbf3a1f2ba6a6e89187b6ea",
+    "scripts/docking/report_packing_redocking.py": "1a18a20834f2ebfa8e607aa87753336a39148d621044c9229cbf928f50877e63"
+  },
+  "candidate_poses": 1500,
+  "valid_candidate_poses": 1500,
+  "no_severe_overlap_candidate_poses": 1500,
+  "native_results": [
+    {
+      "state": "HIP",
+      "gate": "passed",
+      "top5_recovered_seeds": 5,
+      "first_ranked_recovered_seeds": 5,
+      "first_ranked_rmsd_A": {
+        "minimum": 1.3449982489377867,
+        "median": 1.3464015292196114,
+        "maximum": 1.351137219763155
+      }
+    },
+    {
+      "state": "HID",
+      "gate": "passed",
+      "top5_recovered_seeds": 5,
+      "first_ranked_recovered_seeds": 5,
+      "first_ranked_rmsd_A": {
+        "minimum": 1.3422978953274083,
+        "median": 1.342704016283324,
+        "maximum": 1.346897642697838
+      }
+    },
+    {
+      "state": "HIE",
+      "gate": "passed",
+      "top5_recovered_seeds": 5,
+      "first_ranked_recovered_seeds": 5,
+      "first_ranked_rmsd_A": {
+        "minimum": 1.3390530732464867,
+        "median": 1.3442203953547909,
+        "maximum": 1.3498886976129973
+      }
+    }
+  ],
+  "case_results": [
+    {
+      "state": "HIP",
+      "lead_id": "lead_6_39_refined",
+      "product_id": "candidate_006_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": null,
+      "shared_pooled_ref_top1_seeds": null,
+      "Gln276_contact_top1_seeds": 5,
+      "clean_target_and_Gln276_top1_seeds": 5,
+      "winner_His335_contact_seeds": 0,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 5,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 15.347924838293565,
+        "median": 15.406346038433355,
+        "maximum": 15.489967218381189
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 15.347924838293565,
+        "median": 15.406346038433355,
+        "maximum": 15.489967218381189
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -10.97,
+        "median": -10.97,
+        "maximum": -10.96
+      },
+      "assessment": "top_ranked_family_and_contact_recovered",
+      "family_witnesses": [
+        {
+          "state": "HIP",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7001,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7103,
+          "winner_pose_index": 8,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 8,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7207,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7307,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1,
+            2
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7411,
+          "winner_pose_index": 29,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 29,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "state": "HIP",
+      "lead_id": "lead_53_refined",
+      "product_id": "candidate_053_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": 5,
+      "shared_pooled_ref_top1_seeds": 5,
+      "Gln276_contact_top1_seeds": null,
+      "clean_target_and_Gln276_top1_seeds": null,
+      "winner_His335_contact_seeds": 5,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 0,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 19.733404231958545,
+        "median": 20.439107842715387,
+        "maximum": 20.673924672221645
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 19.733404231958545,
+        "median": 20.439107842715387,
+        "maximum": 20.673924672221645
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -14.15,
+        "median": -14.15,
+        "maximum": -14.15
+      },
+      "assessment": "top_ranked_family_recovered",
+      "family_witnesses": [
+        {
+          "state": "HIP",
+          "lead_id": "lead_53_refined",
+          "seed": 7001,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 49,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_53_refined",
+          "seed": 7103,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 48,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_53_refined",
+          "seed": 7207,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 47,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_53_refined",
+          "seed": 7307,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 47,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIP",
+          "lead_id": "lead_53_refined",
+          "seed": 7411,
+          "winner_pose_index": 4,
+          "target_matching_raw_poses": 45,
+          "best_target_pose_index": 4,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "state": "HID",
+      "lead_id": "lead_6_39_refined",
+      "product_id": "candidate_006_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": null,
+      "shared_pooled_ref_top1_seeds": null,
+      "Gln276_contact_top1_seeds": 5,
+      "clean_target_and_Gln276_top1_seeds": 5,
+      "winner_His335_contact_seeds": 0,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 5,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 15.143833700455133,
+        "median": 15.410010080574075,
+        "maximum": 15.798866968079487
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 15.143833700455133,
+        "median": 15.410010080574075,
+        "maximum": 15.798866968079487
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -10.97,
+        "median": -10.97,
+        "maximum": -10.97
+      },
+      "assessment": "top_ranked_family_and_contact_recovered",
+      "family_witnesses": [
+        {
+          "state": "HID",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7001,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7103,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7207,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7307,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 49,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7411,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "state": "HID",
+      "lead_id": "lead_53_refined",
+      "product_id": "candidate_053_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": 5,
+      "shared_pooled_ref_top1_seeds": 5,
+      "Gln276_contact_top1_seeds": null,
+      "clean_target_and_Gln276_top1_seeds": null,
+      "winner_His335_contact_seeds": 5,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 0,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 19.89375749551475,
+        "median": 20.20863586320415,
+        "maximum": 20.407856253698768
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 19.89375749551475,
+        "median": 20.20863586320415,
+        "maximum": 20.407856253698768
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -14.26,
+        "median": -14.26,
+        "maximum": -14.26
+      },
+      "assessment": "top_ranked_family_recovered",
+      "family_witnesses": [
+        {
+          "state": "HID",
+          "lead_id": "lead_53_refined",
+          "seed": 7001,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 47,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_53_refined",
+          "seed": 7103,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 44,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_53_refined",
+          "seed": 7207,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 48,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_53_refined",
+          "seed": 7307,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 48,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HID",
+          "lead_id": "lead_53_refined",
+          "seed": 7411,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 44,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "state": "HIE",
+      "lead_id": "lead_6_39_refined",
+      "product_id": "candidate_006_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": null,
+      "shared_pooled_ref_top1_seeds": null,
+      "Gln276_contact_top1_seeds": 5,
+      "clean_target_and_Gln276_top1_seeds": 5,
+      "winner_His335_contact_seeds": 0,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 5,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 15.361390576929644,
+        "median": 15.500577648617835,
+        "maximum": 15.550013317537527
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 15.361390576929644,
+        "median": 15.500577648617835,
+        "maximum": 15.550013317537527
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -10.96,
+        "median": -10.96,
+        "maximum": -10.96
+      },
+      "assessment": "top_ranked_family_and_contact_recovered",
+      "family_witnesses": [
+        {
+          "state": "HIE",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7001,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7103,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7207,
+          "winner_pose_index": 3,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 3,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7307,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_6_39_refined",
+          "seed": 7411,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 50,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "state": "HIE",
+      "lead_id": "lead_53_refined",
+      "product_id": "candidate_053_site_01_stereo_01",
+      "valid_poses": 250,
+      "requested_poses": 250,
+      "top1_target_recovery_seeds": 5,
+      "top5_target_recovery_seeds": 5,
+      "clean_target_top1_seeds": 5,
+      "any_clean_raw_target_recovery_seeds": 5,
+      "unrefined_control_ref_top1_seeds": 5,
+      "core01_ref_top1_seeds": 5,
+      "shared_pooled_ref_top1_seeds": 5,
+      "Gln276_contact_top1_seeds": null,
+      "clean_target_and_Gln276_top1_seeds": null,
+      "winner_His335_contact_seeds": 5,
+      "winner_His335_hbond_seeds": 0,
+      "winner_observed_hbond_seeds": 0,
+      "winner_severe_overlap_seeds": 0,
+      "winner_rebuilt_contact_seeds": 0,
+      "winner_modified_observed_contact_seeds": 0,
+      "strain_holds": 0,
+      "winner_reference_penalty_kcal_mol": {
+        "minimum": 20.161558975610845,
+        "median": 20.496848806230688,
+        "maximum": 20.783601715981533
+      },
+      "target_witness_reference_penalty_kcal_mol": {
+        "minimum": 20.161558975610845,
+        "median": 20.496848806230688,
+        "maximum": 20.783601715981533
+      },
+      "winner_docking_score_kcal_mol": {
+        "minimum": -14.25,
+        "median": -14.25,
+        "maximum": -14.25
+      },
+      "assessment": "top_ranked_family_recovered",
+      "family_witnesses": [
+        {
+          "state": "HIE",
+          "lead_id": "lead_53_refined",
+          "seed": 7001,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 46,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_53_refined",
+          "seed": 7103,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 47,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_53_refined",
+          "seed": 7207,
+          "winner_pose_index": 1,
+          "target_matching_raw_poses": 49,
+          "best_target_pose_index": 1,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_53_refined",
+          "seed": 7307,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 47,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        },
+        {
+          "state": "HIE",
+          "lead_id": "lead_53_refined",
+          "seed": 7411,
+          "winner_pose_index": 2,
+          "target_matching_raw_poses": 45,
+          "best_target_pose_index": 2,
+          "best_target_score_gap_kcal_mol": 0.0,
+          "target_matching_selected_distinct_ranks": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "winner_exceptions": [],
+  "observed_hbond_observations": [
+    {
+      "lead_id": "lead_6_39_refined",
+      "signature": [
+        5,
+        "ligand_donor",
+        "A276",
+        "OE1",
+        "observed_position"
+      ],
+      "support_by_state": {
+        "HIP": 5,
+        "HID": 5,
+        "HIE": 5
+      },
+      "persistent_in_all_states": true
+    }
+  ],
+  "paired_state_deltas": {
+    "lead_6_39_refined": {
+      "HID": {
+        "score_delta_kcal_mol": {
+          "minimum": -0.009999999999999787,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "penalty_delta_kcal_mol": {
+          "minimum": -0.20409113783843225,
+          "median": 0.003664042140719914,
+          "maximum": 0.43560831355397056
+        }
+      },
+      "HIE": {
+        "score_delta_kcal_mol": {
+          "minimum": 0.0,
+          "median": 0.009999999999999787,
+          "maximum": 0.009999999999999787
+        },
+        "penalty_delta_kcal_mol": {
+          "minimum": -0.001868077595872819,
+          "median": 0.01613393460026913,
+          "maximum": 0.17649029287477447
+        }
+      }
+    },
+    "lead_53_refined": {
+      "HID": {
+        "score_delta_kcal_mol": {
+          "minimum": -0.10999999999999943,
+          "median": -0.10999999999999943,
+          "maximum": -0.10999999999999943
+        },
+        "penalty_delta_kcal_mol": {
+          "minimum": -0.7801671767068967,
+          "median": -0.1729428909535784,
+          "maximum": 0.4401473915581846
+        }
+      },
+      "HIE": {
+        "score_delta_kcal_mol": {
+          "minimum": -0.09999999999999964,
+          "median": -0.09999999999999964,
+          "maximum": -0.09999999999999964
+        },
+        "penalty_delta_kcal_mol": {
+          "minimum": -0.5123656966108001,
+          "median": 0.057740963515300336,
+          "maximum": 1.0501974840229877
+        }
+      }
+    }
+  },
+  "new_docking_performed_by_report": false,
+  "output_sha256": {
+    "report.md": "fa879f732f7e33ddd939eea75eb4cc66634d0ab31afd693a472e19a8dba32c7d",
+    "his335_sensitivity.pdf": "1217e2a7968b0cb3a2da8bf8e7f5ea784c34d232067a048b259caa24c1ec8a28",
+    "atom_contacts.csv": "a659fa14bcd60738a43c739ec968a1eabbc8dda740a525891e157ca0a41de67f",
+    "case_summary.csv": "4589a0e38811a42cad68acc5e4e18f24276ce9db01b915c1213af584af49484b",
+    "his335_atoms.csv": "65547d3a8ba9a2964a165f35900dea3e95eb4b1636bb0491e8c5262b4be88601",
+    "hydrogen_bond_candidates.csv": "ecfd3c579f35f59289237052bb7a2b46d7f8ffc6720ebab8cddf275c296b4676",
+    "native_summary.csv": "bd6c6b1635bb92399a5844355e01e7566e4723c804bdc7810f429a6372f2507a",
+    "paired_state_comparison.csv": "5b23df11dbd87c068be30a23d7f0360748d373b5da020ef2b52bb3f347d43305",
+    "pose_contact_profiles.csv": "ac16fb7c39b58d5e15a06cf4fff38e32ba6defe6b845432df4c9b5060b676695",
+    "pose_metrics.csv": "5944a0b01028432b5929f6a3d253b20cc981d61f4a52e64b3bb1e56ade751d60",
+    "post_docking_strain.csv": "d77fc102bca03eed00b61d789260b53ea61f9685cce437cf4f0f5750c2d1a2c4",
+    "seed_winners.csv": "691bb7f67db26f6f7d11cd196b6d6017463b80ec1853bca45a6a57407c0a275c",
+    "H_optimized_docked_geometries.sdf": "778b5c2c4357c8d3de56e097abb5650757e35fc9c5cf59586927d90400d94822",
+    "poses/HID__lead_53_refined_top5.sdf": "ea6be554abe5ba54ad98bf01408bc6b245a524831b6254989a5bf01649d44ed5",
+    "poses/HID__lead_6_39_refined_top5.sdf": "0190e428c5183ed28aa4f5f216c408276a2d85f9465eb2f8433222acae5c107f",
+    "poses/HIE__lead_53_refined_top5.sdf": "d78a96d72c628e4fe626bd8c400d179ffaf6a9906460b8ed072d7658282e3d92",
+    "poses/HIE__lead_6_39_refined_top5.sdf": "715267e3e854a90aa5b0f6237e8aaaa5403a629d041882f31c68e4ddac9deaba",
+    "poses/HIP__lead_53_refined_top5.sdf": "7f4c8be98f583d4e8eb282a5587b6b38049df154df18f73030bc6c6bfaa65d17",
+    "poses/HIP__lead_6_39_refined_top5.sdf": "fe39941760967b7b5fec23baf19181256eeba7508785a19b0f05755028c202e9",
+    "views/HID__lead_53_refined.png": "73372efc458ed31b2eee9f1531d92923552bef36f026fe4de90367cdb42d32ca",
+    "views/HID__lead_6_39_refined.png": "2b54b940efbc19d7ad4722580dc4120112200bc0dbbf61245d02881bc67a2587",
+    "views/HIE__lead_53_refined.png": "51ccd7581c040a85ec3becc13a499ce5aeb288de147a41310463501351f7c768",
+    "views/HIE__lead_6_39_refined.png": "772d6608970c643a7422e2db036d78c8dc96a908499d455c8210b6c66eb8335f",
+    "views/HIP__lead_53_refined.png": "d52e97a3e254ef9fa527bbbf434c4362bddc73ecdf5349daecb6c9e00e113616",
+    "views/HIP__lead_6_39_refined.png": "58a5817607d4393704c993fc0fd9436abffe63a025e5583db272048a5be94980",
+    "variants/HID/9BC2_native_control/pose_metrics.csv": "69cef7248863080a47dc00a4b5b2f60505ccc913268dcd9943d45db3c51abf32",
+    "variants/HID/9BC2_native_control/poses/seed_7001_top5.sdf": "5b3cdfd4acbb98ab70ed62dcc1184ccf45c7e51950e4032b6607a06768b2bc5a",
+    "variants/HID/9BC2_native_control/poses/seed_7103_top5.sdf": "1a3bba8756e3aa7539755a2a995a547ded887d720623ec6420a957172b4ac2a7",
+    "variants/HID/9BC2_native_control/poses/seed_7207_top5.sdf": "d7f46b92bafbec41c8d0acafe1436c3a48553788a0d58e00ee7228ee9e57080f",
+    "variants/HID/9BC2_native_control/poses/seed_7307_top5.sdf": "a66dba1bfe42189d78cda419a21b4f1772db3f6788be1ab2d7080422cc713ee6",
+    "variants/HID/9BC2_native_control/poses/seed_7411_top5.sdf": "48828fdfdf92551847aca55e69bdabf56c1c8e0790224d25db4087ae3a630569",
+    "variants/HID/9BC2_native_control/seed_metrics.csv": "e9aa5f286726941067fbe3d2cc6a2f1e25e2bc647eeb7e290f73553388cc31eb",
+    "variants/HIE/9BC2_native_control/pose_metrics.csv": "b75a0e832b1e0973513e6a3a85ab9d479d15ba8261f67422511fb15ac7895438",
+    "variants/HIE/9BC2_native_control/poses/seed_7001_top5.sdf": "cd61fae64b5c4d639f7f7155241f71e1e1e5d0491165ac6313b55f5fc1be6c2f",
+    "variants/HIE/9BC2_native_control/poses/seed_7103_top5.sdf": "a34841f9427d64a3a7c680b8c897f09ae0632e4e55d1c6d07326a978f783ea21",
+    "variants/HIE/9BC2_native_control/poses/seed_7207_top5.sdf": "0d0c3b0c8462758bf3bd2bcd2d605c1b28f90d1dc819ea0bcc084996816ad7aa",
+    "variants/HIE/9BC2_native_control/poses/seed_7307_top5.sdf": "501b35031398651a527697f1f4b0e91039788ddcafd6c4c8b2b3f3d69237dbb6",
+    "variants/HIE/9BC2_native_control/poses/seed_7411_top5.sdf": "02dcc81276fcd69cb5cc228f890006c00358b6bc4dc0d7ded573ebf0e151a788",
+    "variants/HIE/9BC2_native_control/seed_metrics.csv": "da87fe262e6e6aca02e4f9c469e62d221e48989ee2f9861077afae9ba2d7505e",
+    "variants/HIP/9BC2_native_control/pose_metrics.csv": "a1861a00ab45e78a921420d7c8f30c42a050a1f97385fb532c6edeb3b355849b",
+    "variants/HIP/9BC2_native_control/poses/seed_7001_top5.sdf": "192472ef698743471adb857a7786d927637f2aa59340a19ec1b29f9b9b45578b",
+    "variants/HIP/9BC2_native_control/poses/seed_7103_top5.sdf": "1dce73cabf1f02024648c09075d3689f8c05d69f1bdcd0c92d1f814a5f01e203",
+    "variants/HIP/9BC2_native_control/poses/seed_7207_top5.sdf": "3f6b3b77bf446931ab207b160a58d26a22f022bbe2d3291c114d3568267c0379",
+    "variants/HIP/9BC2_native_control/poses/seed_7307_top5.sdf": "5a61ca40d33fe5db140d219d2359ae08128f1feec47fd0213212e62ff89b801e",
+    "variants/HIP/9BC2_native_control/poses/seed_7411_top5.sdf": "ba876264121c8bd145dc5961395fafc0677ecfbf2347f2d8e08b2a4e41f695fe",
+    "variants/HIP/9BC2_native_control/seed_metrics.csv": "950411a26d198cb9b7c9bcf04b47abdd50adab398c309bb7761a0f644875967e"
+  }
+}

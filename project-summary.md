@@ -1,20 +1,20 @@
 # TG2Scout — agent handoff
 
-Last verified: 2026-12-18, after the completed 53 packing-refinement test.
-Repository baseline before this handoff: commit `8e4c7cc` (`bounded refinement test passed.`).
+Last verified: 2026-12-19, after completing Deliverable #1 (`deliverable_01`).
+Repository baseline before this handoff: commit `8e4c7cc` (plus uncommitted Deliverable #1 checkpoint work).
 
 ## Start here
 
-**Immediate next scientific task: re-prepare and redock candidate 53 stereo 01's refined/control pair with native controls, matching the completed 6/39 search budget.** The pair is exported and locally validated; its re-preparation and redocking have **not** started. No project compute jobs are running at this handoff.
+**Checkpoint reached: Deliverable #1 is complete and verified.** No project compute jobs are running. All upstream evidence (53 paired redocking, updated shortlist, 9BC2 His335 protonation sensitivity, and DuckDB-linked Deliverable #1 export) is complete, hash-verified, and byte-for-byte reproducible.
 
-Read these first:
+Key entrypoints for continuing later:
 
-1. [Latest 53 refinement report](runs/2026-12-12_03-20-53.983620Z/packing_refinement/2026-12-18_22-48-03.938994Z/report.md).
-2. [Completed 6/39 paired-redocking report](runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/report.md), the protocol precedent.
-3. [Current shortlist review](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/report.md) and [active shortlist pointer](runs/active_shortlist.json).
-4. The implementation notes in “Implementing the immediate next step” below. The existing pair runner contains **6/39-specific Gln276 requirements** and cannot be used for 53 by changing only its TOML.
+1. [Deliverable #1 report](runs/2026-12-12_03-20-53.983620Z/deliverable/2026-12-19_04-41-20.061137Z/report.md) and [active deliverable pointer](runs/active_deliverable.json).
+2. [Updated post-53 shortlist review](runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/report.md) and [active shortlist pointer](runs/active_shortlist.json).
+3. [9BC2 His335 protonation sensitivity report](runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/report.md).
+4. [53 paired redocking report](runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/report.md) and [6/39 paired redocking report](runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/report.md).
 
-The user requested this handoff document in the latest turn. Do not mistake that request for an instruction to launch the next docking batch during documentation.
+Continuation options when resuming: commit this checkpoint, investigate a held product (e.g. `candidate_053_site_01_stereo_02` or `candidate_012_*`), or expand Mol2Mol generation beyond the initial 60 attempts.
 
 ## Purpose, scope and working preferences
 
@@ -113,10 +113,12 @@ Database: `celiac.duckdb`. Verified current contents:
 | `generated_candidates` | 55 imported generated structures with run/parent provenance |
 | `candidate_filters` | 55 descriptor/filter records |
 | `screening_candidates` | Screening view joining generated structures and filters |
+| `docking_shortlist_evidence` | 8 verified shortlist/docking/strain/His335 rows for `deliverable_01` (6 unique products; 2 leads) |
+| `portfolio_candidates` | Joined view linking `docking_shortlist_evidence` to `screening_candidates` and `tg2_measurements` |
 
 Read-only inspections should use `DBI::dbConnect(duckdb::duckdb(shared_home = FALSE), dbdir = "celiac.duckdb", read_only = TRUE)` and disconnect afterward. `shared_home = FALSE` avoids persistent home-directory extension/storage messages. Route output through the privacy helper if a command might emit local paths.
 
-The docking/refinement evidence is stored in timestamped files/manifests; it has not been imported as a new docking-results database table.
+Deliverable #1 integrates shortlist/docking/contact/strain/His335 evidence directly into `celiac.duckdb` (`docking_shortlist_evidence` and `portfolio_candidates`) without modifying any existing table.
 
 ## Repository structure
 
@@ -169,7 +171,11 @@ All current candidate experiments belong to generation run **`runs/2026-12-12_03
 | 6/39 bounded local refinement | `restrained_refinement/2026-12-18_21-22-33.554419Z` | 210 local minimizations; all converged. Primary 0.5 Å pocket/no-contact arm: 15/15 jointly feasible, median penalty 18.6→9.9 with Gln276 contact retained. At 1 Å unsteered only 5/15 retain contact; contact-guided controls are conditional constructions. |
 | 6/39 re-preparation / paired redocking | `paired_redocking/2026-12-18_22-10-21.035466Z` | 2,250 GPU searches: 750 native +1,500 candidate. Native 5/5 each; refined family/contact top1 5/5,5/5,4/5; top5 family 5/5 throughout; unrefined top1 5/5 throughout. Median post-docking refined strain 15.4–15.5 vs about18.0 unrefined. |
 | Updated shortlist | `shortlist_review/2026-12-18_22-42-01.772343Z` | Priority1: 6/39 stereo01 refined core02 Gln276 alternative. Priority2: 53 stereo01 core01 packing comparison. Other four products retained on review. Five tests passed, six review artifacts reproduced identically. |
-| **Latest: 53 bounded packing refinement** | **`packing_refinement/2026-12-18_22-48-03.938994Z`** | **120 minimizations; all converged. Primary15/15 feasible, median strain25.39→16.71. Native pocket controls5/5 per receptor. Ten tests passed;13 scientific artifacts reproduced identically. No 53 refined/control redocking yet.** |
+| 53 bounded packing refinement | `packing_refinement/2026-12-18_22-48-03.938994Z` | 120 minimizations; all converged. Primary 15/15 feasible, median strain 25.39→16.71. Native pocket controls 5/5 per receptor. Ten tests passed; 13 scientific artifacts reproduced identically. |
+| 53 paired redocking | `packing_redocking/2026-12-19_01-59-02.049796Z` | 2,250 GPU searches (fresh seeds `[6007, 6101, 6203, 6301, 6421]`). Native 5/5 each; 1,500/1,500 QC-valid; **5/5 clean top-1** across all 3 receptors and all 4 frozen references; 0 exceptions/rebuilt contacts/observed H-bonds. Refined median penalty ~20.2 vs ~25.4 unrefined (paired Δ −5.19). 46/46 outputs byte-for-byte identical; 11/11 tests passed. |
+| Updated shortlist review | `shortlist_review/2026-12-19_02-31-23.812150Z` | Active pointer updated (`runs/active_shortlist.json`); frozen pre-53 snapshot untouched. Priority 1: `6/39` refined `core_02` (Gln276 H-bond; 1 `mp0` Glu329 exception). Priority 2: `53` refined `core_01` (co-lead packing validation; 0 exceptions). 18/18 shortlist tests passed; 6/6 outputs byte-for-byte identical. |
+| 9BC2 His335 protonation sensitivity | `protonation_sensitivity/2026-12-19_03-32-24.922674Z` | 2,250 GPU searches (`HIP` +1 / `HID` 0 / `HIE` 0, fresh seeds `[7001, 7103, 7207, 7307, 7411]`). Native 5/5 each; 1,500/1,500 QC-valid; **5/5 clean top-1** for both leads across all 3 states; 0 exceptions; ≤0.11 kcal/mol median score shifts; 6/39 Gln276 H-bond 5/5 each. 47/47 outputs byte-for-byte identical; 7/7 tests passed. |
+| **Latest: Deliverable #1** | **`deliverable/2026-12-19_04-41-20.061137Z`** | **Active pointer `runs/active_deliverable.json`. Added `docking_shortlist_evidence` table and `portfolio_candidates` view to `celiac.duckdb`. Exported 8 candidate rows (6 unique products; 3 rows for 2 validated leads), 2 representative 3D pose SDFs/views, CSV/SMI, report, and manifest. 10/10 files byte-for-byte identical.** |
 
 The original 6/39 pooled Glu329-contacting family remains tip-sensitive. The current priority is its **core-02 Gln276 alternative**, not rehabilitation of the original global score winner. Candidate39 aliases candidate6 after saturation of the Michael acceptor; do not count it as an independent hit. Likewise, two core geometries of one product are not two compounds.
 
@@ -281,4 +287,4 @@ bash scripts/docking/run.sh python -m unittest discover -s tests -p test_shortli
 
 `refine_packing.r` starts a **new**120-minimization experiment; it is not required to continue. `redock_refined_pair.r` starts the existing **6/39** experiment; it does not perform the missing53 task. `review_shortlist.r` starts a new review and updates the active pointer; its currently frozen sources predate the53 refinement, so it does not automatically incorporate that new evidence. Treat report reruns as writes to derived artifacts; verify hashes afterward, especially if a producer/report script was changed.
 
-**Immediate next step remains: implement packing-specific pair preparation/reporting, then run and evaluate53 refined/control redocking with native controls at the6/39 budget.**
+**Checkpoint status: Deliverable #1 is complete and verified (`runs/active_deliverable.json`). Next step when resuming: commit this checkpoint, investigate a held product (`candidate_053_site_01_stereo_02` or `candidate_012_*`), or expand Mol2Mol generation beyond the initial 60 attempts.**

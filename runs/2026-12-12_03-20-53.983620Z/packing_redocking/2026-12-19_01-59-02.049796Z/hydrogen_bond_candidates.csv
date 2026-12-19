@@ -1,0 +1,2 @@
+variant_id,member_id,seed,pose_index,ligand_atom_index,direction,receptor_residue,receptor_resname,receptor_atom,receptor_origin,donor_acceptor_distance_angstrom,hydrogen_acceptor_distance_angstrom,angle_degrees
+mp0,unrefined,6301,42,25,receptor_donor,A241,TRP,NE1,observed_position,2.6499814525027627,2.065832043219507,124.59534671494733

@@ -1,0 +1,68 @@
+{
+  "deliverable_id": "deliverable_01",
+  "run_id": "2026-12-12_03-20-53.983620Z",
+  "status": "complete",
+  "db_view": "portfolio_candidates",
+  "db_table": "docking_shortlist_evidence",
+  "unique_shortlist_products": 6,
+  "shortlist_candidate_rows": 8,
+  "prioritized_unique_leads": 2,
+  "prioritized_candidate_rows": 3,
+  "other_catalog_products_count": 13,
+  "new_docking_performed": false,
+  "new_refinement_performed": false,
+  "native_benchmark": {
+    "entry": "9BC2",
+    "path": "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json",
+    "sha256": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d",
+    "result": "5/5 top-five and top-1 (1.34-1.35 A)"
+  },
+  "source_runs": {
+    "active_shortlist": "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json",
+    "paired_6_run": "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z",
+    "paired_53_run": "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z",
+    "his335_run": "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z"
+  },
+  "his335_summary": {
+    "native_gates": {
+      "HIP": "5/5 (passed)",
+      "HID": "5/5 (passed)",
+      "HIE": "5/5 (passed)"
+    },
+    "valid_poses": 1500,
+    "candidate_poses": 1500,
+    "exceptions": 0
+  },
+  "input_sha256": {
+    "runs/deliverable.toml": "226eb0515c319f86937cb99a10cf6bc4fecf15989308f9bf9bbf96547eb45f33",
+    "scripts/docking/prepare_deliverable.py": "cd4a4764d63a41b5ed8938a256068fd688b54466d66f47f5de3e4e1113ae48e8",
+    "scripts/docking/export_deliverable.r": "4b998b701e8baa663e3a8614ac0cb55b3941e5516dc1a1ca2eb366dc1611139b",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/shortlist.json": "90dbdcee88f636f14aad483cd204baa8ae55245e0c845da683a6f7b07c21f3b7",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-19_02-31-23.812150Z/review.json": "78ee942a27649f50717d0e6bcfdf56621720900b418d01e220ed85e8ec720cf2",
+    "runs/2026-12-12_03-20-53.983620Z/shortlist_review/2026-12-18_22-42-01.772343Z/review.json": "f964aff70bc8bc9ee44149f794e2ecf3b18adc5f061e4df8af4b7d162d38f193",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/experiment.json": "ed070ebf4124dac33015c919ccd911f73c28f4dd7501829a6837d62203caeebb",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/analysis.json": "75e634b2d42c4590bc630f043f916a787ac5e310b83ccb9b31aa14e4edae3463",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/seed_winners.csv": "029a967fd62bbb99716ec24451ea876b6fe1ba8169804a7559f8bc9c4cee9f7f",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/poses/baseline__refined_top5.sdf": "0fdc25beb8b70669dc3ce8c3d9f4b2d66b48e7eec7daf792383b46721fa2d22b",
+    "runs/2026-12-12_03-20-53.983620Z/paired_redocking/2026-12-18_22-10-21.035466Z/views/baseline__refined.png": "b433085075547850b66526dce1f8170a9f610d4d6704d02cfcc2b46a084fb0ce",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/experiment.json": "70e94050b1bdd65d5d7e2a69a5d2113f16da8e0e092c2d937625995a832ef3c2",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/analysis.json": "ceca4ef9d1e4f1b73019de943f81d061d3e6de7d9c66260af9dc41ae9c7221c3",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/seed_winners.csv": "c3391016f6fc29497337170703050ed0b767cd238e0e4a37876f8cfb615fee38",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/poses/baseline__refined_top5.sdf": "edc690d87b5d752aeb1064fcbe133f857aa943eda9465c353808bd33d0717148",
+    "runs/2026-12-12_03-20-53.983620Z/packing_redocking/2026-12-19_01-59-02.049796Z/views/baseline__refined.png": "cbef453de5b5a8519994ab26e127f83a39f29960fd7cbab16c5803645f654164",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/experiment.json": "6de45cc8f8761c773996a8dd732bc8aec037b9ca0d5843ad3bfc7eca07017144",
+    "runs/2026-12-12_03-20-53.983620Z/protonation_sensitivity/2026-12-19_03-32-24.922674Z/analysis.json": "1b2247ae9023c09132e46a7e1d20331feb4b2fcf10ee17c5b321f0c6b5b8e5ee",
+    "tools/docking/active_reference.json": "e6a38185fc17568f333bad478b14f419d612be696a2b8865bcdcba11552cd53e",
+    "tools/9BC2/validation/2026-12-18_01-01-17.165669Z/benchmark.json": "2d82863112866163c0d593de4c9b5f4d57394ad3ac75de57058e04efbab2b98d"
+  },
+  "output_sha256": {
+    "deliverable_candidates.csv": "96587594cc88283c7bbc234ccfe24d8cfb04547abfdfc0aa152f2c27b6ccfabd",
+    "deliverable_leads.csv": "373b051f3876aab7340c77feec3281387ae98ac31da593922d7acd30ff6de1e8",
+    "deliverable_leads.smi": "be5efa04b66bf4cac6fc8539f86fef76006fbdb4fed783d2bb6177e95635c7f5",
+    "poses/priority1_6_39_stereo01_core02_refined_baseline_leader.sdf": "f7a7556abf08e7abdc0e9079ea76f4137729f48f98a96064aa9d0b9e151e2921",
+    "poses/priority2_53_stereo01_core01_refined_baseline_leader.sdf": "2501b11194c1b6985fa430a67e7101b3b44ce71d3c3d0b7b66074b8d5dd9a3be",
+    "report.md": "0b72018d9dfa69f09dcadbdf6168ba3facb9df46829adb7790da89b20d74bc8c",
+    "views/priority1_6_39_baseline.png": "b433085075547850b66526dce1f8170a9f610d4d6704d02cfcc2b46a084fb0ce",
+    "views/priority2_53_baseline.png": "cbef453de5b5a8519994ab26e127f83a39f29960fd7cbab16c5803645f654164"
+  }
+}

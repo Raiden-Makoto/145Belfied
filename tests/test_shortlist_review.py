@@ -17,8 +17,13 @@ class ShortlistReview(unittest.TestCase):
         verify_hashes(self.review['input_sha256']);verify_hashes(self.data['source_sha256'])
         verify_hashes({str((RUN/p).relative_to(ROOT)):h for p,h in self.review['output_sha256'].items()})
         pointer=json.loads((ROOT/'runs/active_shortlist.json').read_text())
-        self.assertEqual(pointer['review'],str((RUN/'review.json').relative_to(ROOT)))
-        self.assertEqual(pointer['review_sha256'],sha(RUN/'review.json'));self.assertEqual(pointer['shortlist_sha256'],sha(RUN/'shortlist.json'))
+        if pointer['review']==str((RUN/'review.json').relative_to(ROOT)):
+            self.assertEqual(pointer['review_sha256'],sha(RUN/'review.json'));self.assertEqual(pointer['shortlist_sha256'],sha(RUN/'shortlist.json'))
+        else:
+            self.assertEqual(pointer['previous_review'],str((RUN/'review.json').relative_to(ROOT)))
+            active_review=json.loads((ROOT/pointer['review']).read_text());verify_hashes(active_review['input_sha256'])
+            self.assertEqual(pointer['review_sha256'],sha(ROOT/pointer['review']))
+            self.assertEqual(pointer['shortlist_sha256'],sha(ROOT/pointer['shortlist']))
         for item in self.items.values():
             for file in item.get('recovered_pose_files',[]):self.assertIn(file,self.data['source_sha256'])
 
